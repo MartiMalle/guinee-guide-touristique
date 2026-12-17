@@ -13,14 +13,14 @@
 - Tracés des 44 préfectures : les 11 nouvelles sont esquissées par leur sous-préfecture homonyme ; à remplacer dès la publication des limites officielles. *(réalisé en partie, 17/12/2026.)*
 
 **Contenu et récits**
-9. Légendes pour les 41 lieux encore sans récit, collectées auprès des conteurs locaux.
-10. Histoires racontées en audio, avec la voix d'un griot ou d'un guide.
-11. Frise chronologique interactive de l'histoire de la Guinée.
-12. Portraits des grandes figures (Samory Touré, Alfa Yaya, Hadja Mafory Bangoura…).
-13. Fiches faune et flore (chimpanzés de Bossou, crapaud vivipare du Nimba, hippopotames).
-14. Calendrier des fêtes et festivals, région par région.
-15. Recettes guinéennes (fouti, kansiyé, sauce feuille), avec carte des spécialités.
-16. Section musique : instruments, ballets nationaux, Bembeya Jazz, playlists.
+9. Légendes pour les 41 lieux encore sans récit, collectées auprès des conteurs locaux. *(réalisé en partie : recherche écrite pour les 41 lieux, 7 récits sourcés retenus ; les lieux sans récit invitent le visiteur à en proposer un, 17/12/2026. La collecte auprès des conteurs reste à faire sur le terrain.)*
+10. Histoires racontées en audio, avec la voix d'un griot ou d'un guide. *(réalisé en partie : bouton « Écouter » sur les fiches, légendes, portraits, frise, musique et recettes, avec la voix française de l'appareil ; enregistrer un griot ou un guide reste à faire, 17/12/2026.)*
+11. Frise chronologique interactive de l'histoire de la Guinée. *(réalisé : 53 repères, filtres par période, recherche, 17/12/2026.)*
+12. Portraits des grandes figures (Samory Touré, Alfa Yaya, Hadja Mafory Bangoura…). *(réalisé : 18 figures, dont 16 portraits détaillés, 17/12/2026.)*
+13. Fiches faune et flore (chimpanzés de Bossou, crapaud vivipare du Nimba, hippopotames). *(réalisé : 30 espèces avec statut UICN, 17/12/2026.)*
+14. Calendrier des fêtes et festivals, région par région. *(réalisé : 38 fêtes, calendrier mensuel et dates mobiles, 17/12/2026.)*
+15. Recettes guinéennes (fouti, kansiyé, sauce feuille), avec carte des spécialités. *(réalisé : 16 recettes et carte des saveurs, 17/12/2026.)*
+16. Section musique : instruments, ballets nationaux, Bembeya Jazz, playlists. *(réalisé : 9 instruments, 7 ensembles, 12 artistes et leurs titres « à écouter », sans lien vers une plateforme commerciale, 17/12/2026.)*
 
 **Langues**
 17. Lexique kissi complet, à recueillir auprès de locuteurs ou de l'Université de Conakry.

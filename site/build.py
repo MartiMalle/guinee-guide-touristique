@@ -75,10 +75,12 @@ def main():
     city, idx = pack_cities()
     pk = {"geo": gzb64((ROOT / "geo.json").read_bytes()), "doc": gzb64((ROOT / "sitedoc.json").read_bytes()),
           "info": gzb64((ROOT / "site" / "info.json").read_bytes()), "city": city, "idx": idx,
-          "relief": base64.b64encode((ROOT / "relief.jpg").read_bytes()).decode(), "route": gzb64((ROOT / "route.bin").read_bytes())}
+          "relief": base64.b64encode((ROOT / "relief.jpg").read_bytes()).decode(), "route": gzb64((ROOT / "route.bin").read_bytes()),
+          "cul": gzb64((ROOT / "site" / "culture.json").read_bytes())}
     parts = {"@@IMAGES@@": json.dumps(images), "@@CREDITS@@": json.dumps(credits, ensure_ascii=False),
              "@@PK@@": json.dumps(pk, ensure_ascii=False, separators=(",", ":")),
-             "/*@@EXTRAS@@*/": (ROOT / "site" / "extras.js").read_text(encoding="utf-8")}
+             "/*@@EXTRAS@@*/": (ROOT / "site" / "extras.js").read_text(encoding="utf-8"),
+             "/*@@CULTURE@@*/": (ROOT / "site" / "culture.js").read_text(encoding="utf-8")}
     for marker, value in parts.items():
         if html.count(marker) != 1:
             raise SystemExit(f"marker {marker} missing or duplicated")

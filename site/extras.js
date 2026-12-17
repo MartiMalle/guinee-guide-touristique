@@ -172,7 +172,7 @@ $$(".rsvg").forEach(svg=>{const can=svg.parentElement,id=svg.dataset.r;can.inser
   tl.addEventListener("click",e=>{const b=e.target.closest("button");if(b)exportMap(svgSrc(svg,"Guinée — "+RLAB[id],"Carte régionale : préfectures, sous-préfectures, localités et routes"),b.dataset.x,m)})});
 
 /* ---------- report an error on a place (artifact db) ---------- */
-const REP_MAX=50,REPT=["Information inexacte ou dépassée","Mauvais emplacement sur la carte","Photo qui ne correspond pas au lieu","Lieu fermé, détruit ou inaccessible","Autre"];
+const REP_MAX=50,REPT=["Information inexacte ou dépassée","Mauvais emplacement sur la carte","Photo qui ne correspond pas au lieu","Lieu fermé, détruit ou inaccessible","Proposer une légende ou un récit sur ce lieu","Autre"];
 window.__report=x=>{const box=$("#fiche .f-report");if(!box)return;const pin=PIN.find(p=>p.site.i===x.i);let osm="";
   if(pin){const [lo,la]=px2ll(pin.x,pin.y);osm=`<a class="f-osm" href="https://www.openstreetmap.org/note/new#map=15/${la.toFixed(5)}/${lo.toFixed(5)}" target="_blank" rel="noopener">Corriger la carte sur OpenStreetMap ↗</a>`}
   box.innerHTML=`<h4>Une erreur sur ce lieu ?</h4><div class="f-rep-a"><button type="button" class="f-rep-btn">Signaler une erreur</button>${osm}</div>

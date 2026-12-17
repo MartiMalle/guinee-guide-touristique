@@ -831,6 +831,83 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
   .line>span{transform:none}
   .hb .fill,.clim .b,.tt .rg{transform:none}
 }
+
+/* ===== Récits et culture ===== */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lsn{display:inline-flex;align-items:center;gap:9px;padding:7px 14px 7px 10px;border:1px solid var(--line);border-radius:40px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2);transition:border-color .3s,background .3s}
+.lsn:hover{border-color:var(--gold)}.lsn i{width:18px;height:18px;border-radius:50%;background:var(--gold);position:relative;flex:none}
+.lsn i::after{content:"";position:absolute;left:7px;top:5px;border-left:6px solid var(--ink);border-top:4px solid transparent;border-bottom:4px solid transparent}
+.lsn.on{background:rgba(201,165,92,.12);border-color:var(--gold)}.lsn.on i::after{left:6px;top:6px;width:6px;height:6px;border:0;background:var(--ink)}
+.lsn.on i{animation:lsnp 1.4s ease-in-out infinite}@keyframes lsnp{50%{box-shadow:0 0 0 6px rgba(201,165,92,.18)}}
+.f-lsn{display:flex;align-items:center;gap:14px;margin:6px 0 18px;flex-wrap:wrap}.f-lsn small{color:var(--muted);font-size:12px}
+.lg-call{padding:20px 22px;border:1px dashed rgba(201,165,92,.45)}.lg-call p{font-size:14.5px;color:#d8d1c1;margin-bottom:12px}
+.cu-src{margin-top:12px;font-size:11.5px;color:var(--dim);display:flex;flex-wrap:wrap;gap:4px 12px}.cu-src a{color:var(--muted);border-bottom:1px solid var(--line)}.cu-src a:hover{color:var(--gold-2)}
+.chip.on{background:linear-gradient(120deg,var(--gold-2),var(--gold));color:var(--ink);border-color:transparent}
+.chip small{opacity:.7;margin-left:4px}
+.pd{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;vertical-align:middle;flex:none}
+.pd.ancien,.fr-dot.ancien{background:#9c8f74}.pd.royaumes,.fr-dot.royaumes{background:#c9a55c}.pd.colonial,.fr-dot.colonial{background:#b0674c}
+.pd.independance,.fr-dot.independance{background:#d0473c}.pd.contemporain,.fr-dot.contemporain{background:#4f9d72}.pd.culture,.fr-dot.culture{background:#7f9fd0}
+#frise{margin-top:90px}.fr-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:26px}
+.fr-top input{background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ivory);font:inherit;font-size:15px;padding:8px 0;min-width:240px;outline:none}.fr-top input:focus{border-color:var(--gold)}
+.fr-chips{margin-bottom:34px}
+.fr-axis{position:relative;height:74px;margin:0 8px 30px}.fr-line{position:absolute;left:0;right:0;top:30px;height:1px;background:linear-gradient(90deg,transparent,var(--gold) 6%,var(--gold) 94%,transparent)}
+.fr-tick{position:absolute;top:46px;transform:translateX(-50%);font-size:10.5px;letter-spacing:.14em;color:var(--muted);white-space:nowrap}
+.fr-tick::before{content:"";position:absolute;left:50%;top:-16px;width:1px;height:10px;background:var(--line)}
+.fr-dot{position:absolute;top:24px;width:13px;height:13px;border-radius:50%;transform:translateX(-50%);border:2px solid var(--ink);transition:transform .3s,opacity .3s;cursor:pointer}
+.fr-dot:hover,.fr-dot:focus-visible{transform:translateX(-50%) scale(1.6);z-index:2}.fr-dot.off{opacity:.15}
+.fr-n{font-size:12px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+.fr-list{list-style:none;border-top:1px solid var(--line)}.fr-ev{border-bottom:1px solid var(--line);transition:background .4s}.fr-ev.flash,.fr-ev.open{background:rgba(201,165,92,.05)}
+.fr-h{display:grid;grid-template-columns:170px 1fr 14px;gap:22px;align-items:center;width:100%;text-align:left;padding:17px 6px;color:var(--ivory)}
+.fr-d{font-size:12.5px;letter-spacing:.08em;color:var(--gold)}.fr-h b{font-weight:400;font-size:17.5px;line-height:1.35}.fr-h:hover b{color:var(--gold-2)}
+.fr-b{padding:0 6px 24px 198px}.fr-b p{color:#d8d1c1;font-size:15px;line-height:1.75;max-width:760px}.fr-f{display:flex;align-items:center;gap:16px;margin-top:14px}.fr-pl{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:700px){.fr-h{grid-template-columns:1fr 14px}.fr-d{grid-column:1/-1;margin-bottom:-14px}.fr-b{padding-left:6px}.fr-tick:nth-child(odd){display:none}}
+.son-more{margin-top:16px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid transparent;transition:border-color .3s;clear:both;display:inline-block}.son-more:hover{border-color:var(--gold)}
+#cmod{margin:auto;width:min(760px,94vw);max-height:88vh;background:var(--deep);color:var(--ivory);border:1px solid var(--line);padding:0;overflow:hidden}
+#cmod::backdrop{background:rgba(4,7,6,.72);backdrop-filter:blur(6px)}#cmod[open]{animation:paneIn .6s var(--ease)}
+#cmod .x{position:absolute;top:16px;right:16px;width:46px;height:46px;border:1px solid var(--line);border-radius:50%;background:rgba(8,12,10,.7);z-index:2}
+#cmod .x::before,#cmod .x::after{content:"";position:absolute;left:50%;top:50%;width:16px;height:1px;background:var(--ivory);transform:translate(-50%,-50%) rotate(45deg)}#cmod .x::after{transform:translate(-50%,-50%) rotate(-45deg)}
+.cm-b{max-height:88vh;overflow:auto;padding:46px clamp(22px,5vw,56px) 40px}.cm-k{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.cm-b h3{font-family:var(--serif);font-weight:300;font-size:clamp(28px,3.4vw,40px);line-height:1.1;margin:10px 60px 10px 0}.cm-meta{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.cm-b .lsn{margin-bottom:22px}.cm-b p{font-size:15.5px;line-height:1.78;color:#dcd5c4;margin-bottom:14px}.cm-lead{font-size:18px!important;color:var(--ivory)!important}
+.cm-h{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:24px 0 8px;font-weight:500}.cm-ul{padding-left:18px;color:#d8d1c1;font-size:14.5px}
+.cm-note{font-size:12.5px!important;color:var(--muted)!important;border-left:1px solid var(--gold);padding-left:14px;margin-top:20px}
+#culture .tabs{margin-bottom:40px}.cpane{display:none}.cpane.on{display:block;animation:paneIn .9s var(--ease)}
+.cp-intro{max-width:760px;color:#cfc8b8;margin-bottom:28px}
+.lg-chips,.fe-chips,.na-chips{margin-bottom:28px}.lg-n{font-size:13px;color:var(--muted);margin-bottom:26px}
+.lg-list{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}@media(max-width:900px){.lg-list{grid-template-columns:1fr}}
+.lg-card{border:1px solid var(--line);padding:24px;display:grid;gap:14px;align-content:start;background:linear-gradient(160deg,rgba(201,165,92,.05),transparent 50%)}
+.lg-card header{display:flex;justify-content:space-between;gap:14px;align-items:start}.lg-place{text-align:left;color:var(--ivory)}
+.lg-place b{display:block;font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.2}.lg-place small{color:var(--gold);font-size:11px;letter-spacing:.14em;text-transform:uppercase}.lg-place:hover b{color:var(--gold-2)}
+.mu-h{font-family:var(--serif);font-weight:300;font-size:clamp(24px,2.4vw,32px);margin:46px 0 20px}.mu-h:first-child{margin-top:0}
+.mu-ins,.mu-ens,.mu-art{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:1000px){.mu-ins,.mu-ens,.mu-art{grid-template-columns:1fr 1fr}}@media(max-width:640px){.mu-ins,.mu-ens,.mu-art{grid-template-columns:1fr}}
+.mu-c{border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:8px}.mu-c small{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.mu-c h4{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.2}.mu-c p{font-size:14px;line-height:1.7;color:#d3ccbb}.mu-f{margin-top:auto;padding-top:6px}
+.mu-ec{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.mu-ec small{width:100%;color:var(--muted)!important}.mu-ec span{font-size:12px;padding:3px 10px;border:1px solid var(--line);border-radius:30px;color:#e6dcc4;font-style:italic}
+.fg{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;flex:none}.fg.g0{background:#d0473c}.fg.g1{background:#3f9fb0}.fg.g2{background:#8faa4f}.fg.g3{background:#d39a3e}.fg.g4{background:#4f9d72}
+.fe-cal{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}@media(max-width:900px){.fe-cal{grid-template-columns:1fr 1fr}}@media(max-width:520px){.fe-cal{grid-template-columns:1fr}}
+.fe-m{background:var(--ink);padding:18px 16px;min-height:130px;display:flex;flex-direction:column;gap:6px}.fe-m h5{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:4px}.fe-m.empty h5{color:var(--dim)}
+.fe-none{color:var(--dim)}.fe-it{display:flex;flex-wrap:wrap;align-items:baseline;text-align:left;color:var(--ivory);padding:5px 0;border-bottom:1px solid rgba(214,186,122,.08)}
+.fe-it b{font-weight:400;font-size:14px;line-height:1.35;flex:1}.fe-it small{width:100%;padding-left:15px;font-size:11.5px;color:var(--muted)}.fe-it:hover b{color:var(--gold-2)}
+.fe-mob{margin-top:34px}.fe-mob h4{font-family:var(--serif);font-weight:300;font-size:26px;margin-bottom:6px}.fe-mobl{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 26px;margin-top:16px}@media(max-width:800px){.fe-mobl{grid-template-columns:1fr}}
+.na-leg{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:12px;color:var(--muted);margin-bottom:26px}.na-leg>span{display:flex;align-items:center;gap:8px}
+.iucn{display:inline-grid;place-items:center;min-width:30px;height:22px;padding:0 6px;font-size:10.5px;font-weight:700;letter-spacing:.06em;border-radius:3px;color:#fff;background:#5d625c}
+.iucn.CR{background:#c0392b}.iucn.EN{background:#d9752b}.iucn.VU{background:#c9a227;color:#1b1406}.iucn.NT{background:#7fa35a}.iucn.LC{background:#3f8f6a}
+.na-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:1000px){.na-grid{grid-template-columns:1fr 1fr}}@media(max-width:640px){.na-grid{grid-template-columns:1fr}}
+.na-c{border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:6px}.na-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.na-top small{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.na-c h4{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.2}.na-sc{color:var(--gold-2);font-size:13px}.na-o,.na-a{font-size:13.5px;line-height:1.65;color:#d0c9b8}.na-o b{color:var(--gold);font-weight:500}.na-a{color:var(--muted)}.na-c .son-more{margin-top:auto;padding-top:8px}
+#recettes{margin-top:90px}.rc-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:50px;align-items:start}@media(max-width:960px){.rc-wrap{grid-template-columns:1fr}}
+.rc-map{position:sticky;top:110px}@media(max-width:960px){.rc-map{position:static;max-width:520px}}.rc-all[hidden]{display:none}.rc-map svg{width:100%;height:auto;display:block}
+.rc-reg{stroke:rgba(234,211,154,.5);stroke-width:1.2;cursor:pointer;transition:filter .3s,opacity .3s;outline:none}.rc-reg:hover,.rc-reg:focus-visible{filter:brightness(1.5)}
+.rc-map svg:has(.rc-reg.on) .rc-reg:not(.on){opacity:.35}.rc-reg.on{filter:brightness(1.7);stroke:var(--gold-2);stroke-width:2.5}
+.rc-lab{pointer-events:none}.rc-lab text{text-anchor:middle;paint-order:stroke;stroke:rgba(4,10,12,.92);stroke-width:5px;stroke-linejoin:round}.rc-lab .r{font-size:15px;letter-spacing:.2em;fill:var(--gold-2);font-weight:600}.rc-lab .d{font-size:21px;fill:#fff;font-weight:500}
+.rc-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}.rc-all{color:var(--gold);letter-spacing:.14em}
+.rc-it summary>span:first-child{display:flex;flex-direction:column}.rc-it summary small{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-family:var(--sans)}.rc-it summary b{font-weight:400}
+.rc-it summary em{font-style:normal;font-size:13px;color:var(--muted);font-family:var(--sans)}.rc-it .acc-b{padding-bottom:26px}.rc-it .acc-b>p{color:#d8d1c1;font-size:15px;line-height:1.75;margin-bottom:10px}
+.rc-g{font-size:12.5px!important;color:var(--muted)!important}.rc-it .lsn{margin:6px 0 18px}
+.rc-cols{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px}@media(max-width:640px){.rc-cols{grid-template-columns:1fr}}
+.rc-cols h5{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:10px}.rc-cols h5 small{letter-spacing:.06em;text-transform:none;color:var(--muted)}
+.rc-cols ul,.rc-cols ol{padding-left:18px;font-size:14px;line-height:1.7;color:#d3ccbb}.rc-cols li{margin-bottom:5px}
+@media(prefers-reduced-motion:reduce){.lsn.on i{animation:none}}
 </style>
 </head>
 <body class="loading">
@@ -856,6 +933,7 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
       <li><a href="#patrimoine">Patrimoine</a></li>
       <li><a href="#fils">Fils du pays</a></li>
       <li><a href="#saveurs">Saveurs</a></li>
+      <li><a href="#culture">Culture</a></li>
       <li><a href="#artisanat">Artisanat</a></li>
       <li><a href="#pratique">Voyager</a></li>
     </ul></nav>
@@ -871,8 +949,9 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
   <a href="#patrimoine"><span>06</span>Patrimoine</a>
   <a href="#fils"><span>07</span>Fils du pays</a>
   <a href="#saveurs"><span>08</span>Saveurs</a>
-  <a href="#artisanat"><span>09</span>Artisanat</a>
-  <a href="#pratique"><span>10</span>Voyager</a>
+  <a href="#culture"><span>09</span>Récits et culture</a>
+  <a href="#artisanat"><span>10</span>Artisanat</a>
+  <a href="#pratique"><span>11</span>Voyager</a>
 </div>
 
 <!-- ================= HERO ================= -->
@@ -1034,6 +1113,14 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
     </div>
     <div id="hist"></div>
     <p class="small muted" style="margin-top:40px">Les dates anciennes reposent en partie sur la tradition orale et restent discutées par les historiens.</p>
+    <div id="frise">
+      <div class="fr-top"><div><span class="eyebrow rv">Frise chronologique</span><h3 class="h-display h-m rv" style="margin-top:14px">Les dates qui ont <em class="gold">fait la Guinée</em></h3></div>
+        <label class="rv"><span class="sr-only">Chercher dans la frise</span><input type="search" placeholder="Chercher une date, un nom…" aria-label="Chercher dans la frise"></label></div>
+      <div class="chips fr-chips rv"></div>
+      <div class="fr-axis rv" aria-label="Échelle du temps : cliquez un point pour ouvrir l'événement"></div>
+      <div class="fr-n" aria-live="polite"></div>
+      <ol class="fr-list"></ol>
+    </div>
   </div>
 </section>
 
@@ -1321,7 +1408,47 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
     <div class="foods stagger" id="foods"></div>
     <div class="deep-h rv"><h3 class="h-display h-m">Et aussi, <em class="gold">à goûter</em></h3><p class="muted" style="max-width:520px">Le riz est la base de presque tous les repas, avec une sauce de feuilles, de gombo ou d'arachide.</p></div>
     <div class="eat stagger" id="eat"></div>
+    <div id="recettes">
+      <div class="deep-h rv"><h3 class="h-display h-m">Le carnet <em class="gold">de recettes</em></h3><p class="muted" style="max-width:520px">Seize recettes de familles guinéennes, avec leurs ingrédients et leurs étapes. Touchez une région de la carte pour voir ses spécialités.</p></div>
+      <div class="rc-wrap"><div class="rc-map rv"></div><div><div class="rc-bar"><span class="rc-n"></span><button class="rc-all" type="button">Toutes les régions</button></div><div class="rc-list"></div>
+        <p class="small muted" style="margin-top:22px">Les quantités sont indicatives : chaque famille a sa recette. Les plats se préparent souvent pour une grande tablée.</p></div></div>
+    </div>
     <div class="note rv" style="margin-top:50px">À table, on partage souvent un grand plat commun et l'on mange de la main droite. Suivez simplement vos hôtes, lavez-vous les mains avant de vous asseoir, et n'hésitez pas à demander comment faire.</div>
+  </div>
+</section>
+
+<!-- ================= RÉCITS ET CULTURE ================= -->
+<section class="section" id="culture">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="idx rv">09 — Récits et culture</span><h2 class="h-display h-l rv">Ce que l'on se<br><em class="gold">raconte</em></h2></div>
+      <p class="lead rv">Légendes des lieux, musiques des griots et des grands orchestres, fêtes de chaque région, animaux et arbres qui font la Guinée. Chaque récit peut s'écouter avec la voix française de votre appareil.</p>
+    </div>
+    <div class="tabs rv" role="tablist" id="ctabs">
+      <button class="tab on" role="tab" aria-selected="true" data-pane="c-leg">Légendes des lieux</button>
+      <button class="tab" role="tab" aria-selected="false" data-pane="c-mus">Musique</button>
+      <button class="tab" role="tab" aria-selected="false" data-pane="c-fete">Fêtes et festivals</button>
+      <button class="tab" role="tab" aria-selected="false" data-pane="c-nat">Faune et flore</button>
+    </div>
+    <div class="cpane on" id="c-leg" role="tabpanel">
+      <p class="cp-intro">Histoires, traditions orales et faits marquants rattachés aux lieux du guide, région par région. Touchez le nom d'un lieu pour ouvrir sa fiche.</p>
+      <div class="chips lg-chips"></div><p class="lg-n"></p><div class="lg-list"></div>
+    </div>
+    <div class="cpane" id="c-mus" role="tabpanel">
+      <p class="cp-intro">De la kora des griots mandingues aux orchestres de l'indépendance, la Guinée a donné à l'Afrique de l'Ouest certaines de ses musiques les plus célèbres. Les titres « à écouter » se trouvent chez tous les disquaires et sur les plateformes d'écoute.</p>
+      <h3 class="mu-h">Les instruments</h3><div class="mu-ins"></div>
+      <h3 class="mu-h">Ballets et grands orchestres</h3><div class="mu-ens"></div>
+      <h3 class="mu-h">Les voix de la Guinée</h3><div class="mu-art"></div>
+    </div>
+    <div class="cpane" id="c-fete" role="tabpanel">
+      <p class="cp-intro">Fêtes nationales, religieuses et traditionnelles, mois par mois. Touchez une fête pour lire sa description. Les dates changent d'une année à l'autre : confirmez-les sur place avant de vous déplacer.</p>
+      <div class="chips fe-chips"></div><div class="fe-cal"></div><div class="fe-mob"></div>
+    </div>
+    <div class="cpane" id="c-nat" role="tabpanel">
+      <p class="cp-intro">Trente espèces animales et végétales emblématiques, avec leur statut sur la Liste rouge de l'UICN et les lieux où les observer.</p>
+      <div class="chips na-chips"><button class="chip on" data-k="">Tout</button><button class="chip" data-k="faune">Faune</button><button class="chip" data-k="flore">Flore</button></div>
+      <div class="na-leg"></div><div class="na-grid"></div>
+    </div>
   </div>
 </section>
 
@@ -1329,7 +1456,7 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
 <section class="section" id="artisanat">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="idx rv">09 — Artisanat</span><h2 class="h-display h-l rv">L'héritage<br><em class="gold">des grands empires</em></h2></div>
+      <div><span class="idx rv">10 — Artisanat</span><h2 class="h-display h-l rv">L'héritage<br><em class="gold">des grands empires</em></h2></div>
       <p class="lead rv">Fidèle à la tradition africaine, l'artisanat guinéen perpétue les métiers, les arts et les savoir-faire des grands empires ouest-africains.</p>
     </div>
     <div class="split">
@@ -1363,7 +1490,7 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
 <section class="section" id="pratique" style="background:var(--night)">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="idx rv">10 — Voyager</span><h2 class="h-display h-l rv">Préparer<br><em class="gold">son voyage</em></h2></div>
+      <div><span class="idx rv">11 — Voyager</span><h2 class="h-display h-l rv">Préparer<br><em class="gold">son voyage</em></h2></div>
       <p class="lead rv">Formalités, déplacements, frontières, santé, jours fériés, représentations diplomatiques et premiers mots en langues locales.</p>
     </div>
     <div class="clim-wrap rv">
@@ -1569,6 +1696,7 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
 <button class="totop" aria-label="Haut de page"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie"><button class="x" aria-label="Fermer"></button><button class="nv pv" aria-label="Photo précédente"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><img alt=""><button class="nv nx" aria-label="Photo suivante"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><div class="lb-cap"></div></div>
 <div id="fiche" role="dialog" aria-modal="true" aria-labelledby="fiche-t"><div class="f-scrim"></div><article class="f-panel" tabindex="-1"><button class="x" aria-label="Fermer la fiche"></button><div class="f-img"><img alt=""><div class="f-cap"></div></div><div class="f-body"><span class="eyebrow f-where"></span><h3 id="fiche-t"></h3><div class="f-meta"></div><div class="f-text"></div><div class="f-story"></div><div class="f-legs"></div><div class="f-tipbox"></div><div class="f-loc"></div><div class="f-src"></div><div class="f-report"></div><nav class="f-nav" aria-label="Lieu précédent ou suivant"></nav></div></article></div>
+<dialog id="cmod" aria-label="Fiche détaillée"><button class="x" aria-label="Fermer"></button><div class="cm-b"></div></dialog>
 <div id="sx" role="dialog" aria-modal="true" aria-label="Rechercher dans le guide"><button class="x" aria-label="Fermer la recherche"></button><div class="box"><input id="sxq" type="search" placeholder="Un site, une ville, un plat…" aria-label="Rechercher" autocomplete="off"><div class="hint" id="sxhint">Plus de 300 sites, villes, personnages et plats. Touche « / » pour ouvrir, Échap pour fermer.</div><ul id="sxr"></ul></div></div>
 
 <script>
@@ -2197,6 +2325,8 @@ document.addEventListener("click",e=>{const b=e.target.closest(".sb");if(b)openS
 PIN.forEach((p,i)=>{const b=$(`.sb[data-i="${p.site.i}"]`);if(b)b.insertAdjacentHTML("beforeend",`<span class="pin-no" title="Localisé sur la carte">◉</span>`)});
 const mh=location.hash.match(/^#lieu-(\d+)$/);if(mh)setTimeout(()=>openSite(+mh[1]),1200);
 
+/*@@CULTURE@@*/
+
 /* ===== City street maps (canvas): Grand Conakry and the regional capitals ===== */
 (function(){const host=$("#cky");if(!host||!PK.city)return;
 const cv=host.querySelector("canvas"),tip=host.querySelector(".map-tip"),leg=$("#cky-leg"),ld=host.querySelector(".cky-load"),tabs=$("#cky-city");
@@ -2440,7 +2570,7 @@ let INDEX=null;
 const buildIndex=()=>{const out=[],seen=new Set(),add=(t,s,el)=>{t=t.replace(/\s+/g," ").trim();if(!t||t.length<3)return;const k=t+"|"+s;if(seen.has(k))return;seen.add(k);out.push({t,s,el,n:norm(t+" "+s)})};
   $$(".pref").forEach(p=>{const h=p.querySelector("h4").childNodes[0].textContent.trim(),reg=p.closest(".region")?.querySelector("h2")?.textContent||"";add(h,"Préfecture · "+reg,p);p.querySelectorAll("li").forEach(li=>{const b=li.querySelector(".sb"),x=b?SITES[+b.dataset.i]:null;add(b?x.s:li.textContent,h+" · "+reg,li);if(x&&x.doc){const o=out[out.length-1];if(o&&o.el===li)o.n+=" "+norm([...(x.doc.p||[]),x.doc.r||""].join(" "))}})});
   if(PK.idx){const ck=$("#cky"),M=new Map();PK.idx.forEach(r=>{add(r[0],r[1],ck);M.set(r[0]+"|"+r[1],r[2])});out.forEach(o=>{if(o.el===ck){o.cky=o.t;o.city=M.get(o.t+"|"+o.s)||"conakry"}})}
-  $$(".region h2,.section h2,.story h3,.card h4,.food h3,.son h3,.people h3,.ev h4,.music h5,.eat h4,.itin h4,.hb b,#tentative li,.crafts-reg h4,.mask-names span").forEach(el=>add(el.textContent,secName(el),el));
+  $$(".region h2,.section h2,.story h3,.card h4,.food h3,.son h3,.people h3,.ev h4,.music h5,.eat h4,.itin h4,.hb b,#tentative li,.crafts-reg h4,.mask-names span,.cu-idx").forEach(el=>add(el.textContent,secName(el),el));
   return out};
 const sxo=$("#sx"),sxq=$("#sxq"),sxr=$("#sxr");let sxLast=null;
 const openSx=()=>{INDEX=INDEX||buildIndex();if(!sxq.value)$("#sxhint").textContent=`${$$(".pref li").length} sites dans ${$$(".pref").length} préfectures, l'histoire, la culture, la cuisine… Touche « / » pour ouvrir, Échap pour fermer.`;sxLast=document.activeElement;sxo.classList.add("on");document.body.style.overflow="hidden";setTimeout(()=>sxq.focus(),60)};
@@ -2453,6 +2583,7 @@ sxq.addEventListener("input",()=>{const q=norm(sxq.value.trim());if(q.length<2){
 sxr.addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;e.preventDefault();const hit=INDEX[+a.dataset.i],el=hit.el;closeSx();
   if(hit.cky){el.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});setTimeout(()=>window.cityFind&&window.cityFind(hit.city,hit.cky),reduce?50:700);return}const sb=el.querySelector&&el.querySelector(".sb");if(sb){openSite(+sb.dataset.i);return}
   const tab=el.closest(".pane");if(tab&&!tab.classList.contains("on"))$(`#ptabs .tab[data-pane="${tab.id}"]`)?.click();
+  if(window.__reveal)window.__reveal(el);
   const card=el.closest(".pref")||el;el.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});
   card.classList.add("flash");if(el.tagName==="LI")el.classList.add("hit");setTimeout(()=>{card.classList.remove("flash");el.classList.remove("hit")},2600)});
 sxq.addEventListener("keydown",e=>{if(e.key==="Enter"){sxr.querySelector("a")?.click()}if(e.key==="ArrowDown"){e.preventDefault();sxr.querySelector("a")?.focus()}});

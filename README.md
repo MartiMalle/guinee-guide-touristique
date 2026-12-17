@@ -13,6 +13,7 @@ Il est construit à partir du *Guide touristique de la Guinée 2023* de l'Office
 - Relief ombré, calque « saison des pluies », antennes mobiles recensées dans OpenStreetMap.
 - Export de chaque carte en PDF A4 ou A3 et en image PNG ; bouton « Signaler une erreur » sur chaque fiche.
 - Découpage administratif après la réforme du 20 août 2026 : 9 régions administratives et Conakry, 44 préfectures ; les 11 nouvelles préfectures sont esquissées par leur sous-préfecture homonyme en attendant les tracés officiels.
+- Récits et culture : frise chronologique interactive, 18 grandes figures, légendes des lieux, musique (instruments, ensembles, artistes), calendrier des fêtes, faune et flore avec statut UICN, carnet de 16 recettes et carte des saveurs ; lecture à voix haute avec la voix française de l'appareil.
 - Ambassades et organisations internationales, guide pratique 2026, annuaire neutre de l'hébergement, lexiques soussou, pular, malinké, kpèlè et toma.
 
 Les entreprises et la publicité privée sont exclues. Hôtels et pharmacies sont nommés comme dans un annuaire neutre. Les stations-service apparaissent sans leur marque.
@@ -45,6 +46,7 @@ Ces étapes demandent `shapely` (`pip install shapely`) et un accès à l'API Ov
 | Nouvelles préfectures et antennes | `mkextra.py <antennes.json>` → ajoute `newpref` et `ant` à `geo.json` |
 | Fiches des lieux | `mksitedoc.py` → `sitedoc.json` |
 | Ambassades, guide, hôtels, lexiques, légendes | `mkinfo.py` → `site/info.json`, à partir des recherches dans `dl_res/` et `dl_legends/` |
+| Récits et culture | `mkculture.py` → `site/culture.json`, à partir des recherches dans `dl_culture/` (frise, figures, faune et flore, fêtes, recettes, musique, nouvelles légendes) ; le code de la section est dans `site/culture.js` |
 | Photos | `assets_orig/` (originaux) → `assets/` (1 280 px max, JPEG qualité 72) |
 
 ## Sources et licences des données
@@ -55,6 +57,7 @@ Ces étapes demandent `shapely` (`pip install shapely`) et un accès à l'API Ov
 - Photos web : Wikimedia Commons, sous licences libres. Auteurs et licences sont dans `credits.json` et affichés sur le site.
 - Textes et photos du guide : Office national du tourisme de Guinée (2023).
 - Mises à jour 2025-2026 : recherches Perplexity, sources citées sur chaque fiche.
+- Statuts de conservation : Liste rouge de l'UICN, tels que rapportés par les sources citées sur chaque fiche espèce.
 
 ## Signalements
 

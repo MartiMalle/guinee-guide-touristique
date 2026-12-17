@@ -29,11 +29,15 @@ def norm(s):
     return ''.join(c for c in s if unicodedata.category(c) != 'Mn')
 
 # ---------- legends ----------
+# Research notes written in the first person (« je n'ai pas trouvé… ») are not stories: leave the place to the call for contributions.
+RESEARCH_NOTE = re.compile(r"\bje n[’']|\bje ne\b", re.I)
+
 def legends():
     out = {}
     for f in sorted(glob.glob('dl_legends/legends/c*.json')):
         for l in load(f)['lieux']:
-            els = [[e['type'], clean(e['titre']), clean(e['texte'])] for e in l['elements'] if len(clean(e['texte'])) > 60]
+            els = [[e['type'], clean(e['titre']), clean(e['texte'])] for e in l['elements']
+                   if len(clean(e['texte'])) > 60 and not RESEARCH_NOTE.search(e['texte'])]
             src = good_urls([u for e in l['elements'] for u in e.get('sources', [])])
             if els: out[str(l['i'])] = {'e': els, 's': src[:6]}
     return out
