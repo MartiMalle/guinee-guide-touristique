@@ -1,5 +1,7 @@
 # Guinée — La perle de l'Afrique de l'Ouest
 
+En ligne : https://martimalle.github.io/guinee-guide-touristique/ (GitHub Pages, branche `main`, `index.html` redirige vers `guinee.html`).
+
 Site touristique premium sur la Guinée, en un seul fichier HTML autonome (`guinee.html`, environ 16 Mo). Il fonctionne hors ligne : images, cartes et données sont intégrées au fichier.
 
 Il est construit à partir du *Guide touristique de la Guinée 2023* de l'Office national du tourisme, enrichi et mis à jour en décembre 2026.
