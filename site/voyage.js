@@ -121,7 +121,8 @@ const sos=$("#sos");$("#sos-b").addEventListener("click",()=>sos.showModal());
 sos.addEventListener("click",e=>{if(e.target===sos||e.target.closest(".x,[data-sos-close]"))sos.close()});
 
 /* ---------- itineraries drawn on the national map ---------- */
-const STOPS=[["Conakry","Dubréka","Kindia"],["Conakry","Kindia","Mamou","Dalaba","Pita","Labé","Mali","Fougoumba","Timbo","Mamou","Kindia","Conakry"],["Conakry","Mamou","Dabola","Kankan","Niani","Siguiri","Niagassola","Kouroussa","Faranah","Macenta","N'Zérékoré","Bossou"]];
+const STOPS=[["Conakry","Coyah","Kindia"],["Conakry","Dubréka","Kindia"],["Conakry","Kindia","Mamou","Dalaba","Pita","Labé","Mali","Timbo","Mamou","Kindia","Conakry"],["Conakry","Mamou","Dabola","Kankan","Niani","Siguiri","Niagassola","Kouroussa","Faranah","Macenta","N'Zérékoré","Bossou"],
+  ["Conakry","Kindia","Mamou","Dalaba","Pita","Labé","Mali","Labé","Mamou","Dabola","Kouroussa","Kankan","Siguiri","Niagassola","Siguiri","Kankan","Kissidougou","Guéckédou","Macenta","N'Zérékoré","Bossou"]];
 const PLACES=Object.values(GEO.places).flat();
 const at=n=>{const p=prefGeo[n];if(p)return [p.lx,p.ly];const s=GEO.subs.find(x=>x.n===n);if(s)return [s.lx,s.ly];const q=PLACES.find(x=>x[2]===n);return q?[q[0],q[1]]:null};
 function drawItin(i){gsvg.querySelectorAll(".m-itin").forEach(e=>e.remove());if(i<0){$("#itin-note")?.remove();return}
