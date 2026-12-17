@@ -31,7 +31,7 @@
 **Voyage pratique**
 21. Simulateur de budget de séjour (transport, logement, repas) en GNF et en euros. *(réalisé : simulateur dans la boîte à outils du voyageur, fourchettes en GNF, € et $, 17/12/2026.)*
 22. Convertisseur de devises intégré au taux officiel de la BCRG. *(réalisé : convertisseur GNF, € et $ au fixing BCRG du 16/12/2026, avec le nombre de billets de 20 000, 17/12/2026.)*
-23. Itinéraires types : 3, 7 et 14 jours, avec carte et étapes. *(en partie : les trois itinéraires existants (4, 7 et 10 jours) se tracent sur la carte nationale ; formats 3 et 14 jours non écrits, 17/12/2026.)*
+23. Itinéraires types : 3, 7 et 14 jours, avec carte et étapes. *(réalisé : cinq itinéraires de 3, 4, 7, 10 et 14 jours, chacun tracé sur la carte nationale, 17/12/2026.)*
 24. Liste de contrôle avant le départ : visa, vaccins, assurance, documents. *(réalisé : liste à cocher enregistrée dans le navigateur, imprimable, 17/12/2026.)*
 25. Numéros d'urgence accessibles en un geste depuis chaque page. *(réalisé : bouton SOS fixe sur tout le site, appels en un geste et hôpitaux publics, 17/12/2026.)*
 26. Horaires des liaisons maritimes vers les îles de Loos. *(réalisé : pirogues depuis Boulbinet ; aucun horaire public n'existe, conseils de sécurité, 17/12/2026.)*
