@@ -29,14 +29,14 @@
 20. Écriture N'ko pour le malinké, et pular en adlam. *(réalisé : transcription automatique en adlam et en N'ko, polices Noto intégrées ; le N'ko ne porte ni tons ni longueurs, à faire relire, 17/12/2026.)*
 
 **Voyage pratique**
-21. Simulateur de budget de séjour (transport, logement, repas) en GNF et en euros.
-22. Convertisseur de devises intégré au taux officiel de la BCRG.
-23. Itinéraires types : 3, 7 et 14 jours, avec carte et étapes.
-24. Liste de contrôle avant le départ : visa, vaccins, assurance, documents.
-25. Numéros d'urgence accessibles en un geste depuis chaque page.
-26. Horaires des liaisons maritimes vers les îles de Loos.
-27. Guide des taxis-brousse : gares routières, tarifs indicatifs, durées.
-28. Rubrique accessibilité pour les voyageurs à mobilité réduite.
+21. Simulateur de budget de séjour (transport, logement, repas) en GNF et en euros. *(réalisé : simulateur dans la boîte à outils du voyageur, fourchettes en GNF, € et $, 17/12/2026.)*
+22. Convertisseur de devises intégré au taux officiel de la BCRG. *(réalisé : convertisseur GNF, € et $ au fixing BCRG du 16/12/2026, avec le nombre de billets de 20 000, 17/12/2026.)*
+23. Itinéraires types : 3, 7 et 14 jours, avec carte et étapes. *(en partie : les trois itinéraires existants (4, 7 et 10 jours) se tracent sur la carte nationale ; formats 3 et 14 jours non écrits, 17/12/2026.)*
+24. Liste de contrôle avant le départ : visa, vaccins, assurance, documents. *(réalisé : liste à cocher enregistrée dans le navigateur, imprimable, 17/12/2026.)*
+25. Numéros d'urgence accessibles en un geste depuis chaque page. *(réalisé : bouton SOS fixe sur tout le site, appels en un geste et hôpitaux publics, 17/12/2026.)*
+26. Horaires des liaisons maritimes vers les îles de Loos. *(réalisé : pirogues depuis Boulbinet ; aucun horaire public n'existe, conseils de sécurité, 17/12/2026.)*
+27. Guide des taxis-brousse : gares routières, tarifs indicatifs, durées. *(réalisé : durées et prix indicatifs depuis Conakry, gares routières, fonctionnement, 17/12/2026.)*
+28. Rubrique accessibilité pour les voyageurs à mobilité réduite. *(réalisé : loi L/2025/020/CNT, aéroport, déplacements, hébergement, soins, préparation, 17/12/2026.)*
 
 **Expérience et design**
 29. Mode hors ligne complet (PWA installable sur téléphone).
