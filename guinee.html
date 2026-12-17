@@ -626,7 +626,7 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
 .m-pin text{font-size:9px;font-weight:700;fill:#0b161a;text-anchor:middle;stroke:none}
 .m-pin:hover circle,.m-pin:focus circle{fill:#fff}
 .m-pin:focus{outline:none}
-.map-canvas.no-riv .m-riv,.map-canvas.no-riv .m-rivl,.map-canvas.no-peak .m-peak,.map-canvas.no-pin .m-pin,.map-canvas.no-town .m-town:not(.cap){display:none}
+.map-canvas.no-cul .m-cul,.map-canvas.no-riv .m-riv,.map-canvas.no-riv .m-rivl,.map-canvas.no-peak .m-peak,.map-canvas.no-pin .m-pin,.map-canvas.no-town .m-town:not(.cap){display:none}
 @media(max-width:640px){.m-rivl.k2,.m-peak text,.m-town:not(.cap) text{display:none}}
 .map-tip{position:absolute;pointer-events:none;background:rgba(8,12,10,.94);border:1px solid var(--line);padding:12px 14px;font-size:12.5px;min-width:180px;opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s;z-index:3}
 .map-tip.on{opacity:1;transform:none}
@@ -934,6 +934,29 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
 .ll-opts button.good{border-color:#4f9d72;background:rgba(79,157,114,.18)}.ll-opts button.bad{border-color:#d0473c;background:rgba(208,71,60,.16)}.ll-opts button.off{opacity:.45}
 .ll-sc{margin-top:12px;font-size:12px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
 .ll-done{display:grid;gap:10px;justify-items:start}.ll-done b{font-family:var(--serif);font-weight:300;font-size:44px;color:var(--gold-2)}
+
+/* Récits et culture on the maps */
+.m-cul{cursor:pointer}.m-cul .mc rect{fill:#d77fb0;stroke:#0b161a;stroke-width:1.6;transition:fill .25s}
+.m-cul .mc text{font-size:8.5px;font-weight:700;fill:#0b161a;text-anchor:middle;stroke:none;paint-order:normal}
+.m-cul.reg .mc{transform:translate(0px,0px) scale(1.55)}.m-cul.reg .mc rect{fill:rgba(215,127,176,.92);stroke:#f2ecdf}
+.m-cul:hover .mc rect,.m-cul:focus .mc rect{fill:#fff}.m-cul:focus{outline:none}
+.cu-mapnote{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;margin-top:14px;padding:16px 20px;border:1px solid var(--line);background:rgba(215,127,176,.05)}
+.cu-mapnote p{font-size:13.5px;line-height:1.6;color:#d8d1c1;margin:0}.cu-mapnote b{color:var(--ivory);font-weight:500}
+.cu-key i{display:block;width:14px;height:14px;background:#d77fb0;transform:rotate(45deg);border:1px solid #0b161a;margin:4px}
+@media(max-width:700px){.cu-mapnote{grid-template-columns:auto 1fr}.cu-mapnote .chip{grid-column:1/-1;justify-self:start}}
+.cpl-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:8px}.cpl-top .lsn{margin-bottom:0!important}.cpl-top small{color:var(--muted);font-size:12px}
+.cpl-intro{font-size:14px!important;color:var(--muted)!important}
+.cpl-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}.cpl-chips .chip small{opacity:.7;margin-left:4px}
+.cpl-h{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:30px 0 6px;font-weight:500}.cpl-h small{color:var(--muted);letter-spacing:0;margin-left:6px}
+.cpl-it{border-top:1px solid var(--line)}.cpl-it:last-of-type{border-bottom:1px solid var(--line)}
+.cpl-it summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:14px 0;align-items:center}
+.cpl-it summary::-webkit-details-marker{display:none}.cpl-it summary small{grid-column:1;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#d77fb0}
+.cpl-it summary b{grid-column:1;font-weight:400;font-size:17px;color:var(--ivory)}.cpl-it summary .pm{grid-row:1/3;grid-column:2}
+.cpl-b{padding:2px 0 20px}.cpl-b .lsn{margin-bottom:14px}.cpl-site{color:var(--gold);font-size:12px;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:3px;margin-top:6px}
+.cpl-chips .cpl-site{border:1px solid var(--line);padding:8px 14px;letter-spacing:.04em;text-transform:none;font-size:13px}
+.cm-where{color:#d77fb0}
+.f-cul{margin-top:34px}.f-cul h4{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;font-weight:500}
+.f-cul .chip{text-align:left}.f-cul .chip small{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#d77fb0;margin-bottom:2px}
 </style>
 </head>
 <body class="loading">
@@ -959,7 +982,6 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
       <li><a href="#patrimoine">Patrimoine</a></li>
       <li><a href="#fils">Fils du pays</a></li>
       <li><a href="#saveurs">Saveurs</a></li>
-      <li><a href="#culture">Culture</a></li>
       <li><a href="#artisanat">Artisanat</a></li>
       <li><a href="#pratique">Voyager</a></li>
     </ul></nav>
@@ -975,9 +997,8 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
   <a href="#patrimoine"><span>06</span>Patrimoine</a>
   <a href="#fils"><span>07</span>Fils du pays</a>
   <a href="#saveurs"><span>08</span>Saveurs</a>
-  <a href="#culture"><span>09</span>Récits et culture</a>
-  <a href="#artisanat"><span>10</span>Artisanat</a>
-  <a href="#pratique"><span>11</span>Voyager</a>
+  <a href="#artisanat"><span>09</span>Artisanat</a>
+  <a href="#pratique"><span>10</span>Voyager</a>
 </div>
 
 <!-- ================= HERO ================= -->
@@ -1443,46 +1464,11 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
   </div>
 </section>
 
-<!-- ================= RÉCITS ET CULTURE ================= -->
-<section class="section" id="culture">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="idx rv">09 — Récits et culture</span><h2 class="h-display h-l rv">Ce que l'on se<br><em class="gold">raconte</em></h2></div>
-      <p class="lead rv">Légendes des lieux, musiques des griots et des grands orchestres, fêtes de chaque région, animaux et arbres qui font la Guinée. Chaque récit peut s'écouter avec la voix française de votre appareil.</p>
-    </div>
-    <div class="tabs rv" role="tablist" id="ctabs">
-      <button class="tab on" role="tab" aria-selected="true" data-pane="c-leg">Légendes des lieux</button>
-      <button class="tab" role="tab" aria-selected="false" data-pane="c-mus">Musique</button>
-      <button class="tab" role="tab" aria-selected="false" data-pane="c-fete">Fêtes et festivals</button>
-      <button class="tab" role="tab" aria-selected="false" data-pane="c-nat">Faune et flore</button>
-    </div>
-    <div class="cpane on" id="c-leg" role="tabpanel">
-      <p class="cp-intro">Histoires, traditions orales et faits marquants rattachés aux lieux du guide, région par région. Touchez le nom d'un lieu pour ouvrir sa fiche.</p>
-      <div class="chips lg-chips"></div><p class="lg-n"></p><div class="lg-list"></div>
-    </div>
-    <div class="cpane" id="c-mus" role="tabpanel">
-      <p class="cp-intro">De la kora des griots mandingues aux orchestres de l'indépendance, la Guinée a donné à l'Afrique de l'Ouest certaines de ses musiques les plus célèbres. Les titres « à écouter » se trouvent chez tous les disquaires et sur les plateformes d'écoute.</p>
-      <h3 class="mu-h">Les instruments</h3><div class="mu-ins"></div>
-      <h3 class="mu-h">Ballets et grands orchestres</h3><div class="mu-ens"></div>
-      <h3 class="mu-h">Les voix de la Guinée</h3><div class="mu-art"></div>
-    </div>
-    <div class="cpane" id="c-fete" role="tabpanel">
-      <p class="cp-intro">Fêtes nationales, religieuses et traditionnelles, mois par mois. Touchez une fête pour lire sa description. Les dates changent d'une année à l'autre : confirmez-les sur place avant de vous déplacer.</p>
-      <div class="chips fe-chips"></div><div class="fe-cal"></div><div class="fe-mob"></div>
-    </div>
-    <div class="cpane" id="c-nat" role="tabpanel">
-      <p class="cp-intro">Trente espèces animales et végétales emblématiques, avec leur statut sur la Liste rouge de l'UICN et les lieux où les observer.</p>
-      <div class="chips na-chips"><button class="chip on" data-k="">Tout</button><button class="chip" data-k="faune">Faune</button><button class="chip" data-k="flore">Flore</button></div>
-      <div class="na-leg"></div><div class="na-grid"></div>
-    </div>
-  </div>
-</section>
-
 <!-- ================= ARTISANAT ================= -->
 <section class="section" id="artisanat">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="idx rv">10 — Artisanat</span><h2 class="h-display h-l rv">L'héritage<br><em class="gold">des grands empires</em></h2></div>
+      <div><span class="idx rv">09 — Artisanat</span><h2 class="h-display h-l rv">L'héritage<br><em class="gold">des grands empires</em></h2></div>
       <p class="lead rv">Fidèle à la tradition africaine, l'artisanat guinéen perpétue les métiers, les arts et les savoir-faire des grands empires ouest-africains.</p>
     </div>
     <div class="split">
@@ -1516,7 +1502,7 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
 <section class="section" id="pratique" style="background:var(--night)">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="idx rv">11 — Voyager</span><h2 class="h-display h-l rv">Préparer<br><em class="gold">son voyage</em></h2></div>
+      <div><span class="idx rv">10 — Voyager</span><h2 class="h-display h-l rv">Préparer<br><em class="gold">son voyage</em></h2></div>
       <p class="lead rv">Formalités, déplacements, frontières, santé, jours fériés, représentations diplomatiques et premiers mots en langues locales.</p>
     </div>
     <div class="clim-wrap rv">
@@ -2343,7 +2329,7 @@ $("#gmap-reg").addEventListener("click",e=>{const b=e.target.closest("button");i
 $("#gmap-out").addEventListener("click",()=>zoomRegion(""));
 gsvg.addEventListener("click",e=>{const p=e.target.closest(".m-pref,.m-npref");if(!p||e.target.closest(".m-pin"))return;const n=p.dataset.p;gsel=n;gsvg.querySelectorAll(".m-pref").forEach(x=>x.classList.toggle("sel",x.dataset.p===n&&x.classList.contains("m-pref")));gLegend();zoomTo(padView(prefGeo[n].b,.35),null);gleg.scrollTop=0});
 gleg.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.i)openSite(+b.dataset.i);else if(b.dataset.r)zoomRegion(b.dataset.r)});
-const LAYERS=[["no-pin","Sites"],["no-road","Routes"],["no-rail","Rail et bacs"],["no-tr","Aéroports et ports"],["no-riv","Fleuves"],["no-peak","Sommets"],["no-town","Villes"],["no-relief","Relief"],["no-npref","Nouvelles préfectures"],["on-rain","Saison des pluies"],["on-ant","Antennes mobiles"]];
+const LAYERS=[["no-pin","Sites"],["no-cul","Récits et culture"],["no-road","Routes"],["no-rail","Rail et bacs"],["no-tr","Aéroports et ports"],["no-riv","Fleuves"],["no-peak","Sommets"],["no-town","Villes"],["no-relief","Relief"],["no-npref","Nouvelles préfectures"],["on-rain","Saison des pluies"],["on-ant","Antennes mobiles"]];
 const layerBtn=l=>{const off=l[0].startsWith("on-");return `<button class="${off?"":"on"}" data-l="${l[0]}" aria-pressed="${!off}">${l[1]}</button>`};
 const toggleLayer=(can,l,on)=>l.startsWith("on-")?can.classList.toggle(l,on):can.classList.toggle(l,!on);
 $("#gmap-layers").innerHTML=LAYERS.map(layerBtn).join("");
@@ -2403,7 +2389,7 @@ $$(".rsvg").forEach(svg=>{const id=svg.dataset.r,v=padView(GEO.regions[id].b,.05
   const P=GEO.places[id],subs=GEO.subs.filter(u=>u.r===id),nV=P.filter(p=>p[3]<2).length,nH=P.length-nV,leg=svg.closest(".rmap").querySelector(".rleg");
   leg.innerHTML=`<div style="column-span:all;display:flex;flex-wrap:wrap;gap:10px 26px;margin-bottom:18px">${Object.entries(PK.city).filter(([k,v])=>v.r===id).map(([k,v])=>[k,v.t]).map(c=>`<a href="#conakry" data-city="${c[0]}" style="color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:11px;border-bottom:1px solid var(--gold);padding-bottom:4px">Plan de ${c[1]}, rue par rue →</a>`).join("")}</div>`+`<div class="lg-count"><span><b>${prefs.length}</b>préfectures</span><span><b>${subs.length}</b>sous-préfectures</span><span><b>${nV.toLocaleString("fr-FR")}</b>villes et villages</span><span><b>${nH.toLocaleString("fr-FR")}</b>hameaux</span></div>
     <label class="lg-find"><span>Trouver une localité</span><input type="search" list="dl-${id}" placeholder="Village, hameau, sous-préfecture…" autocomplete="off"><small aria-live="polite"></small></label><datalist id="dl-${id}"></datalist>
-    <h5>Calques</h5><div class="map-ctl lg-layers">${[["prefl","Préfectures"],["sub","Sous-préfectures"],["vil","Villes et villages"],["ham","Hameaux"],["lm","Repères (zoom ×3)"],["road","Routes"],["track","Pistes et sentiers"],["rail","Rail et bacs"],["tr","Aéroports et gares"],["pin","Sites"],["no-relief","Relief"],["no-npref","Nouvelles préfectures"],["on-rain","Saison des pluies"],["on-ant","Antennes mobiles"]].map(layerBtn).join("")}</div>
+    <h5>Calques</h5><div class="map-ctl lg-layers">${[["prefl","Préfectures"],["sub","Sous-préfectures"],["vil","Villes et villages"],["ham","Hameaux"],["lm","Repères (zoom ×3)"],["road","Routes"],["track","Pistes et sentiers"],["rail","Rail et bacs"],["tr","Aéroports et gares"],["pin","Sites"],["no-cul","Récits et culture"],["no-relief","Relief"],["no-npref","Nouvelles préfectures"],["on-rain","Saison des pluies"],["on-ant","Antennes mobiles"]].map(layerBtn).join("")}</div>
     ${(GEO.lm||{})[id]?.length?`<h5>Repères (à partir du zoom ×3)</h5>${Object.keys(LML).filter(k=>GEO.lm[id].some(p=>p[2]===k)).map(k=>`<div class="lg-row"><i class="lg-dot lg-ic" style="background:${LMC[k]}">${LMG[k]||""}</i>${LML[k]} <small class="muted" style="margin-left:auto">${GEO.lm[id].filter(p=>p[2]===k).length}</small></div>`).join("")}`:""}
     <h5>Sites localisés</h5>${pins.length?pinList(pins):'<p class="muted small">Aucun site localisé précisément.</p>'}
     <h5>Préfectures</h5><div class="chips">${prefs.map(n=>sitesOfPref(n).length?`<button class="chip" data-p="${esc(n)}">${n} · ${sitesOfPref(n).length}</button>`:`<span class="chip" style="opacity:.45">${n}</span>`).join("")}</div>`+legendSymbols(true)+legendNet(true)+legendExtra(id)+LGNOTE+LGNOTE2+LGNET;
@@ -2649,7 +2635,7 @@ document.addEventListener("click",e=>{const b=e.target.closest(".sb");if(b)openS
 PIN.forEach((p,i)=>{const b=$(`.sb[data-i="${p.site.i}"]`);if(b)b.insertAdjacentHTML("beforeend",`<span class="pin-no" title="Localisé sur la carte">◉</span>`)});
 const mh=location.hash.match(/^#lieu-(\d+)$/);if(mh)setTimeout(()=>openSite(+mh[1]),1200);
 
-/* ===== Récits et culture: timeline, portraits, legends, music, festivals, nature, recipes, read-aloud =====
+/* ===== Récits et culture: timeline, portraits, recipes, read-aloud, and every story anchored to the maps and place sheets =====
    Inlined by build.py at the end of the app script; uses the app's helpers ($, $$, esc, nrm, img, INFO, SITES, openSite, host, unz, PK, GEO, RCOL). */
 let CUL=null;
 try{CUL=PK.cul?JSON.parse(new TextDecoder().decode(await unz(PK.cul))):null}catch(err){CUL=null}
@@ -2726,48 +2712,106 @@ if(sons){$$(".son",sons).forEach(card=>{const n=card.querySelector("h3").textCon
   sons.addEventListener("click",e=>{const b=e.target.closest(".son-more");if(b)openMod(figHtml(CUL.fig[+b.dataset.f]))});
   const ld=$("#fils .lead");if(ld)ld.textContent=`Bâtisseurs d'empires, résistants, lettrés, artistes et pionnières : ${$$(".son",sons).length} figures qui ont marqué la Guinée. Ouvrez un portrait pour lire son histoire, ou l'écouter.`}
 
-/* --- tabs of the « Récits et culture » section --- */
-const ctabs=$("#ctabs");
-ctabs?.addEventListener("click",e=>{const b=e.target.closest(".tab");if(!b)return;$$(".tab",ctabs).forEach(x=>{const on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-selected",String(on))});$$("#culture .cpane").forEach(p=>p.classList.toggle("on",p.id===b.dataset.pane))});
+/* --- culture tied to places: every story, festival, figure, music, species and event is anchored to a town,
+   sous-préfecture, summit or site of the maps (or to its region, or to the whole country) --- */
+const NK=s=>" "+String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[’']/g," ").replace(/[^a-z0-9]+/g," ").trim()+" ";
+const TY={legende:"Légende",tradition_orale:"Tradition orale",tradition:"Tradition orale",histoire:"Histoire",fait_marquant:"Fait marquant",anecdote:"Anecdote"};
+const near=(x,y)=>{let b=null,bd=Infinity;GEO.subs.forEach(u=>{const d=(u.lx-x)**2+(u.ly-y)**2;if(d<bd){bd=d;b=u}});return b||{r:"",p:""}};
+const GAZ=(()=>{const L=[],seen=new Set(),add=(n,x,y,r,p,k,site)=>{const q=NK(n);if(q.length<6||seen.has(q))return;seen.add(q);L.push({n,q,x,y,r,p,k,site})};
+  GEO.towns.forEach(t=>{const s=near(t.x,t.y);add(t.n,t.x,t.y,(prefGeo[t.n]||{}).r||s.r,t.n,t.cap?"Capitale":"Chef-lieu de préfecture")});
+  GEO.subs.forEach(u=>add(u.n,u.lx,u.ly,u.r,u.p,"Sous-préfecture"));
+  PIN.forEach(p=>add(p.s,p.x,p.y,p.site.reg,p.site.pref,"Site du guide",p.site.i));
+  GEO.peaks.forEach(p=>{const s=near(p.x,p.y);add(p.n,p.x,p.y,s.r,s.p,"Sommet")});return L})();
+const gazOf=n=>GAZ.find(g=>g.n===n);
+/* places that the texts name without a map label of their own: shown beside the nearest labelled place */
+const ALIAS=[[/ nimba /,"Mont Nimba"],[/ ziama | kpoda /,"Sérédou","Massif du Ziama"],[/ haut niger | mafou /,"Sandenia","Parc national du Haut-Niger"],
+  [/ tristao | katrack | alcatraz /,"Kanfarandé","Îles Tristao et d'Alcatraz"],[/ camayenne | camp boiro | kaloum /,"Conakry"]];
+const REGRX={haute:/ haute guinee | haut niger | mande | mandingue | malinke | maninka /,moyenne:/ moyenne guinee | fouta | peul | peule | pular /,
+  forestiere:/ forestiere | sud est | kissi | kpelle | toma | loma | guerze /,basse:/ basse guinee | littoral | cote | cotiere | soussou | baga | estuaire | estuaires | mangrove /};
+const ANC=new Map(),REGB={basse:[],moyenne:[],haute:[],forestiere:[]},NAT=[],CI=[];
+const anchor=(g,label)=>{const key=label||g.n;if(!ANC.has(key)){const o=label?14:0;ANC.set(key,{key,n:key,x:g.x+o,y:g.y-o,r:g.r,p:g.p,k:label?"Lieu":g.k,site:label?undefined:g.site,items:[]})}return ANC.get(key)};
+const placeIt=(it,text,regText)=>{let T=NK(text);T=T.replace(/ (empire du|royaume du|du|au|le|vers le) mali /g," ");const A=new Set();
+  GAZ.forEach(g=>{if(T.includes(g.q))A.add(anchor(g))});
+  ALIAS.forEach(([rx,at,label])=>{const g=gazOf(at);if(g&&rx.test(T))A.add(anchor(g,label))});
+  it.a=[...A].slice(0,6);it.a.forEach(a=>a.items.push(it));
+  it.r=it.a.length?[...new Set(it.a.map(a=>a.r))]:Object.keys(REGRX).filter(k=>REGRX[k].test(NK(regText??text)));
+  if(!it.a.length){if(it.r.length&&it.r.length<4)it.r.forEach(k=>REGB[k].push(it));else NAT.push(it)}CI.push(it)};
+CUL.fete.forEach((x,i)=>{const it={t:"fete",x,n:x.n};if(x.g===0){it.a=[];it.r=[];NAT.push(it);CI.push(it)}else placeIt(it,x.n+" ; "+x.l,x.l+" "+FETEG[x.g])});
+CUL.fig.forEach(x=>placeIt({t:"fig",x,n:x.n},x.l.join(" ; "),x.g));
+CUL.mus.ins.forEach(x=>placeIt({t:"ins",x,n:x.n},x.pe+" ; "+x.x,x.pe));
+CUL.mus.ens.forEach(x=>placeIt({t:"ens",x,n:x.n},x.d+" ; "+x.x));
+CUL.mus.art.forEach(x=>placeIt({t:"art",x,n:x.n},x.x));
+CUL.esp.forEach(x=>placeIt({t:"esp",x,n:x.n},x.o));
+CUL.ev.forEach(x=>placeIt({t:"ev",x,n:x.t},x.t+" ; "+x.x));
+CUL.plat.forEach(x=>{const it={t:"plat",x,n:x.n,a:[],r:regOf(x.g)};(it.r.length?it.r:[]).forEach(k=>REGB[k].push(it));if(!it.r.length)NAT.push(it);CI.push(it)});
+/* legends of the guide's places: on the site when it is pinned, otherwise on its préfecture's chief town */
+SITES.filter(x=>INFO.leg[x.i]).forEach(x=>{const pin=PIN.find(p=>p.site.i===x.i),g=pin?gazOf(pin.s):gazOf(x.pref);const it={t:"leg",x,n:x.s,a:[],r:[x.reg]};
+  if(g){const a=anchor(g);it.a=[a];a.items.push(it)}else REGB[x.reg].push(it);CI.push(it)});
 
-/* --- 9 & 10. legends to read and listen to, region by region --- */
-const legs=$("#c-leg");
-if(legs){const TY={legende:"Légende",tradition_orale:"Tradition orale",tradition:"Tradition orale",histoire:"Histoire",fait_marquant:"Fait marquant",anecdote:"Anecdote"};
-  const items=SITES.filter(x=>INFO.leg[x.i]);
-  legs.querySelector(".lg-chips").innerHTML=Object.entries(REGN).map(([k,l],j)=>`<button class="chip${j?"":" on"}" data-r="${k}">${l} <small>${items.filter(x=>x.reg===k).length}</small></button>`).join("");
-  legs.querySelector(".lg-list").innerHTML=items.map(x=>`<article class="lg-card sayable" data-r="${x.reg}"${x.reg==="basse"?"":" hidden"}><header><button class="lg-place sb-link" data-i="${x.i}"><b class="say cu-idx">${esc(x.s)}</b><small>Préfecture de ${esc(x.pref)}</small></button>${lsn()}</header>
-    ${INFO.leg[x.i].e.map(e=>`<div class="lg-el"><span class="ty ${e[0]}">${TY[e[0]]||esc(e[0])}</span><b class="say">${esc(e[1])}</b><p class="say">${esc(e[2])}</p></div>`).join("")}</article>`).join("");
-  const missing=SITES.length-items.length;legs.querySelector(".lg-n").textContent=`${items.length} lieux racontés sur ${SITES.length}. Pour les ${missing} autres, aucune légende écrite n'a été trouvée : ouvrez leur fiche pour en proposer une.`;
-  legs.addEventListener("click",e=>{const c=e.target.closest(".lg-chips .chip");if(c){TTS.stop();$$(".lg-chips .chip",legs).forEach(x=>x.classList.toggle("on",x===c));$$(".lg-card",legs).forEach(a=>{a.hidden=a.dataset.r!==c.dataset.r});return}
-    const p=e.target.closest(".lg-place");if(p)openSite(+p.dataset.i)})}
+const KIND={leg:"Légendes et récits",fete:"Fêtes et festivals",fig:"Grandes figures",ins:"Instruments",ens:"Ballets et orchestres",art:"Voix de la Guinée",esp:"Faune et flore",ev:"Histoire",plat:"Saveurs"};
+const KORD=["leg","fete","fig","ev","ins","ens","art","esp","plat"];
+const PTYP={plat:"Plat",sauce:"Sauce",accompagnement:"Accompagnement",boisson:"Boisson",dessert:"Douceur"};
+const listen=a=>a&&a.length?`<div class="mu-ec"><small>À écouter</small>${a.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:"";
+const where=it=>it.a.length?it.a.map(a=>a.n).join(", "):it.r.length?it.r.map(k=>REGN[k]).join(", "):"Toute la Guinée";
+/* one item's content: [kicker, meta, paragraphs, extra html, sources] */
+function itemParts(it){const x=it.x;switch(it.t){
+  case"leg":return["Lieu raconté",`Préfecture de ${esc(x.pref)} · ${esc(x.regName)}`,[],INFO.leg[x.i].e.map(e=>`<div class="lg-el"><span class="ty ${e[0]}">${TY[e[0]]||esc(e[0])}</span><b class="say">${esc(e[1])}</b><p class="say">${esc(e[2])}</p></div>`).join("")+`<button type="button" class="cpl-site" data-i="${x.i}">Ouvrir la fiche du lieu →</button>`,INFO.leg[x.i].s];
+  case"fete":return[esc(FETEG[x.g]),`${esc(x.l)} · ${esc(x.pe)}`,[x.x],"",x.s];
+  case"fig":return["Portrait",esc(x.d),[x.z,...x.p],x.l.length?`<h5 class="cm-h">Lieux de mémoire</h5><ul class="cm-ul">${x.l.map(l=>`<li>${esc(l)}</li>`).join("")}</ul><p class="cm-note">Les dates anciennes et certains épisodes relèvent de la tradition orale et restent discutés.</p>`:"",x.s];
+  case"ins":return["Instrument",esc(x.pe),[x.x],"",x.s];
+  case"ens":return["Ballet et orchestre",esc(x.d),[x.x],listen(x.e),x.s];
+  case"art":return["Voix de la Guinée",esc(x.d),[x.x],listen(x.e),x.s];
+  case"esp":return[x.k==="faune"?"Faune":"Flore",`<i>${esc(x.sc)}</i> · <span class="iucn ${x.c||"na"}">${x.c||"—"}</span> ${esc(x.st)}`,x.p,`<h5 class="cm-h">Où l'observer</h5><p class="say">${esc(x.o)}</p>${x.a?`<h5 class="cm-h">À savoir</h5><p class="say">${esc(x.a)}</p>`:""}<p class="cm-note">Observez la faune avec un guide agréé, à distance, sans nourrir ni déranger les animaux.</p>`,x.s];
+  case"ev":return["Histoire · "+esc(PER[x.p]||""),esc(x.d),[x.x],"",x.s];
+  case"plat":return[PTYP[x.k]||esc(x.k),x.an?esc(x.an):"",[x.x,x.g],`<div class="rc-cols">${x.i.length?`<div><h5>Ingrédients <small>pour 4 personnes</small></h5><ul class="say">${x.i.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`:""}${x.e.length?`<div><h5>Préparation</h5><ol class="say">${x.e.map(t=>`<li>${esc(t)}</li>`).join("")}</ol></div>`:""}</div>`,x.s]}}
+const itemModal=it=>{const[k,meta,ps,extra,src]=itemParts(it);return modBody(k,it.n,meta+(meta?" · ":"")+`<span class="cm-where">${esc(where(it))}</span>`,"",ps.filter(Boolean),extra,src)};
+const itemRow=it=>{const[k,meta,ps,extra,src]=itemParts(it);return`<details class="cpl-it sayable"><summary><small>${k}</small><b class="say">${esc(it.n)}</b><span class="pm"></span></summary>
+  <div class="cpl-b">${meta?`<p class="cm-meta">${meta}</p>`:""}${lsn()}${ps.filter(Boolean).map(p=>`<p class="say">${esc(p)}</p>`).join("")}${extra}${srcs(src)}</div></details>`};
+const groups=items=>KORD.map(t=>{const L=items.filter(it=>it.t===t);return L.length?`<h4 class="cpl-h">${KIND[t]} <small>${L.length}</small></h4>${L.map(itemRow).join("")}`:""}).join("");
+const MOISL=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+/* panel of a place (anchor key), of a region ("r:basse") or of the whole country ("nat") */
+function placeHtml(key){let title,meta,items,intro="";
+  if(key==="nat"){title="Toute la Guinée";meta="Fêtes nationales et religieuses, instruments, orchestres et histoire du pays";
+    items=[...NAT].sort((a,b)=>a.t==="fete"&&b.t==="fete"?(a.x.m||13)-(b.x.m||13):0);intro=`<p class="cpl-intro">Les fêtes sont classées par mois. Les fêtes musulmanes suivent le calendrier lunaire et avancent d'environ onze jours chaque année : vérifiez les dates sur place.</p>`}
+  else if(key.startsWith("r:")){const r=key.slice(2);title=REGN[r];meta="Récits et traditions de toute la région, sans lieu précis";items=REGB[r];
+    const there=[...ANC.values()].filter(a=>a.r===r).sort((a,b)=>b.items.length-a.items.length);
+    intro=there.length?`<p class="cpl-intro">Lieux de la région qui ont leurs propres récits :</p><div class="cpl-chips">${there.map(a=>`<button type="button" class="chip" data-c="${esc(a.key)}">${esc(a.n)} <small>${a.items.length}</small></button>`).join("")}</div>`:""}
+  else{const a=ANC.get(key);if(!a)return"";title=a.n;meta=`${esc(a.k)}${a.p&&a.p!==a.n?" · préfecture de "+esc(a.p):""}${a.r?" · "+REGN[a.r]:""}`;items=a.items;
+    intro=`<div class="cpl-chips"><button type="button" class="chip cpl-map" data-x="${a.x}" data-y="${a.y}">◎ Voir sur la carte</button>${a.site!==undefined?`<button type="button" class="chip cpl-site" data-i="${a.site}">Fiche du lieu</button>`:""}${a.r&&REGB[a.r].length?`<button type="button" class="chip" data-c="r:${a.r}">Toute la ${REGN[a.r]} <small>${REGB[a.r].length}</small></button>`:""}</div>`}
+  return`<div class="sayable cpl"><span class="cm-k">Récits et culture</span><h3 class="say">${esc(title)}</h3><p class="cm-meta">${meta}</p>
+    <div class="cpl-top">${lsn()}<small>${TTS.ok?"Écouter lit tout ce qui suit ; chaque récit a aussi son propre bouton.":""}</small></div>${intro}${groups(items)}</div>`}
+const openPlace=key=>{const h=placeHtml(key);if(h)openMod(h)};
+cmb.addEventListener("click",e=>{const c=e.target.closest("[data-c]");if(c){openPlace(c.dataset.c);return}
+  const s=e.target.closest(".cpl-site");if(s){cmod.close();openSite(+s.dataset.i);return}
+  const m=e.target.closest(".cpl-map");if(m){cmod.close();closeSiteIfOpen();showOnMap(+m.dataset.x,+m.dataset.y)}});
+const closeSiteIfOpen=()=>{if(fiche.classList.contains("on"))$("#fiche .x").click()};
+const showOnMap=(x,y)=>{const w=120;gcan.classList.remove("no-cul");const lb=$('#gmap-layers [data-l="no-cul"]');if(lb){lb.classList.add("on");lb.setAttribute("aria-pressed","true")}
+  gcan.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});setTimeout(()=>zoomTo(padView([x-w/2,y-w/2,x+w/2,y+w/2],.05),null),reduce?0:500)};
 
-/* --- 16. music --- */
-const mus=$("#c-mus");
-if(mus){const M=CUL.mus,lis=a=>a&&a.length?`<div class="mu-ec"><small>À écouter</small>${a.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:"";
-  mus.querySelector(".mu-ins").innerHTML=M.ins.map(x=>`<div class="mu-c sayable"><small>${esc(x.pe)}</small><h4 class="say cu-idx">${esc(x.n)}</h4><p class="say">${esc(x.x)}</p><div class="mu-f">${lsn()}</div>${srcs(x.s)}</div>`).join("");
-  mus.querySelector(".mu-ens").innerHTML=M.ens.map(x=>`<div class="mu-c sayable"><small>${esc(x.d)}</small><h4 class="say cu-idx">${esc(x.n)}</h4><p class="say">${esc(x.x)}</p>${lis(x.e)}<div class="mu-f">${lsn()}</div>${srcs(x.s)}</div>`).join("");
-  mus.querySelector(".mu-art").innerHTML=M.art.map(x=>`<div class="mu-c sayable"><small>${esc(x.d)}</small><h4 class="say cu-idx">${esc(x.n)}</h4><p class="say">${esc(x.x)}</p>${lis(x.e)}<div class="mu-f">${lsn()}</div>${srcs(x.s)}</div>`).join("")}
+/* markers on the national map and on the four regional maps */
+const mark=(a,cls,label)=>`<g class="z m-cul${cls}" data-x="${a.x.toFixed(1)}" data-y="${a.y.toFixed(1)}" data-c="${esc(a.key)}" tabindex="0" role="button" aria-label="${esc(label)}"><title>${esc(label)}</title><g class="mc" transform="translate(10 -12)"><rect x="-7.5" y="-7.5" width="15" height="15" rx="3" transform="rotate(45)"/><text y="3.4">${a.items.length}</text></g></g>`;
+function cuMarks(svg,focus){svg.querySelectorAll(".m-cul").forEach(m=>m.remove());const sym=svg.querySelector(".m-sym");if(!sym)return;
+  let s=[...ANC.values()].filter(a=>!focus||a.r===focus).sort((a,b)=>a.items.length-b.items.length).map(a=>mark(a,"",`${a.n} : ${a.items.length} récit${a.items.length>1?"s":""} et repères culturels`)).join("");
+  if(!focus)s+=Object.entries(CUL.rpt).filter(([k])=>REGB[k].length).map(([k,[x,y]])=>mark({key:"r:"+k,x,y:y+40,items:REGB[k]}," reg",`${REGN[k]} : ${REGB[k].length} récits et traditions de toute la région`)).join("");
+  sym.insertAdjacentHTML("beforeend",s);if(svg._v)setView(svg,svg._v)}
+[gsvg,...$$(".rsvg")].forEach(svg=>{cuMarks(svg,svg===gsvg?"":svg.dataset.r);
+  svg.addEventListener("click",e=>{const m=e.target.closest(".m-cul");if(!m)return;e.stopPropagation();e.preventDefault();openPlace(m.dataset.c)},true);
+  svg.addEventListener("keydown",e=>{const m=e.target.closest(".m-cul");if(m&&(e.key==="Enter"||e.key===" ")){e.preventDefault();e.stopPropagation();openPlace(m.dataset.c)}},true)});
+$("#gmap-layers")?.insertAdjacentHTML("afterend",`<div class="cu-mapnote rv in"><span class="cu-key" aria-hidden="true"><i></i></span><p><b>Récits et culture sur la carte.</b> Chaque losange rose porte le nombre de légendes, fêtes, figures, musiques, espèces et événements rattachés au lieu : touchez-le pour les lire ou les écouter. Les grands losanges réunissent ce qui concerne toute une région.</p><button type="button" class="chip" data-nat>Toute la Guinée <small>${NAT.length}</small></button></div>`);
+$(".cu-mapnote [data-nat]")?.addEventListener("click",()=>openPlace("nat"));
 
-/* --- 14. calendar of festivals --- */
-const fete=$("#c-fete");
-if(fete){const F=CUL.fete;let fg="";
-  fete.querySelector(".fe-chips").innerHTML=`<button class="chip on" data-g="">Toute la Guinée</button>`+FETEG.map((l,i)=>`<button class="chip" data-g="${i}"><i class="fg g${i}"></i>${l}</button>`).join("");
-  const item=(x,i)=>`<button class="fe-it g${x.g}" data-i="${i}"><i class="fg g${x.g}"></i><b>${esc(x.n)}</b><small>${esc(x.l)}</small></button>`;
-  const draw=()=>{const L=F.map((x,i)=>[x,i]).filter(([x])=>fg===""||x.g===+fg);
-    fete.querySelector(".fe-cal").innerHTML=MOIS.map((m,k)=>{const it=L.filter(([x])=>x.m===k+1);return`<div class="fe-m${it.length?"":" empty"}"><h5>${m}</h5>${it.map(([x,i])=>item(x,i)).join("")||"<span class=\"fe-none\">—</span>"}</div>`}).join("");
-    const mob=L.filter(([x])=>!x.m);fete.querySelector(".fe-mob").innerHTML=mob.length?`<h4>Dates mobiles ou variables</h4><p class="small muted">Les fêtes musulmanes suivent le calendrier lunaire et avancent d'environ onze jours chaque année ; d'autres fêtes dépendent des récoltes ou des pluies. Vérifiez les dates sur place.</p><div class="fe-mobl">${mob.map(([x,i])=>item(x,i)).join("")}</div>`:""};
-  fete.addEventListener("click",e=>{const c=e.target.closest(".fe-chips .chip");if(c){fg=c.dataset.g;$$(".fe-chips .chip",fete).forEach(x=>x.classList.toggle("on",x===c));draw();return}
-    const b=e.target.closest(".fe-it");if(b){const x=F[+b.dataset.i];openMod(modBody(esc(FETEG[x.g]),x.n,`${esc(x.l)} · ${esc(x.pe)}`,"",[x.x],"",x.s))}});draw()}
+/* the place's sheet lists the culture of its préfecture and of its region */
+const prevRep2=window.__report;
+window.__report=x=>{prevRep2(x);const f=$("#fiche");if(!f)return;f.querySelector(".f-cul")?.remove();
+  const here=[...ANC.values()].filter(a=>a.p===x.pref||a.site===x.i),items=[...new Set(here.flatMap(a=>a.items))].filter(it=>!(it.t==="leg"&&it.x.i===x.i)),reg=REGB[x.reg]||[];
+  if(!items.length&&!reg.length)return;const chip=it=>`<button type="button" class="chip" data-ci="${CI.indexOf(it)}"><small>${KIND[it.t]}</small>${esc(it.n)}</button>`;
+  const box=`<div class="f-cul"><h4>Culture autour de ce lieu</h4>${items.length?`<p class="small muted">Préfecture de ${esc(x.pref)}</p><div class="cpl-chips">${items.slice(0,14).map(chip).join("")}</div>`:""}
+    ${reg.length?`<p class="small muted">Toute la ${esc(x.regName)}</p><div class="cpl-chips">${reg.slice(0,8).map(chip).join("")}<button type="button" class="chip on" data-c="r:${x.reg}">Tout voir · ${reg.length}</button></div>`:""}</div>`;
+  (f.querySelector(".f-legs")||f.querySelector(".f-text")).insertAdjacentHTML("afterend",box)};
+$("#fiche")?.addEventListener("click",e=>{const b=e.target.closest(".f-cul [data-ci],.f-cul [data-c]");if(!b)return;if(b.dataset.c)openPlace(b.dataset.c);else openMod(itemModal(CI[+b.dataset.ci]))});
 
-/* --- 13. fauna and flora --- */
-const nat=$("#c-nat");
-if(nat){const E=CUL.esp;let nk="";
-  const card=(x,i)=>`<div class="na-c" data-k="${x.k}"><div class="na-top"><span class="iucn ${x.c||"na"}" title="${esc(x.st)}">${x.c||"—"}</span><small>${x.k==="faune"?"Faune":"Flore"}</small></div>
-    <h4 class="cu-idx">${esc(x.n)}</h4><i class="na-sc">${esc(x.sc)}</i><p class="na-o"><b>Où ?</b> ${esc(x.o)}</p>${x.a?`<p class="na-a">${esc(x.a)}</p>`:""}<button class="son-more" data-i="${i}">Lire la fiche →</button></div>`;
-  nat.querySelector(".na-grid").innerHTML=E.map(card).join("");
-  nat.querySelector(".na-leg").innerHTML=Object.entries(IUCN).map(([k,l])=>`<span><span class="iucn ${k}">${k}</span>${l}</span>`).join("")+`<span><span class="iucn na">—</span>Non évalué ou statut non établi</span>`;
-  nat.addEventListener("click",e=>{const c=e.target.closest(".na-chips .chip");if(c){nk=c.dataset.k;$$(".na-chips .chip",nat).forEach(x=>x.classList.toggle("on",x===c));$$(".na-c",nat).forEach(a=>{a.hidden=!!nk&&a.dataset.k!==nk});return}
-    const b=e.target.closest(".son-more");if(b){const x=E[+b.dataset.i];openMod(modBody(x.k==="faune"?"Faune":"Flore",x.n,`<i>${esc(x.sc)}</i> · Statut UICN : ${esc(x.st)}`,"",x.p,`<h4 class="cm-h">Où l'observer</h4><p class="say">${esc(x.o)}</p>${x.a?`<h4 class="cm-h">À savoir</h4><p class="say">${esc(x.a)}</p>`:""}<p class="cm-note">Observez la faune avec un guide agréé, à distance, sans nourrir ni déranger les animaux.</p>`,x.s))}})}
+/* the site search finds every story and opens it where it lives */
+window.__cuIndex=()=>CI.map(it=>({t:it.n,s:`${KIND[it.t]} · ${where(it)}`,open:()=>openMod(itemModal(it))}));
 
 /* --- 15. recipe book with the map of regional flavours --- */
 const rec=$("#recettes");
@@ -2786,10 +2830,8 @@ if(rec){const P=CUL.plat,TYP={plat:"Plat",sauce:"Sauce",accompagnement:"Accompag
   rec.addEventListener("keydown",e=>{const p=e.target.closest(".rc-reg");if(p&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(p.dataset.r)}});draw()}
 
 /* --- make search hits visible: switch tab, region or filter, open the item --- */
-window.__reveal=el=>{if(!el||!el.closest)return;const cp=el.closest(".cpane");if(cp&&!cp.classList.contains("on"))$(`#ctabs .tab[data-pane="${cp.id}"]`)?.click();
-  const lc=el.closest(".lg-card");if(lc&&lc.hidden)$(`#c-leg .lg-chips .chip[data-r="${lc.dataset.r}"]`)?.click();
+window.__reveal=el=>{if(!el||!el.closest)return;
   const fe=el.closest(".fr-ev");if(fe){if(fe.hidden){const f=$("#frise");f.querySelector("input").value="";f.querySelector("input").dispatchEvent(new Event("input"));f.querySelector(".fr-chips .chip")?.click()}if(fe.querySelector(".fr-b").hidden)fe.querySelector(".fr-h").click()}
-  const na=el.closest(".na-c");if(na&&na.hidden)$("#c-nat .na-chips .chip")?.click();
   const rc=el.closest(".rc-it");if(rc){if(rc.hidden)$("#recettes .rc-all")?.click();rc.open=true}};
 }
 
@@ -3038,6 +3080,7 @@ const buildIndex=()=>{const out=[],seen=new Set(),add=(t,s,el)=>{t=t.replace(/\s
   $$(".pref").forEach(p=>{const h=p.querySelector("h4").childNodes[0].textContent.trim(),reg=p.closest(".region")?.querySelector("h2")?.textContent||"";add(h,"Préfecture · "+reg,p);p.querySelectorAll("li").forEach(li=>{const b=li.querySelector(".sb"),x=b?SITES[+b.dataset.i]:null;add(b?x.s:li.textContent,h+" · "+reg,li);if(x&&x.doc){const o=out[out.length-1];if(o&&o.el===li)o.n+=" "+norm([...(x.doc.p||[]),x.doc.r||""].join(" "))}})});
   if(PK.idx){const ck=$("#cky"),M=new Map();PK.idx.forEach(r=>{add(r[0],r[1],ck);M.set(r[0]+"|"+r[1],r[2])});out.forEach(o=>{if(o.el===ck){o.cky=o.t;o.city=M.get(o.t+"|"+o.s)||"conakry"}})}
   $$(".region h2,.section h2,.story h3,.card h4,.food h3,.son h3,.people h3,.ev h4,.music h5,.eat h4,.itin h4,.hb b,#tentative li,.crafts-reg h4,.mask-names span,.cu-idx").forEach(el=>add(el.textContent,secName(el),el));
+  (window.__cuIndex?window.__cuIndex():[]).forEach(o=>{const n0=out.length;add(o.t,o.s,null);if(out.length>n0)out[out.length-1].open=o.open});
   return out};
 const sxo=$("#sx"),sxq=$("#sxq"),sxr=$("#sxr");let sxLast=null;
 const openSx=()=>{INDEX=INDEX||buildIndex();if(!sxq.value)$("#sxhint").textContent=`${$$(".pref li").length} sites dans ${$$(".pref").length} préfectures, l'histoire, la culture, la cuisine… Touche « / » pour ouvrir, Échap pour fermer.`;sxLast=document.activeElement;sxo.classList.add("on");document.body.style.overflow="hidden";setTimeout(()=>sxq.focus(),60)};
@@ -3047,7 +3090,7 @@ sxq.addEventListener("input",()=>{const q=norm(sxq.value.trim());if(q.length<2){
   const hits=INDEX.filter(e=>e.n.includes(q)).sort((a,b)=>{const ia=norm(a.t).indexOf(q),ib=norm(b.t).indexOf(q);return (ia<0?999:ia)-(ib<0?999:ib)}).slice(0,40);
   $("#sxhint").style.display=hits.length?"none":"";if(!hits.length)$("#sxhint").textContent="Aucun résultat. Essayez un autre mot.";
   sxr.innerHTML=hits.map((h,i)=>`<li><a href="#" data-i="${INDEX.indexOf(h)}"><span>${hl(h.t,q)}${norm(h.t+" "+h.s).includes(q)?"":' <em style="color:var(--muted);font-size:12px">(dans la fiche)</em>'}</span><small>${esc(h.s)}</small></a></li>`).join("")});
-sxr.addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;e.preventDefault();const hit=INDEX[+a.dataset.i],el=hit.el;closeSx();
+sxr.addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;e.preventDefault();const hit=INDEX[+a.dataset.i],el=hit.el;closeSx();if(hit.open){hit.open();return}
   if(hit.cky){el.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});setTimeout(()=>window.cityFind&&window.cityFind(hit.city,hit.cky),reduce?50:700);return}const sb=el.querySelector&&el.querySelector(".sb");if(sb){openSite(+sb.dataset.i);return}
   const tab=el.closest(".pane");if(tab&&!tab.classList.contains("on"))$(`#ptabs .tab[data-pane="${tab.id}"]`)?.click();
   if(window.__reveal)window.__reveal(el);

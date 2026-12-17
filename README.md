@@ -13,7 +13,7 @@ Il est construit à partir du *Guide touristique de la Guinée 2023* de l'Office
 - Relief ombré, calque « saison des pluies », antennes mobiles recensées dans OpenStreetMap.
 - Export de chaque carte en PDF A4 ou A3 et en image PNG ; bouton « Signaler une erreur » sur chaque fiche.
 - Découpage administratif après la réforme du 20 août 2026 : 9 régions administratives et Conakry, 44 préfectures ; les 11 nouvelles préfectures sont esquissées par leur sous-préfecture homonyme en attendant les tracés officiels.
-- Récits et culture : frise chronologique interactive, 18 grandes figures, légendes des lieux, musique (instruments, ensembles, artistes), calendrier des fêtes, faune et flore avec statut UICN, carnet de 16 recettes et carte des saveurs ; lecture à voix haute avec la voix française de l'appareil.
+- Récits et culture rattachés aux lieux : légendes, fêtes, figures, musique, faune et flore et événements sont posés sur les cartes (calque « Récits et culture », losanges roses par localité et par région) et listés dans la fiche de chaque lieu ; frise chronologique, portraits et carnet de recettes ; lecture à voix haute avec la voix française de l'appareil.
 - Langues : lexiques de six langues dont le kissi, écoute approximative de chaque mot, transcription automatique du pular en adlam et du malinké en N'ko, cartes mémoire et quiz.
 - Ambassades et organisations internationales, guide pratique 2026, annuaire neutre de l'hébergement, lexiques soussou, pular, malinké, kpèlè et toma.
 
@@ -48,7 +48,7 @@ Ces étapes demandent `shapely` (`pip install shapely`) et un accès à l'API Ov
 | Fiches des lieux | `mksitedoc.py` → `sitedoc.json` |
 | Ambassades, guide, hôtels, lexiques, légendes | `mkinfo.py` → `site/info.json`, à partir des recherches dans `dl_res/` et `dl_legends/` |
 | Lexique kissi | liste vérifiée dans `lang/kissi.json`, fusionnée par `mkinfo.py` ; écoute, adlam, N'ko, cartes et quiz dans `site/lang.js` ; polices sous-ensemble dans `site/fonts/` |
-| Récits et culture | `mkculture.py` → `site/culture.json`, à partir des recherches dans `dl_culture/` (frise, figures, faune et flore, fêtes, recettes, musique, nouvelles légendes) ; le code de la section est dans `site/culture.js` |
+| Récits et culture | `mkculture.py` → `site/culture.json`, à partir des recherches dans `dl_culture/` (frise, figures, faune et flore, fêtes, recettes, musique, nouvelles légendes) ; le rattachement aux localités (villes, sous-préfectures, sommets, sites) et aux régions se fait dans `site/culture.js` |
 | Photos | `assets_orig/` (originaux) → `assets/` (1 280 px max, JPEG qualité 72) |
 
 ## Sources et licences des données

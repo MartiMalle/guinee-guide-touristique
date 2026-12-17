@@ -18,7 +18,7 @@
 11. Frise chronologique interactive de l'histoire de la Guinée. *(réalisé : 53 repères, filtres par période, recherche, 17/12/2026.)*
 12. Portraits des grandes figures (Samory Touré, Alfa Yaya, Hadja Mafory Bangoura…). *(réalisé : 18 figures, dont 16 portraits détaillés, 17/12/2026.)*
 13. Fiches faune et flore (chimpanzés de Bossou, crapaud vivipare du Nimba, hippopotames). *(réalisé : 30 espèces avec statut UICN, 17/12/2026.)*
-14. Calendrier des fêtes et festivals, région par région. *(réalisé : 38 fêtes, calendrier mensuel et dates mobiles, 17/12/2026.)*
+14. Calendrier des fêtes et festivals, région par région. *(réalisé, puis rattaché aux cartes le 17/12/2026 : 38 fêtes, calendrier mensuel et dates mobiles, 17/12/2026.)*
 15. Recettes guinéennes (fouti, kansiyé, sauce feuille), avec carte des spécialités. *(réalisé : 16 recettes et carte des saveurs, 17/12/2026.)*
 16. Section musique : instruments, ballets nationaux, Bembeya Jazz, playlists. *(réalisé : 9 instruments, 7 ensembles, 12 artistes et leurs titres « à écouter », sans lien vers une plateforme commerciale, 17/12/2026.)*
 
