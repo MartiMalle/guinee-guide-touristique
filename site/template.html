@@ -908,6 +908,32 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
 .rc-cols h5{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:10px}.rc-cols h5 small{letter-spacing:.06em;text-transform:none;color:var(--muted)}
 .rc-cols ul,.rc-cols ol{padding-left:18px;font-size:14px;line-height:1.7;color:#d3ccbb}.rc-cols li{margin-bottom:5px}
 @media(prefers-reduced-motion:reduce){.lsn.on i{animation:none}}
+
+/* ===== Langues: écoute, écritures, apprentissage ===== */
+@font-face{font-family:"GN Adlam";src:url(data:font/ttf;base64,@@FONT_ADLAM@@) format("truetype");font-display:swap}
+@font-face{font-family:"GN NKo";src:url(data:font/ttf;base64,@@FONT_NKO@@) format("truetype");font-display:swap}
+.lx-say{display:inline-grid;place-items:center;width:22px;height:22px;margin-right:8px;border:1px solid var(--line);border-radius:50%;vertical-align:-4px;transition:border-color .3s,background .3s}
+.lx-say::after{content:"";margin-left:2px;border-left:7px solid var(--gold);border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
+.lx-say:hover{border-color:var(--gold)}.lx-say.on{background:var(--gold)}.lx-say.on::after{border-left-color:var(--ink)}
+.lx-scr{display:block;font-size:17px;line-height:1.6;color:var(--gold-2);margin-top:3px;text-align:right}
+.lx-scr.adlam{font-family:"GN Adlam","Noto Sans Adlam","Ebrima",sans-serif}.lx-scr.nko{font-family:"GN NKo","Noto Sans NKo","Ebrima",sans-serif}
+#lexnote{font-size:13px;line-height:1.65;color:#cfc8b8;margin:-14px 0 28px;display:grid;gap:8px;max-width:880px}#lexnote b{color:var(--gold-2);font-weight:500}#lexnote:empty{display:none}
+#lexlearn{border:1px solid var(--line);padding:24px clamp(18px,3vw,32px);margin-bottom:38px;background:linear-gradient(135deg,rgba(201,165,92,.07),transparent 60%)}
+.ll-head{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.ll-head p{margin-top:6px}.ll-btns{display:flex;gap:8px;flex-wrap:wrap}
+.ll-body{margin-top:20px}.ll-body:has(>p.small){margin-top:14px}
+.ll-card{min-height:190px;border:1px solid rgba(201,165,92,.4);display:grid;place-items:center;text-align:center;padding:26px;cursor:pointer;background:var(--ink);transition:border-color .3s}
+.ll-card:hover,.ll-card:focus-visible{border-color:var(--gold);outline:none}
+.ll-f,.ll-b{display:grid;gap:8px;justify-items:center}.ll-f[hidden],.ll-b[hidden]{display:none}
+.ll-card small{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}.ll-card b{font-family:var(--serif);font-weight:300;font-size:clamp(24px,3vw,34px);line-height:1.2}
+.ll-card em{font-style:normal;font-size:12px;color:var(--muted)}.ll-card .lx-scr{text-align:center;font-size:24px}.ll-card .lx-say{margin:4px 0 0}
+.ll-act{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:12px;color:var(--muted)}
+.ll-act button{padding:10px 18px;border:1px solid var(--line);border-radius:40px;font-size:11px;letter-spacing:.16em;text-transform:uppercase}.ll-act .ll-yes{border-color:var(--gold);color:var(--gold-2)}
+.ll-q{display:grid;gap:10px}.ll-q small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}.ll-q>b{font-family:var(--serif);font-weight:300;font-size:clamp(24px,3vw,32px)}.ll-q .lx-scr{text-align:left;font-size:22px}
+.ll-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}@media(max-width:560px){.ll-opts{grid-template-columns:1fr}}
+.ll-opts button{text-align:left;padding:14px 16px;border:1px solid var(--line);font-size:15px;color:var(--ivory);transition:border-color .3s,background .3s}.ll-opts button:hover{border-color:var(--gold)}
+.ll-opts button.good{border-color:#4f9d72;background:rgba(79,157,114,.18)}.ll-opts button.bad{border-color:#d0473c;background:rgba(208,71,60,.16)}.ll-opts button.off{opacity:.45}
+.ll-sc{margin-top:12px;font-size:12px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+.ll-done{display:grid;gap:10px;justify-items:start}.ll-done b{font-family:var(--serif);font-weight:300;font-size:44px;color:var(--gold-2)}
 </style>
 </head>
 <body class="loading">
@@ -1637,6 +1663,8 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
     <div class="pane" id="p-lex">
       <div class="lex-tabs" id="lextabs"></div>
       <div id="lexmeta"></div>
+      <div id="lexnote"></div>
+      <div id="lexlearn" aria-live="polite"></div>
       <div class="lex" id="lex"></div>
       <p class="small muted" style="margin-top:30px">Soussou, malinké et peul : premières rubriques établies avec l'Institut de recherche linguistique appliquée (IRLA) · 628 62 78 78 · 660 11 77 78 · info@irla.gouv.gn. Les rubriques suivantes et les autres langues s'appuient sur les dictionnaires et manuels cités pour chaque langue. L'orthographe varie selon les régions et les auteurs.</p>
     </div>
@@ -2038,10 +2066,11 @@ Object.entries(INFO.lex).forEach(([l,v])=>{const base=LEX[l]||[],seen=new Set(ba
 const langs=Object.keys(LEX);
 $("#lextabs").innerHTML=langs.map((l,i)=>`<button class="tab${i?"":" on"}" data-lang="${l}">${l}</button>`).join("");
 const showLex=l=>{const M=(INFO.lex[l]||{}).m,S=(INFO.lex[l]||{}).s;
-  $("#lexmeta").innerHTML=M?`<div class="lex-meta">${[["Autres noms",M.autres],["Où la parle-t-on ?",M.aire],["Locuteurs",M.loc],["Écriture",M.ecr],["Prononciation",M.pron]].filter(r=>r[1]).map(r=>`<div><h6>${r[0]}</h6>${esc(r[1])}</div>`).join("")}</div>`:"";
+  $("#lexmeta").innerHTML=M?`<div class="lex-meta">${[["Autres noms",M.autres],["Où la parle-t-on ?",M.aire],["Locuteurs",M.loc],["Écriture",M.ecr],["Prononciation",M.pron],["Source des mots",M.cred]].filter(r=>r[1]).map(r=>`<div><h6>${r[0]}</h6>${esc(r[1])}</div>`).join("")}</div>`:"";
   $("#lex").innerHTML=LEX[l].length?LEX[l].map(g=>`<div><h5>${g[0]}</h5><dl>${g[1].map(p=>`<dt>${p[0]}</dt><dd>${p[1]}${p[2]?`<small>${esc(p[2])}</small>`:""}</dd>`).join("")}</dl></div>`).join("")+(S&&S.length?`<div style="grid-column:1/-1">${srcl(S)}</div>`:""):`<div class="lex-empty" style="grid-column:1/-1">Les ressources publiques fiables pour cette langue sont encore rares : nous préférons ne publier aucun mot plutôt que des formes non vérifiées. Pour apprendre les salutations, adressez-vous à l'IRLA ou aux enseignants locaux.${srcl(S)}</div>`;$("#lex").animate?.([{opacity:0,transform:"translateY(16px)"},{opacity:1,transform:"none"}],{duration:600,easing:"cubic-bezier(.22,.8,.18,1)"})};
 showLex(langs[0]);
-$$("#lextabs .tab").forEach(b=>b.addEventListener("click",()=>{$$("#lextabs .tab").forEach(x=>x.classList.toggle("on",x===b));showLex(b.dataset.lang)}));
+$$("#lextabs .tab").forEach(b=>b.addEventListener("click",()=>{$$("#lextabs .tab").forEach(x=>x.classList.toggle("on",x===b));showLex(b.dataset.lang);window.__lexDecorate?.(b.dataset.lang);window.__lexLearn?.(b.dataset.lang)}));
+/*@@LANG@@*/
 $("#wcredits").innerHTML=Object.values(CREDITS).map(c=>`<a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.file.replace(/\.(jpg|png)$/i,""))}</a> (${esc(c.artist)}, ${esc(c.license)})`).join(" · ");
 
 /* --- v2: history, music, food, biosphere, climate, roads, itineraries, sources --- */

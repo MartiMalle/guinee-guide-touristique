@@ -23,10 +23,10 @@
 16. Section musique : instruments, ballets nationaux, Bembeya Jazz, playlists. *(réalisé : 9 instruments, 7 ensembles, 12 artistes et leurs titres « à écouter », sans lien vers une plateforme commerciale, 17/12/2026.)*
 
 **Langues**
-17. Lexique kissi complet, à recueillir auprès de locuteurs ou de l'Université de Conakry.
-18. Prononciation audio de chaque mot et expression.
-19. Mini-quiz et cartes mémoire pour apprendre les salutations.
-20. Écriture N'ko pour le malinké, et pular en adlam.
+17. Lexique kissi complet, à recueillir auprès de locuteurs ou de l'Université de Conakry. *(réalisé en partie : 86 mots et phrases du kissi du Nord, tirés du lexique kisiei de Kebasaa sous licence CC BY-NC 4.0, chacun avec son statut ; à faire relire par des locuteurs, 17/12/2026.)*
+18. Prononciation audio de chaque mot et expression. *(réalisé en partie : bouton d'écoute sur chaque mot, approximation par la voix française de l'appareil, sans les tons ; des enregistrements de locuteurs restent à faire, 17/12/2026.)*
+19. Mini-quiz et cartes mémoire pour apprendre les salutations. *(réalisé : cartes mémoire et quiz de 10 questions pour les six langues, progrès gardés sur l'appareil, 17/12/2026.)*
+20. Écriture N'ko pour le malinké, et pular en adlam. *(réalisé : transcription automatique en adlam et en N'ko, polices Noto intégrées ; le N'ko ne porte ni tons ni longueurs, à faire relire, 17/12/2026.)*
 
 **Voyage pratique**
 21. Simulateur de budget de séjour (transport, logement, repas) en GNF et en euros.

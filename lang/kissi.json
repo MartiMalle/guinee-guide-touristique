@@ -1,0 +1,118 @@
+{
+  "credit": "Mots et phrases tirés du lexique et du guide kisiei de Kebasaa (github.com/kebasaa/kisiei-language, licence CC BY-NC 4.0), qui suit l'orthographe de la Bible en kisiei (BKG). Kissi du Nord, tel qu'on l'écrit en Guinée.",
+  "sources": [
+    "kebasaa.github.io|https://kebasaa.github.io/kisiei-language/",
+    "github.com|https://github.com/kebasaa/kisiei-language",
+    "bible.com|https://www.bible.com/bible/1394/GEN.1.BKG"
+  ],
+  "groups": [
+    ["Salutations", [
+      ["Salut", "Isɛ", "B"],
+      ["Bonjour, le matin (pour interpeller)", "Nisɛ", "R"],
+      ["Bonjour (à plusieurs personnes)", "Lavonse", "R"],
+      ["Bonjour (relevé dans les années 1940)", "a lɔ kɛnde", "P"],
+      ["Ça va (réponse au bonjour, années 1940)", "nyɛnyɛre", "P"],
+      ["Oui ? (réponse quand on vous appelle)", "Mbaa", "B"],
+      ["Portez-vous bien (pour prendre congé)", "La lɔl kɛndɛ", "B"],
+      ["Au revoir, bonne journée", "Ninu kɛndɛ", "R"],
+      ["Au revoir", "Diyo", "R"]
+    ]],
+    ["Politesse", [
+      ["Merci", "Balika", "B"],
+      ["Merci, bravo (pour un travail)", "Nuvali", "B"],
+      ["S'il te plaît, je t'en prie", "A yandi", "B"],
+      ["Oui", "Oi", "B"],
+      ["Non", "Ɛ-ɛ", "B"],
+      ["Je ne sais pas", "I sínà le", "B"],
+      ["Que Dieu te bénisse", "Hala dɔw nɔm duaa", "B"]
+    ]],
+    ["Se présenter", [
+      ["Qui es-tu ?", "Nɔm nɛ̀ɛ́-nɛ̀ ?", "B"],
+      ["D'où venez-vous ?", "Kuɛɛ niaa fula yɛ ?", "B"],
+      ["Nom", "diolan", "B"],
+      ["Ami, compagnon", "caan", "B"],
+      ["Personne, être humain", "vanndo", "B"]
+    ]],
+    ["Questions utiles", [
+      ["Où ?", "kuɛɛ", "B"],
+      ["Où es-tu ?", "Kuɛɛ nɛ n co yɛ ?", "B"],
+      ["Combien ?", "kpɛ́ɛ́", "B"],
+      ["Quoi ? Quel ?", "yɛɛ", "B"],
+      ["Qui ?", "nɛ̀ɛ́", "B"],
+      ["Pourquoi ?", "vɛ", "B"],
+      ["Est-ce qu'il va bien ?", "Vɛ̀ɛ̀ o co kɛndɛ lon ?", "B"],
+      ["Il va bien", "O co kɛndɛ", "B"]
+    ]],
+    ["Nombres", [
+      ["Un", "pilɛ", "B"],
+      ["Deux", "tiɔn", "B"],
+      ["Trois", "yáá", "B"],
+      ["Quatre", "hiɔɔlu", "B"],
+      ["Cinq", "ŋuɛɛnu", "B"],
+      ["Six", "ŋɔmpum", "B"],
+      ["Sept", "ŋɔmmɛw", "B"],
+      ["Huit", "ŋɔmaa", "B"],
+      ["Neuf", "ŋɔmahiɔɔlu", "B"],
+      ["Dix", "tɔ́", "B"],
+      ["Vingt", "bidiin", "B"],
+      ["Cent", "kɛmɛ", "B"],
+      ["Mille", "vaa", "B"]
+    ]],
+    ["Au marché", [
+      ["Marché ; semaine", "lɔ́ɔ́", "B"],
+      ["Argent (monnaie)", "volion", "B"],
+      ["Acheter", "piondɔɔ", "B"],
+      ["Vendre", "pisio", "B"],
+      ["Combien ?", "kpɛ́ɛ́", "B"]
+    ]],
+    ["Se déplacer et directions", [
+      ["Route, chemin", "nɛiyo", "B"],
+      ["Village, ville", "cieo", "B"],
+      ["Maison ; famille", "cɛiyo", "B"],
+      ["Voiture, camion", "mɔmbillo", "C"],
+      ["À gauche", "o ba mɛllo coo", "B"],
+      ["À droite", "o ba kɛndɔɔ coo", "B"],
+      ["Loin", "levil", "B"],
+      ["Près", "kpɛɛlun", "B"],
+      ["Ici", "nanu", "B"],
+      ["Là-bas", "lon", "B"],
+      ["Aller, partir", "kɔlan", "B"],
+      ["Venir", "hunɔɔ", "B"]
+    ]],
+    ["Manger et boire", [
+      ["Manger", "dioo", "B"],
+      ["Boire", "kolɔɔ", "B"],
+      ["Eau", "mɛnndan", "B"],
+      ["Nourriture", "ɲɛdiaa", "B"],
+      ["Riz", "maalon", "B"],
+      ["Poisson", "suwvo", "B"],
+      ["Poule, poulet", "sɔɔ", "B"],
+      ["Sel", "hɛlle", "B"],
+      ["Huile", "cuɛiyan", "B"],
+      ["Sauce", "lamndo", "B"],
+      ["Arachide", "tɛi", "R"],
+      ["Banane", "bɔlɔɔ", "R"]
+    ]],
+    ["Santé et urgence", [
+      ["Maladie ; être malade", "nàà", "B"],
+      ["Médecin", "dɔtɔlɔnɔɔ", "B"],
+      ["Hôpital", "lapitaa", "R"],
+      ["Aider", "malaa", "B"],
+      ["Fatigue ; être fatigué", "sangaa", "B"]
+    ]],
+    ["Le temps", [
+      ["Le matin", "idii", "B"],
+      ["Le soir, la nuit", "icɔl", "B"],
+      ["Demain", "siɔdii", "B"],
+      ["Hier", "ciɛi", "B"],
+      ["Jour, journée", "palɛi", "B"],
+      ["Soleil ; lumière", "paalen", "B"],
+      ["Pluie", "piɔɔ", "B"]
+    ]],
+    ["Expressions courantes", [
+      ["Bon, beau ; en bonne santé", "kɛndɔɔ", "B"],
+      ["Grand ; important", "bɛndoo", "B"],
+      ["Bien, en sûreté", "ɲɛkɛndɛi", "B"]
+    ]]
+  ]
+}

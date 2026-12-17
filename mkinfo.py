@@ -118,15 +118,28 @@ def hotels():
 
 # ---------- lexicons ----------
 LEX = [('soussou', 'Soussou'), ('pular', 'Peul (pular)'), ('maninka', 'Malinké'), ('kpelle2', 'Kpèlè (guerzé)'), ('toma', 'Toma (loma)'), ('kissi', 'Kissi')]
+# Kissi words come from the curated list in lang/kissi.json (Kebasaa's Kisiei lexicon, CC BY-NC 4.0), each with its status.
+KISSI_STATUS = {'B': 'Attesté dans la Bible en kisiei.', 'C': 'Confirmé par un locuteur.',
+                'R': "Forme d'un écrit ancien, remise dans l'orthographe actuelle : à confirmer auprès d'un locuteur.",
+                'P': 'Relevé par Denise Paulme dans les années 1940, dans sa graphie.'}
+def kissi_groups():
+    curated = json.loads(open('lang/kissi.json', encoding='utf-8').read())
+    return [[g, [[fr, w, KISSI_STATUS[s]] for fr, w, s in items]] for g, items in curated['groups']]
+
 def lexicons():
     out = {}
     for f, name in LEX:
         d = load(RES + f'lex_{f}.json')
         groups = [[re.sub(r'\s*\(.*?\)$', '', clean(s['theme'])), [[clean(e['fr']), clean(e['mot']), clean(e['note'])] for e in s['entrees'] if clean(e['mot'])]]
                   for s in d['sections']]
-        groups = [g for g in groups if g[1]] if f != 'kissi' else []
+        groups = [g for g in groups if g[1]] if f != 'kissi' else kissi_groups()
+        groups = [[g[0], [e for e in g[1] if not re.search(r'[{}<>]', e[1])]] for g in groups]
         out[name] = {'m': {'autres': clean(d['autres_noms']), 'aire': clean(d['aire']), 'loc': clean(d['locuteurs']), 'ecr': clean(d['ecriture']), 'pron': clean(d['prononciation'])},
                      'g': groups, 's': [urlparse(u).netloc.replace('www.', '') + '|' + u for u in good_urls(d['sources'])[:5]]}
+        if f == 'kissi':
+            curated = json.loads(open('lang/kissi.json', encoding='utf-8').read())
+            out[name]['m']['cred'] = curated['credit']
+            out[name]['s'] = curated['sources'] + out[name]['s']
     return out
 
 info = {'leg': legends(), 'emb': embassies(), 'inf': infos(), 'hot': hotels(), 'lex': lexicons()}

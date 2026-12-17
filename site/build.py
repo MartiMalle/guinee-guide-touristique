@@ -80,7 +80,10 @@ def main():
     parts = {"@@IMAGES@@": json.dumps(images), "@@CREDITS@@": json.dumps(credits, ensure_ascii=False),
              "@@PK@@": json.dumps(pk, ensure_ascii=False, separators=(",", ":")),
              "/*@@EXTRAS@@*/": (ROOT / "site" / "extras.js").read_text(encoding="utf-8"),
-             "/*@@CULTURE@@*/": (ROOT / "site" / "culture.js").read_text(encoding="utf-8")}
+             "/*@@CULTURE@@*/": (ROOT / "site" / "culture.js").read_text(encoding="utf-8"),
+             "/*@@LANG@@*/": (ROOT / "site" / "lang.js").read_text(encoding="utf-8"),
+             "@@FONT_ADLAM@@": base64.b64encode((ROOT / "site" / "fonts" / "adlam.ttf").read_bytes()).decode(),
+             "@@FONT_NKO@@": base64.b64encode((ROOT / "site" / "fonts" / "nko.ttf").read_bytes()).decode()}
     for marker, value in parts.items():
         if html.count(marker) != 1:
             raise SystemExit(f"marker {marker} missing or duplicated")
