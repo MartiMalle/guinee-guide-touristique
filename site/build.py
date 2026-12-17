@@ -84,6 +84,7 @@ def main():
              "/*@@LANG@@*/": (ROOT / "site" / "lang.js").read_text(encoding="utf-8"),
              "/*@@VOYAGE@@*/": (ROOT / "site" / "voyage.js").read_text(encoding="utf-8")
                  .replace("@@VDATA@@", (ROOT / "site" / "voyage.json").read_text(encoding="utf-8")),
+             "/*@@USAGE@@*/": (ROOT / "site" / "usage.js").read_text(encoding="utf-8"),
              "@@FONT_ADLAM@@": base64.b64encode((ROOT / "site" / "fonts" / "adlam.ttf").read_bytes()).decode(),
              "@@FONT_NKO@@": base64.b64encode((ROOT / "site" / "fonts" / "nko.ttf").read_bytes()).decode()}
     for marker, value in parts.items():

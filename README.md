@@ -18,6 +18,7 @@ Il est construit à partir du *Guide touristique de la Guinée 2023* de l'Office
 - Récits et culture rattachés aux lieux : légendes, fêtes, figures, musique, faune et flore et événements sont posés sur les cartes (calque « Récits et culture », losanges roses par localité et par région) et listés dans la fiche de chaque lieu ; frise chronologique, portraits et carnet de recettes ; lecture à voix haute avec la voix française de l'appareil.
 - Langues : lexiques de six langues dont le kissi, écoute approximative de chaque mot, transcription automatique du pular en adlam et du malinké en N'ko, cartes mémoire et quiz.
 - Voyage pratique : boîte à outils (budget du séjour, convertisseur au fixing de la BCRG, taxis-brousse et gares routières, pirogues vers les îles de Loos, liste à cocher avant le départ, mobilité réduite), bouton SOS sur tout le site, itinéraires tracés sur la carte.
+- Usage : carnet de voyage (lieux favoris et notes, enregistrés sur l'appareil), partage d'une fiche-lieu par lien direct, recherche vocale, galerie photo par région avec auteurs et licences, application installable et consultable hors ligne depuis GitHub Pages (`manifest.webmanifest`, `sw.js`, icônes et aperçu `og.jpg` dessinés par `site/mkicons.py`).
 - Ambassades et organisations internationales, guide pratique 2026, annuaire neutre de l'hébergement, lexiques soussou, pular, malinké, kpèlè et toma.
 
 Les entreprises et la publicité privée sont exclues. Hôtels et pharmacies sont nommés comme dans un annuaire neutre. Les stations-service apparaissent sans leur marque.

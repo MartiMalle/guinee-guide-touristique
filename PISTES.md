@@ -39,14 +39,14 @@
 28. Rubrique accessibilité pour les voyageurs à mobilité réduite. *(réalisé : loi L/2025/020/CNT, aéroport, déplacements, hébergement, soins, préparation, 17/12/2026.)*
 
 **Expérience et design**
-29. Mode hors ligne complet (PWA installable sur téléphone).
+29. Mode hors ligne complet (PWA installable sur téléphone). *(réalisé sur GitHub Pages : manifeste, icônes, copie hors ligne et bouton d'installation dans le carnet, 17/12/2026.)*
 30. Version anglaise, puis arabe et chinoise.
 31. Mode clair pour la lecture en plein soleil.
 32. Visite immersive en photos 360° des grands sites.
-33. Recherche vocale en français.
-34. Favoris et carnet de voyage enregistrés sur l'appareil.
-35. Partage d'une fiche-lieu avec un lien direct et un aperçu illustré.
-36. Galerie photo par région, avec crédits et licences visibles.
+33. Recherche vocale en français. *(réalisé : micro dans la recherche, navigateurs compatibles, 17/12/2026.)*
+34. Favoris et carnet de voyage enregistrés sur l'appareil. *(réalisé : lieux, notes personnelles, export texte et impression, 17/12/2026.)*
+35. Partage d'une fiche-lieu avec un lien direct et un aperçu illustré. *(réalisé : bouton Partager et lien #lieu-N ; l'aperçu illustré est commun au site, une page statique ne peut pas en donner un par lieu, 17/12/2026.)*
+36. Galerie photo par région, avec crédits et licences visibles. *(réalisé : 59 photos, filtres par région, auteur et licence sous chaque image, 17/12/2026.)*
 
 **Qualité et diffusion**
 37. Mise à jour annuelle des données (ambassades, formalités, hébergement).

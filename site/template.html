@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guinée — La perle de l'Afrique de l'Ouest</title>
 <meta name="claude:search" content="Guide touristique de la Guinée en une page sombre aux accents dorés, avec grandes photos plein écran, typographie Helvetica et animations au défilement. On y parcourt les quatre régions naturelles et leurs sites, une frise historique, les peuples, les types de tourisme, le patrimoine UNESCO et les réserves de biosphère, la musique, les figures historiques, la cuisine, l'artisanat, un graphique climatique mois par mois, les temps de route, des itinéraires et les informations pratiques : visas, frontières, santé, usages, ambassades, lexique. Chaque site s'ouvre sur une fiche détaillée illustrée. Carte interactive de la Guinée et quatre grandes cartes régionales zoomables avec préfectures, sous-préfectures, villages et hameaux, routes nationales bitumées ou non, pistes, sentiers, voies ferrées, bacs, aéroports et ports, chacune avec une légende détaillée. Plan de Conakry rue par rue avec communes, quartiers, îles de Loos et lieux publics. Recherche intégrée. Aussi appelé guide de voyage, site vitrine touristique ou magazine de destination.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Guinée — Guide touristique">
+<meta property="og:title" content="Guinée — La perle de l'Afrique de l'Ouest">
+<meta property="og:description" content="Quatre régions naturelles, plus de 170 sites documentés, cartes détaillées, cultures, langues et conseils pratiques.">
+<meta property="og:image" content="https://martimalle.github.io/guinee-guide-touristique/og.jpg">
+<meta property="og:url" content="https://martimalle.github.io/guinee-guide-touristique/">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Guide de la Guinée : quatre régions naturelles, sites touristiques, cultures, mémoire, gastronomie et informations pratiques. D'après le Guide touristique 2023 de l'Office National du Tourisme, actualisé en 2026.">
 <style>
 :root{color-scheme:dark;
@@ -1031,6 +1038,36 @@ polyline.m-itin{fill:none;stroke:#f2d488;stroke-width:3;stroke-dasharray:7 5;vec
 @media(max-width:900px){.vb{grid-template-columns:1fr}.vc-row,.vg{grid-template-columns:1fr}.vb-bar{grid-template-columns:110px minmax(0,1fr);}.vb-bar small{grid-column:1/-1;text-align:left;margin-top:-6px}}
 @media(max-width:520px){.vb-in{grid-template-columns:1fr;padding:22px}.sos-b{left:14px;bottom:14px;padding:6px;font-size:0;gap:0}.sos{padding:28px 20px}}
 @media print{body.print-chk *{visibility:hidden}body.print-chk #v-chk,body.print-chk #v-chk *{visibility:visible;color:#000!important}body.print-chk #v-chk{position:absolute;left:0;top:0}.sos-b{display:none}}
+
+/* usage: notebook, sharing, voice search, gallery */
+.nb-btn{position:relative}.nb-btn svg{fill:none}.nb-btn b{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;border-radius:9px;background:var(--gold);color:var(--ink);font-size:10px;font-weight:700;display:grid;place-items:center;padding:0 4px}
+.f-act{display:flex;flex-wrap:wrap;gap:10px;margin:-10px 0 18px}
+.f-act button{display:inline-flex;align-items:center;gap:9px;padding:9px 16px;border:1px solid var(--line);border-radius:40px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2);transition:all .3s}
+.f-act button:hover{border-color:var(--gold)}.f-act svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.6}
+.f-act .f-fav.on{background:linear-gradient(120deg,var(--gold-2),var(--gold));color:var(--ink);border-color:transparent;font-weight:600}.f-act .f-fav.on svg{fill:currentColor}
+.f-note{display:flex;flex-direction:column;gap:8px;margin-bottom:26px}.f-note span{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.f-note textarea{background:rgba(255,255,255,.03);border:1px solid var(--line);color:var(--ivory);font:inherit;font-size:14px;padding:10px 12px;resize:vertical}.f-note textarea:focus{outline:0;border-color:var(--gold)}
+.gn-toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:400;background:rgba(8,14,16,.96);border:1px solid var(--gold);color:var(--ivory);padding:12px 20px;font-size:13.5px;opacity:0;pointer-events:none;transition:all .4s var(--ease);max-width:90vw}
+.gn-toast.on{opacity:1;transform:translate(-50%,0)}
+.nb{margin:auto;width:min(620px,94vw);max-height:90vh;overflow:auto;background:#0d1517;color:var(--ivory);border:1px solid var(--line);padding:34px 30px}.nb::backdrop{background:rgba(0,0,0,.7);backdrop-filter:blur(4px)}
+.nb .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line)}.nb .x::before{content:"×";font-size:20px;color:var(--ivory)}
+.nb-l{list-style:none;margin:22px 0;counter-reset:nb}.nb-l li{display:flex;gap:10px;align-items:flex-start;border-top:1px dashed rgba(214,186,122,.16);counter-increment:nb}
+.nb-open{flex:1;text-align:left;display:flex;flex-direction:column;gap:3px;padding:12px 0 12px 36px;position:relative}.nb-open::before{content:counter(nb);position:absolute;left:0;top:12px;color:var(--gold);font-size:12px;font-weight:600}
+.nb-open b{font-weight:500;font-size:15px}.nb-open small{font-size:12px;color:var(--dim)}.nb-open em{font-style:normal;font-size:13px;color:#cdc6b5;border-left:2px solid var(--gold-3);padding-left:10px;margin-top:4px}
+.nb-open:hover b{color:var(--gold-2)}.nb-rm{width:30px;height:30px;margin-top:10px;border-radius:50%;border:1px solid var(--line);color:var(--dim);flex:none}.nb-rm:hover{color:var(--ivory);border-color:var(--gold)}
+.nb-empty{margin:26px 0;padding:22px;border:1px dashed var(--line);font-size:14px;color:#cdc6b5}
+.nb-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.nb-tools .tab:disabled{opacity:.35;cursor:default}.nb-tools small{font-size:12px;color:var(--gold-2)}
+.nb-app{margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}.nb-app h5{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:8px}.nb-app .tab{margin-top:10px}
+#sx .box{position:relative}.sx-mic{position:absolute;right:0;top:12px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:all .3s}
+.sx-mic svg{width:20px;height:20px;fill:none;stroke:var(--gold-2);stroke-width:1.6}.sx-mic.on{background:#c8483a;border-color:#c8483a;animation:micPulse 1.2s infinite}.sx-mic.on svg{stroke:#fff}
+@keyframes micPulse{0%,100%{box-shadow:0 0 0 0 rgba(200,72,58,.5)}50%{box-shadow:0 0 0 12px rgba(200,72,58,0)}}
+#sx .box:has(.sx-mic) input{padding-right:58px}
+.gal-tabs{flex-wrap:wrap;margin-bottom:30px}.gal-tabs small{opacity:.7;margin-left:4px}
+.gal-grid{columns:4 260px;column-gap:16px}
+.gal-it{break-inside:avoid;margin:0 0 16px;border:1px solid var(--line);background:var(--ink)}
+.gal-it .ph{overflow:hidden;cursor:zoom-in;min-height:120px;background:#0b161a}.gal-it img{width:100%;height:auto;display:block;transition:transform 1.2s var(--ease)}.gal-it:hover img{transform:scale(1.04)}
+.gal-it figcaption{padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px;font-size:13px;color:#d8d1c0}.gal-it figcaption small{font-size:11px;color:var(--dim)}.gal-it figcaption a{color:var(--gold-2)}
+@media print{body.print-nb *{visibility:hidden}body.print-nb #nb,body.print-nb #nb *{visibility:visible;color:#000!important}body.print-nb #nb{position:absolute;left:0;top:0;border:0}body.print-nb .nb-tools,body.print-nb .nb-app,body.print-nb .x,body.print-nb .nb-rm{display:none}}
 </style>
 </head>
 <body class="loading">
@@ -1057,6 +1094,7 @@ polyline.m-itin{fill:none;stroke:#f2d488;stroke-width:3;stroke-dasharray:7 5;vec
       <li><a href="#fils">Fils du pays</a></li>
       <li><a href="#saveurs">Saveurs</a></li>
       <li><a href="#artisanat">Artisanat</a></li>
+      <li><a href="#galerie">Galerie</a></li>
       <li><a href="#pratique">Voyager</a></li>
     </ul></nav>
     <div class="nav-r"><button class="search-btn" id="sxbtn" aria-label="Rechercher dans le guide (touche /)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button><button class="burger" aria-label="Menu"><i></i><i></i></button></div>
@@ -1072,7 +1110,8 @@ polyline.m-itin{fill:none;stroke:#f2d488;stroke-width:3;stroke-dasharray:7 5;vec
   <a href="#fils"><span>07</span>Fils du pays</a>
   <a href="#saveurs"><span>08</span>Saveurs</a>
   <a href="#artisanat"><span>09</span>Artisanat</a>
-  <a href="#pratique"><span>10</span>Voyager</a>
+  <a href="#galerie"><span>10</span>Galerie</a>
+  <a href="#pratique"><span>11</span>Voyager</a>
 </div>
 
 <!-- ================= HERO ================= -->
@@ -1572,11 +1611,23 @@ polyline.m-itin{fill:none;stroke:#f2d488;stroke-width:3;stroke-dasharray:7 5;vec
   </div>
 </section>
 
+<!-- ================= GALERIE ================= -->
+<section class="section" id="galerie">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="idx rv">10 — Galerie</span><h2 class="h-display h-l rv">La Guinée<br><em class="gold">en images</em></h2></div>
+      <p class="lead rv">Toutes les photographies du guide, rangées par région naturelle, avec l'auteur et la licence de chacune. Touchez une image pour l'agrandir.</p>
+    </div>
+    <div id="gal" class="rv"></div>
+  </div>
+</section>
+
+
 <!-- ================= PRATIQUE ================= -->
 <section class="section" id="pratique" style="background:var(--night)">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="idx rv">10 — Voyager</span><h2 class="h-display h-l rv">Préparer<br><em class="gold">son voyage</em></h2></div>
+      <div><span class="idx rv">11 — Voyager</span><h2 class="h-display h-l rv">Préparer<br><em class="gold">son voyage</em></h2></div>
       <p class="lead rv">Formalités, déplacements, frontières, santé, jours fériés, représentations diplomatiques et premiers mots en langues locales.</p>
     </div>
     <div class="clim-wrap rv">
@@ -2435,6 +2486,7 @@ const mh=location.hash.match(/^#lieu-(\d+)$/);if(mh)setTimeout(()=>openSite(+mh[
 
 /*@@CULTURE@@*/
 /*@@VOYAGE@@*/
+/*@@USAGE@@*/
 
 /* ===== City street maps (canvas): Grand Conakry and the regional capitals ===== */
 (function(){const host=$("#cky");if(!host||!PK.city)return;
