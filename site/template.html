@@ -751,6 +751,52 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
 .map-canvas[data-zl="1"] .m-tr.t-strip text,.map-canvas[data-zl="2"] .m-tr text{display:inline}
 .map-canvas[data-zl="0"] .m-rd.c-F{display:none}.map-canvas[data-zl="0"] .m-rd.c-K{opacity:.45}
 .map-canvas.no-road .m-rd,.map-canvas.no-road .m-ref{display:none}
+.map-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:14px;font-size:12px}
+.map-tools button{background:transparent;border:1px solid var(--line);color:var(--ivory);padding:7px 13px;border-radius:999px;font:inherit;font-size:11.5px;letter-spacing:.04em;cursor:pointer;transition:border-color .25s,background .25s}
+.map-tools button:hover{border-color:var(--gold);background:rgba(201,165,92,.1)}.map-tools .sep{width:1px;height:18px;background:var(--line)}
+.map-tools .lbl{color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:10px}.map-tools small{flex-basis:100%;color:rgba(242,236,223,.7);min-height:1em}
+.route{margin-top:34px;border:1px solid var(--line);border-radius:18px;padding:26px 28px;background:linear-gradient(160deg,rgba(201,165,92,.07),rgba(13,19,17,.6))}
+.route-h h4{font-size:22px;font-weight:300;margin:8px 0 4px}.route-f{display:grid;grid-template-columns:1fr auto 1fr;gap:12px 14px;align-items:end;margin-top:18px}
+.rt-in{position:relative;display:grid;gap:6px}.rt-in label,.rt-rain{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.rt-in input{background:rgba(8,12,10,.7);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ivory);font:inherit;font-size:15px;width:100%}
+.rt-in input:focus{outline:none;border-color:var(--gold)}
+.rt-sug{position:absolute;top:100%;left:0;right:0;z-index:30;list-style:none;margin:4px 0 0;padding:6px;background:#101915;border:1px solid var(--line);border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.5);max-height:320px;overflow:auto}
+.rt-sug li{padding:8px 10px;border-radius:7px;cursor:pointer;display:flex;flex-direction:column;gap:1px}.rt-sug li:hover,.rt-sug li.act{background:rgba(201,165,92,.14)}
+.rt-sug b{font-weight:500;font-size:14px}.rt-sug small{font-size:11px;color:rgba(242,236,223,.6)}
+.rt-swap{background:none;border:1px solid var(--line);color:var(--gold);width:40px;height:44px;border-radius:10px;cursor:pointer;font-size:18px}
+.rt-rain{display:flex;align-items:center;gap:8px;grid-column:1/-1;letter-spacing:.08em;text-transform:none;font-size:13px;color:var(--ivory)}
+.rt-go,.rt-me{border-radius:999px;padding:12px 22px;font:inherit;font-size:12px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.rt-go{background:linear-gradient(120deg,var(--gold-2),var(--gold));color:var(--ink);border:0;grid-column:1/2}.rt-me{background:none;border:1px solid var(--line);color:var(--ivory);grid-column:3/4}
+.rt-res{margin-top:20px}.rt-sum{display:flex;flex-wrap:wrap;gap:12px 34px;margin-bottom:12px}.rt-sum div{display:flex;flex-direction:column}
+.rt-sum b{font-size:28px;font-weight:300;color:var(--gold-2)}.rt-sum span{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:rgba(242,236,223,.65)}
+.rt-bar{display:flex;height:6px;border-radius:6px;overflow:hidden;margin:4px 0 14px;background:rgba(255,255,255,.06)}.rt-bar i{display:block;height:100%}
+.rt-warn{border-left:2px solid #ff5b40;padding-left:12px;color:#ffd2c8}
+@media (max-width:720px){.route{padding:20px 16px}.route-f{grid-template-columns:1fr}.rt-swap{justify-self:center;transform:rotate(90deg)}.rt-go,.rt-me{grid-column:auto}}
+.cky-grp{flex-basis:100%;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(242,236,223,.55);margin-top:6px}
+.f-report{margin-top:26px;border-top:1px solid var(--line);padding-top:20px}.f-report h4{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:12px}
+.f-rep-a{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.f-report button{background:none;border:1px solid var(--line);color:var(--ivory);padding:9px 16px;border-radius:999px;font:inherit;font-size:12px;cursor:pointer}
+.f-report button[type=submit]{background:linear-gradient(120deg,var(--gold-2),var(--gold));color:var(--ink);border:0}.f-report button:disabled{opacity:.7;cursor:default}
+.f-osm{font-size:12px;color:var(--gold);border-bottom:1px solid var(--line)}
+.f-rep-form{display:grid;gap:12px;margin-top:14px}.f-rep-form label{display:grid;gap:6px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.f-rep-form select,.f-rep-form textarea{background:rgba(8,12,10,.7);border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ivory);font:inherit;font-size:14px;text-transform:none;letter-spacing:0}
+.f-rep-msg{color:rgba(242,236,223,.75)}
+
+.m-relief{mix-blend-mode:soft-light;opacity:.95;pointer-events:none}.map-canvas.no-relief .m-relief{display:none}
+.m-npref{fill:rgba(232,195,90,.14);stroke:#e8c35a;stroke-width:1.3;stroke-dasharray:4 2.5;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill .25s}
+.m-npref:hover{fill:rgba(232,195,90,.3)}.map-canvas.no-npref .m-npref,.map-canvas.no-npref .m-npl{display:none}
+.m-npl text{font:700 9px "Helvetica Neue",Helvetica,Arial,sans-serif;fill:#f3d894;text-anchor:middle;letter-spacing:.06em;paint-order:stroke;stroke:rgba(4,10,12,.96);stroke-width:3.5px;stroke-linejoin:round;pointer-events:none}
+.m-npl text.sm{font-size:7px;font-weight:500;fill:#f7f1e4;letter-spacing:.02em}
+.m-ant{display:none;pointer-events:none}.map-canvas.on-ant .m-ant{display:inline}
+.m-ant .cov{fill:rgba(111,159,216,.12);stroke:rgba(140,195,220,.45);stroke-width:.6;vector-effect:non-scaling-stroke}
+.m-ant .tw{fill:#8cc3dc;stroke:#0b161a;stroke-width:.8;vector-effect:non-scaling-stroke}
+.map-canvas.on-rain .m-rd.s-p,.map-canvas.on-rain .m-rd.cas{opacity:.28}
+.map-canvas.on-rain .m-rd.s-u{stroke:#ff5b40!important;stroke-dasharray:none!important;opacity:1}
+.map-canvas.on-rain .m-rd.s-x.c-T,.map-canvas.on-rain .m-rd.s-x.c-R,.map-canvas.on-rain .m-rd.s-x.c-U,.map-canvas.on-rain .m-rd.s-x.c-K,.map-canvas.on-rain .m-rd.s-x.c-F{stroke:#f0a050!important;opacity:.95}
+.m-route{fill:none;stroke:#ce1126;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;pointer-events:none}
+.m-route.cas{stroke:#fff;stroke-width:7.5;opacity:.9}
+.m-rpt circle{fill:#ce1126;stroke:#fff;stroke-width:2}.m-rpt text{font:700 10px "Helvetica Neue",Arial,sans-serif;fill:#fff;text-anchor:middle;pointer-events:none}
+.m-me circle.acc{fill:rgba(76,155,232,.18);stroke:rgba(76,155,232,.6);stroke-width:1}.m-me circle.dot{fill:#4c9be8;stroke:#fff;stroke-width:2.5}
+
 .map-canvas.no-track .m-rd.c-K,.map-canvas.no-track .m-rd.c-F{display:none}
 .map-canvas.no-rail .m-rail,.map-canvas.no-rail .m-ferry{display:none}
 .map-canvas.no-tr .m-tr{display:none}
@@ -969,12 +1015,13 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
     <div class="cky-grid rv">
       <div class="cky-map" id="cky" role="application" aria-label="Plan interactif de la ville">
         <canvas aria-hidden="true"></canvas><div class="cky-load">Chargement du plan…</div>
-        <div class="map-zoom"><button data-z="in" aria-label="Zoomer">+</button><button data-z="out" aria-label="Dézoomer">−</button><button data-z="reset" aria-label="Vue d'ensemble">⟲</button></div>
+        <div class="map-zoom"><button data-z="in" aria-label="Zoomer">+</button><button data-z="out" aria-label="Dézoomer">−</button><button data-z="reset" aria-label="Vue d'ensemble">⟲</button><button data-z="me" aria-label="Me situer sur le plan" title="Me situer">◎</button></div>
         <div class="map-hint">Double-clic, boutons ou Ctrl / ⌘ + molette pour zoomer · glisser pour se déplacer</div>
         <div class="map-tip"></div><div class="map-scale"><i></i><span></span></div>
       </div>
       <aside class="legend" id="cky-leg" aria-label="Légende du plan"></aside>
     </div>
+    <div id="cky-tools"></div>
   </div>
 </section>
 
@@ -1521,7 +1568,7 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
 
 <button class="totop" aria-label="Haut de page"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie"><button class="x" aria-label="Fermer"></button><button class="nv pv" aria-label="Photo précédente"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><img alt=""><button class="nv nx" aria-label="Photo suivante"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><div class="lb-cap"></div></div>
-<div id="fiche" role="dialog" aria-modal="true" aria-labelledby="fiche-t"><div class="f-scrim"></div><article class="f-panel" tabindex="-1"><button class="x" aria-label="Fermer la fiche"></button><div class="f-img"><img alt=""><div class="f-cap"></div></div><div class="f-body"><span class="eyebrow f-where"></span><h3 id="fiche-t"></h3><div class="f-meta"></div><div class="f-text"></div><div class="f-story"></div><div class="f-legs"></div><div class="f-tipbox"></div><div class="f-loc"></div><div class="f-src"></div><nav class="f-nav" aria-label="Lieu précédent ou suivant"></nav></div></article></div>
+<div id="fiche" role="dialog" aria-modal="true" aria-labelledby="fiche-t"><div class="f-scrim"></div><article class="f-panel" tabindex="-1"><button class="x" aria-label="Fermer la fiche"></button><div class="f-img"><img alt=""><div class="f-cap"></div></div><div class="f-body"><span class="eyebrow f-where"></span><h3 id="fiche-t"></h3><div class="f-meta"></div><div class="f-text"></div><div class="f-story"></div><div class="f-legs"></div><div class="f-tipbox"></div><div class="f-loc"></div><div class="f-src"></div><div class="f-report"></div><nav class="f-nav" aria-label="Lieu précédent ou suivant"></nav></div></article></div>
 <div id="sx" role="dialog" aria-modal="true" aria-label="Rechercher dans le guide"><button class="x" aria-label="Fermer la recherche"></button><div class="box"><input id="sxq" type="search" placeholder="Un site, une ville, un plat…" aria-label="Rechercher" autocomplete="off"><div class="hint" id="sxhint">Plus de 300 sites, villes, personnages et plats. Touche « / » pour ouvrir, Échap pour fermer.</div><ul id="sxr"></ul></div></div>
 
 <script>
@@ -1922,26 +1969,41 @@ const legendSymbols=(det)=>`<h5>Symboles</h5>${det?`<div class="lg-row">${svgEl(
  <div class="lg-row">${LG.riv1}Fleuve principal (Niger, Bafing, Gambie, Konkouré…)</div><div class="lg-row">${LG.riv2}Rivière, affluent</div>
  <div class="lg-row">${LG.border}Frontière nationale</div><div class="lg-row">${LG.reg}Limite de région naturelle</div><div class="lg-row">${LG.pref}Limite de préfecture</div>
  <div class="lg-row">${LG.neigh}Pays voisin</div><div class="lg-row">${LG.sea}Océan Atlantique</div>`;
-const LGNOTE=`<p class="lg-note">Limites des 33 préfectures historiques et de Conakry. La réforme du 20 août 2026 porte le pays à 44 préfectures et 9 régions administratives (création des régions de Siguiri et de Beyla) ; les tracés officiels des 11 nouvelles préfectures n'étant pas encore publiés, elles ne sont pas dessinées ici. Seuls les sites dont le village ou le sommet est identifié avec certitude sont placés sur la carte ; les autres sont accessibles depuis leur préfecture.<br>Données : geoBoundaries (OCHA, PAM ; CC BY 3.0 IGO), © contributeurs OpenStreetMap (ODbL), Natural Earth.</p>`;
+const LGNOTE=`<p class="lg-note">Limites des 33 préfectures historiques et de Conakry. La réforme du 20 août 2026 porte le pays à 44 préfectures et 9 régions administratives (création des régions de Siguiri et de Beyla). Les tracés officiels des 11 nouvelles préfectures n'étant pas encore publiés, chacune est esquissée en pointillé doré par la sous-préfecture dont elle porte le nom, son noyau probable ; Dialakoro, dont l'homonyme cartographiée relève de Dinguiraye et non de la région de Kankan, n'est pas tracée. Ces contours seront remplacés dès la publication officielle. Seuls les sites dont le village ou le sommet est identifié avec certitude sont placés sur la carte ; les autres sont accessibles depuis leur préfecture.<br>Données : geoBoundaries (OCHA, PAM ; CC BY 3.0 IGO), © contributeurs OpenStreetMap (ODbL), Natural Earth.</p>`;
+const legendExtra=(id)=>{const na=GEO.ant?GEO.ant.length:0,np=NEWP.filter(p=>p.d&&(!id||p.r===id));return `<h5>Relief et réforme 2026</h5>
+ <div class="lg-row">${svgEl(30,18,'<defs><linearGradient id="lgrel" x1="0" x2="1"><stop offset="0" stop-color="#e9e2cf"/><stop offset=".5" stop-color="#6d6a5f"/><stop offset="1" stop-color="#1b1d1a"/></linearGradient></defs><rect x="3" y="3" width="24" height="12" fill="url(#lgrel)"/>')}Relief ombré (lumière au nord-ouest) : Fouta-Djalon, dorsale guinéenne, monts Nimba</div>
+ ${np.length?`<div class="lg-row">${svgEl(30,18,'<rect x="3" y="3" width="24" height="12" fill="rgba(232,195,90,.2)" stroke="#e8c35a" stroke-width="1.2" stroke-dasharray="4 2.5"/>')}Nouvelle préfecture (2026), contour indicatif : ${np.map(p=>esc(p.n)).join(", ")}</div>`:""}
+ <h5>Saison des pluies (calque)</h5>
+ <div class="lg-row">${svgEl(30,18,'<path d="M2 9h26" stroke="#ff5b40" stroke-width="2"/>')}Route ou piste non bitumée : souvent difficile, parfois coupée de juillet à septembre</div>
+ <div class="lg-row">${svgEl(30,18,'<path d="M2 9h26" stroke="#f0a050" stroke-width="1.6"/>')}Revêtement non renseigné, probablement en terre</div>
+ <div class="lg-row">${svgEl(30,18,'<path d="M2 9h26" stroke="#ead39a" stroke-width="2" opacity=".35"/>')}Route bitumée, praticable toute l'année (atténuée)</div>
+ <p class="lg-note" style="margin-top:6px">Estimation tirée du revêtement saisi dans OpenStreetMap, pas d'un relevé officiel : l'état réel dépend des pluies de l'année, des ponts et des bacs. Renseignez-vous localement avant de partir.</p>
+ ${na?`<h5>Antennes mobiles (calque)</h5><div class="lg-row">${svgEl(30,18,'<circle cx="15" cy="9" r="7" fill="rgba(111,159,216,.18)" stroke="rgba(140,195,220,.6)" stroke-width=".7"/><circle cx="15" cy="9" r="1.8" fill="#8cc3dc" stroke="#0b161a" stroke-width=".7"/>')}Pylône de télécommunication et rayon indicatif de ${ANT_KM} km</div>
+ <p class="lg-note" style="margin-top:6px">${na} pylônes recensés dans OpenStreetMap, sans distinction d'opérateur : un inventaire très incomplet. Aucune carte de couverture de l'ARPT n'est publiée en données ouvertes à notre connaissance ; le cercle donne un ordre de grandeur, pas une garantie de réseau.</p>`:""}`};
 const LGNOTE2=`<p class="lg-note">Sous-préfectures : découpage geoBoundaries (OCHA, PAM, 2017 ; CC BY 3.0 IGO), noms sans accents dans la source, accentués quand OpenStreetMap donne la graphie française. Villes, villages et hameaux : ${Object.values(GEO.places).reduce((a,p)=>a+p.length,0).toLocaleString("fr-FR")} localités nommées dans OpenStreetMap (© contributeurs OpenStreetMap, ODbL) ; la couverture varie selon les zones et certaines graphies diffèrent de l'usage local.</p>`;
 
+const RELIEF=PK.relief?"data:image/jpeg;base64,"+PK.relief:"",ANT_KM=8,NEWP=GEO.newpref||[],NEWPI={};NEWP.forEach(p=>NEWPI[p.n]=p);
 function mapInner(focus){
   let s=`<rect x="-1500" y="-1500" width="4000" height="4000" class="m-ocean"/>`;
   s+=GEO.neigh.map(n=>`<path d="${n.d}" class="m-neigh"/>`).join("");
   s+=Object.entries(GEO.regions).map(([k,r])=>`<path d="${r.d}" class="m-reg" data-r="${k}" fill="${focus&&focus!==k?"#18201c":RCOL[k]}"/>`).join("");
+  if(RELIEF)s+=`<image class="m-relief" href="${RELIEF}" x="0" y="0" width="${GEO.W}" height="${GEO.H}" preserveAspectRatio="none"/>`;
   s+=GEO.prefs.map(p=>`<path d="${p.d}" class="m-pref" data-p="${esc(p.n)}"/>`).join("");
   if(focus)s+=GEO.subs.filter(u=>u.r===focus).map(u=>`<path d="${u.d}" class="m-sub" data-s="${esc(u.n)}" data-p="${esc(u.p)}"/>`).join("");
+  s+=NEWP.filter(p=>p.d&&(!focus||p.r===focus)).map(p=>`<path d="${p.d}" class="m-npref" data-np="${esc(p.n)}" data-p="${esc(p.was)}"/>`).join("");
   s+=Object.values(GEO.regions).map(r=>`<path d="${r.d}" class="m-regline"/>`).join("");
   s+=`<path d="${GEO.border}" class="m-border"/>`;
   s+=GEO.rivers.map(r=>`<path d="${r.d}" class="m-riv k${r.k}"/>`).join("");
   s+=netInner(focus);
+  if(GEO.ant&&GEO.ant.length){const R=(GEO.km100*ANT_KM/100).toFixed(1);s+=`<g class="m-ant">${GEO.ant.map(a=>`<circle class="cov" cx="${a[0]}" cy="${a[1]}" r="${R}"/>`).join("")}${GEO.ant.map(a=>`<circle class="tw" cx="${a[0]}" cy="${a[1]}" r=".9"/>`).join("")}</g>`}
   s+=`<g class="m-sym">`;
   s+=GEO.neigh.map(n=>`<g class="z" data-x="${n.lx}" data-y="${n.ly}"><text class="m-ctry">${n.n}</text></g>`).join("");
   s+=`<g class="z" data-x="40" data-y="640" data-a="-58"><text class="m-sea">OCÉAN ATLANTIQUE</text></g>`;
   s+=GEO.rivers.map(r=>`<g class="z m-rivg" data-x="${r.lx}" data-y="${r.ly}" data-a="${r.a}"><text class="m-rivl k${r.k}" dy="-4">${r.n}</text></g>`).join("");
   s+=GEO.peaks.map(p=>`<g class="z m-peak" data-x="${p.x}" data-y="${p.y}"><path d="M0 -6L5.5 4H-5.5Z"/><text x="8" y="4">${p.n} <tspan>${p.alt.toLocaleString("fr-FR")} m</tspan></text></g>`).join("");
   if(focus){s+=GEO.subs.filter(u=>u.r===focus).map(u=>`<g class="z m-subl" data-x="${u.lx}" data-y="${u.ly}"><text>${u.n.toUpperCase()}</text></g>`).join("");
-    s+=GEO.prefs.filter(p=>p.r===focus).map(p=>`<g class="z m-prefl" data-x="${p.lx}" data-y="${p.ly}"><text dy="-14">${p.n.toUpperCase()}</text></g>`).join("")}
+    s+=GEO.prefs.filter(p=>p.r===focus).map(p=>`<g class="z m-prefl" data-x="${p.lx}" data-y="${p.ly}"><text dy="-14">${p.n.toUpperCase()}</text></g>`).join("");
+    s+=NEWP.filter(p=>p.d&&p.r===focus).map(p=>`<g class="z m-npl" data-x="${p.lx}" data-y="${p.ly}"><text dy="16">${esc(p.n.toUpperCase())}</text><text class="sm" dy="26">nouvelle préfecture</text></g>`).join("")}
   s+=netSym(focus);
   s+=GEO.towns.map(t=>`<g class="z m-town${t.cap?" cap":""}" data-x="${t.x}" data-y="${t.y}">${t.cap?'<rect x="-5" y="-5" width="10" height="10" transform="rotate(45)"/>':'<circle r="3.2"/>'}<text x="${t.cap?9:7}" y="4">${t.n}</text></g>`).join("");
   const pins=focus?PIN.filter(p=>p.site.reg===focus):PIN;
@@ -1958,6 +2020,7 @@ function animView(svg,to,dur=1100){const from=svg._v.slice(),t0=performance.now(
 const padView=(b,p=.1,asp=755/1000)=>{let [x0,y0,x1,y1]=b,w=x1-x0,h=y1-y0;const m=Math.max(w,h)*p;x0-=m;y0-=m;w+=2*m;h+=2*m;if(h/w<asp){const nh=w*asp;y0-=(nh-h)/2;h=nh}else{const nw=h/asp;x0-=(nw-w)/2;w=nw}return[x0,y0,w,h]};
 function bindTips(svg,tip){
   svg.addEventListener("mousemove",e=>{const p=e.target.closest(".m-pref"),pin=e.target.closest(".m-pin");const host=svg.parentElement.getBoundingClientRect();
+    const np=e.target.closest(".m-npref");if(np&&!pin){const q=NEWPI[np.dataset.np];tip.innerHTML=`<b>${esc(q.n)} · nouvelle préfecture</b><span>Région de ${esc(q.reg)} · créée le 20 août 2026</span><span>Tracé indicatif : l'ancienne sous-préfecture de ${esc(q.n)} (préfecture de ${esc(q.was)}) ; limites officielles non publiées</span>`;let x=e.clientX-host.left+16,y=e.clientY-host.top+16;if(x>host.width-240)x-=260;tip.style.left=x+"px";tip.style.top=y+"px";tip.classList.add("on");return}
     const sub=e.target.closest(".m-sub");if(sub&&!pin){tip.innerHTML=`<b>${sub.dataset.s}</b><span>Sous-préfecture · préfecture de ${sub.dataset.p}</span>`}
     else if(!p&&!pin){tip.classList.remove("on");return}
     if(sub&&!pin){}else if(pin){const x=SITES[+pin.dataset.i];tip.innerHTML=`<b>${x.s}</b><span>${x.pref} · ${x.regName}</span><span style="color:var(--gold-2);margin-top:4px">Ouvrir la fiche →</span>`}
@@ -2013,7 +2076,7 @@ gsvg.innerHTML=mapInner(null);setView(gsvg,FULL);bindTips(gsvg,$("#gmap-tip"));
 const pinList=(pins)=>`<ol class="lg-sites">${pins.map((p,i)=>`<li><button data-i="${p.site.i}"><b>${i+1}</b><span>${p.s}</span></button></li>`).join("")}</ol>`;
 const regLegend=()=>REGIONS.map(r=>{const n=SITES.filter(x=>x.reg===r.id).length,np=GEO.prefs.filter(p=>p.r===r.id).length;return `<button class="lg-reg" data-r="${r.id}"><i style="background:${RCOL[r.id]}"></i><b>${r.name}</b><small>${np} préf. · ${n} sites</small></button>`}).join("");
 let gsel=null;
-function gLegend(){gleg.innerHTML=(gsel?selBox(gsel):"")+`<h5>Régions naturelles</h5>${regLegend()}`+legendSymbols()+legendNet(false)+`<h5>Sites localisés</h5>${pinList(PIN)}`+LGNOTE+LGNET}
+function gLegend(){gleg.innerHTML=(gsel?selBox(gsel):"")+`<h5>Régions naturelles</h5>${regLegend()}`+legendSymbols()+legendNet(false)+legendExtra()+`<h5>Sites localisés</h5>${pinList(PIN)}`+LGNOTE+LGNET}
 function selBox(n){const l=sitesOfPref(n),g=prefGeo[n];return `<div class="sel-box"><span class="eyebrow" style="font-size:9.5px">${RLAB[g.r]}</span><h6>${n}</h6><p>${PKM[n]?PKM[n].toLocaleString("fr-FR")+" km de Conakry":n==="Conakry"?"Capitale":""}${l.length?" · "+l.length+" sites":""}</p>${l.length?`<ul>${l.map(x=>`<li><button data-i="${x.i}">${x.s} →</button></li>`).join("")}</ul>`:`<p>Aucun site n'est listé pour cette préfecture dans le guide 2023.</p>`}</div>`}
 gLegend();
 $("#gmap-reg").innerHTML=`<button class="on" data-r="">Tout le pays</button>`+REGIONS.map(r=>`<button data-r="${r.id}"><i style="background:${RCOL[r.id]}"></i>${r.name}</button>`).join("");
@@ -2021,11 +2084,13 @@ const zoomTo=(v,btn)=>{animView(gsvg,v);$("#gmap-out").classList.toggle("on",v!=
 const zoomRegion=id=>{gsel=null;gsvg.querySelectorAll(".m-pref.sel").forEach(p=>p.classList.remove("sel"));gLegend();zoomTo(id?padView(GEO.regions[id].b,.06):FULL,$(`#gmap-reg button[data-r="${id}"]`))};
 $("#gmap-reg").addEventListener("click",e=>{const b=e.target.closest("button");if(b)zoomRegion(b.dataset.r)});
 $("#gmap-out").addEventListener("click",()=>zoomRegion(""));
-gsvg.addEventListener("click",e=>{const p=e.target.closest(".m-pref");if(!p||e.target.closest(".m-pin"))return;const n=p.dataset.p;gsel=n;gsvg.querySelectorAll(".m-pref").forEach(x=>x.classList.toggle("sel",x===p));gLegend();zoomTo(padView(prefGeo[n].b,.35),null);gleg.scrollTop=0});
+gsvg.addEventListener("click",e=>{const p=e.target.closest(".m-pref,.m-npref");if(!p||e.target.closest(".m-pin"))return;const n=p.dataset.p;gsel=n;gsvg.querySelectorAll(".m-pref").forEach(x=>x.classList.toggle("sel",x.dataset.p===n&&x.classList.contains("m-pref")));gLegend();zoomTo(padView(prefGeo[n].b,.35),null);gleg.scrollTop=0});
 gleg.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.i)openSite(+b.dataset.i);else if(b.dataset.r)zoomRegion(b.dataset.r)});
-const LAYERS=[["no-pin","Sites"],["no-road","Routes"],["no-rail","Rail et bacs"],["no-tr","Aéroports et ports"],["no-riv","Fleuves"],["no-peak","Sommets"],["no-town","Villes"]];
-$("#gmap-layers").innerHTML=LAYERS.map(l=>`<button class="on" data-l="${l[0]}" aria-pressed="true">${l[1]}</button>`).join("");
-$("#gmap-layers").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const on=!b.classList.contains("on");b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);gcan.classList.toggle(b.dataset.l,!on)});
+const LAYERS=[["no-pin","Sites"],["no-road","Routes"],["no-rail","Rail et bacs"],["no-tr","Aéroports et ports"],["no-riv","Fleuves"],["no-peak","Sommets"],["no-town","Villes"],["no-relief","Relief"],["no-npref","Nouvelles préfectures"],["on-rain","Saison des pluies"],["on-ant","Antennes mobiles"]];
+const layerBtn=l=>{const off=l[0].startsWith("on-");return `<button class="${off?"":"on"}" data-l="${l[0]}" aria-pressed="${!off}">${l[1]}</button>`};
+const toggleLayer=(can,l,on)=>l.startsWith("on-")?can.classList.toggle(l,on):can.classList.toggle(l,!on);
+$("#gmap-layers").innerHTML=LAYERS.map(layerBtn).join("");
+$("#gmap-layers").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const on=!b.classList.contains("on");b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);toggleLayer(gcan,b.dataset.l,on);if(b.dataset.l==="on-rain"||b.dataset.l==="on-ant")gLegend()});
 /* regional maps */
 const LMC={hospital:"#e2574c",health:"#ff8f7f",pharmacy:"#2fbf71",market:"#e9a23b",gov:"#ead39a",univ:"#b48ae0",hotel:"#6f9fd8",monument:"#c9a55c",waterfall:"#8cc3dc",culture:"#d77fb0",stadium:"#6cc3a0",station:"#f2ecdf",post:"#e8c35a",peak:"#cfcfcf",cape:"#cfcfcf",airport:"#8cc3dc",ferry:"#8cc3dc"};
 const LMG={hospital:"H",health:"+",pharmacy:"+",market:"M",gov:"A",univ:"U",hotel:"Hô",station:"G",post:"P",culture:"C",stadium:"S"};
@@ -2079,12 +2144,12 @@ $$(".rsvg").forEach(svg=>{const id=svg.dataset.r,v=padView(GEO.regions[id].b,.05
   setView(svg,v);bindTips(svg,can.querySelector(".map-tip"));bindPanZoom(svg);
   can.querySelector(".map-zoom").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const a=b.dataset.z;if(a==="in")zoomBy(svg,2,null,true);else if(a==="out")zoomBy(svg,.5,null,true);else{svg._hl=null;animView(svg,svg._v0,600)}});
   const P=GEO.places[id],subs=GEO.subs.filter(u=>u.r===id),nV=P.filter(p=>p[3]<2).length,nH=P.length-nV,leg=svg.closest(".rmap").querySelector(".rleg");
-  leg.innerHTML=`<div style="column-span:all;display:flex;flex-wrap:wrap;gap:10px 26px;margin-bottom:18px">${({basse:[["conakry","Grand Conakry"],["kindia","Kindia"],["boke","Boké"]],moyenne:[["mamou","Mamou"],["labe","Labé"]],haute:[["faranah","Faranah"],["kankan","Kankan"]],forestiere:[["nzerekore","N'Zérékoré"]]}[id]||[]).map(c=>`<a href="#conakry" data-city="${c[0]}" style="color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:11px;border-bottom:1px solid var(--gold);padding-bottom:4px">Plan de ${c[1]}, rue par rue →</a>`).join("")}</div>`+`<div class="lg-count"><span><b>${prefs.length}</b>préfectures</span><span><b>${subs.length}</b>sous-préfectures</span><span><b>${nV.toLocaleString("fr-FR")}</b>villes et villages</span><span><b>${nH.toLocaleString("fr-FR")}</b>hameaux</span></div>
+  leg.innerHTML=`<div style="column-span:all;display:flex;flex-wrap:wrap;gap:10px 26px;margin-bottom:18px">${Object.entries(PK.city).filter(([k,v])=>v.r===id).map(([k,v])=>[k,v.t]).map(c=>`<a href="#conakry" data-city="${c[0]}" style="color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:11px;border-bottom:1px solid var(--gold);padding-bottom:4px">Plan de ${c[1]}, rue par rue →</a>`).join("")}</div>`+`<div class="lg-count"><span><b>${prefs.length}</b>préfectures</span><span><b>${subs.length}</b>sous-préfectures</span><span><b>${nV.toLocaleString("fr-FR")}</b>villes et villages</span><span><b>${nH.toLocaleString("fr-FR")}</b>hameaux</span></div>
     <label class="lg-find"><span>Trouver une localité</span><input type="search" list="dl-${id}" placeholder="Village, hameau, sous-préfecture…" autocomplete="off"><small aria-live="polite"></small></label><datalist id="dl-${id}"></datalist>
-    <h5>Calques</h5><div class="map-ctl lg-layers">${[["prefl","Préfectures"],["sub","Sous-préfectures"],["vil","Villes et villages"],["ham","Hameaux"],["lm","Repères (zoom ×3)"],["road","Routes"],["track","Pistes et sentiers"],["rail","Rail et bacs"],["tr","Aéroports et gares"],["pin","Sites"]].map(l=>`<button class="on" data-l="${l[0]}" aria-pressed="true">${l[1]}</button>`).join("")}</div>
+    <h5>Calques</h5><div class="map-ctl lg-layers">${[["prefl","Préfectures"],["sub","Sous-préfectures"],["vil","Villes et villages"],["ham","Hameaux"],["lm","Repères (zoom ×3)"],["road","Routes"],["track","Pistes et sentiers"],["rail","Rail et bacs"],["tr","Aéroports et gares"],["pin","Sites"],["no-relief","Relief"],["no-npref","Nouvelles préfectures"],["on-rain","Saison des pluies"],["on-ant","Antennes mobiles"]].map(layerBtn).join("")}</div>
     ${(GEO.lm||{})[id]?.length?`<h5>Repères (à partir du zoom ×3)</h5>${Object.keys(LML).filter(k=>GEO.lm[id].some(p=>p[2]===k)).map(k=>`<div class="lg-row"><i class="lg-dot lg-ic" style="background:${LMC[k]}">${LMG[k]||""}</i>${LML[k]} <small class="muted" style="margin-left:auto">${GEO.lm[id].filter(p=>p[2]===k).length}</small></div>`).join("")}`:""}
     <h5>Sites localisés</h5>${pins.length?pinList(pins):'<p class="muted small">Aucun site localisé précisément.</p>'}
-    <h5>Préfectures</h5><div class="chips">${prefs.map(n=>sitesOfPref(n).length?`<button class="chip" data-p="${esc(n)}">${n} · ${sitesOfPref(n).length}</button>`:`<span class="chip" style="opacity:.45">${n}</span>`).join("")}</div>`+legendSymbols(true)+legendNet(true)+LGNOTE+LGNOTE2+LGNET;
+    <h5>Préfectures</h5><div class="chips">${prefs.map(n=>sitesOfPref(n).length?`<button class="chip" data-p="${esc(n)}">${n} · ${sitesOfPref(n).length}</button>`:`<span class="chip" style="opacity:.45">${n}</span>`).join("")}</div>`+legendSymbols(true)+legendNet(true)+legendExtra(id)+LGNOTE+LGNOTE2+LGNET;
   const inp=leg.querySelector("input"),msg=leg.querySelector(".lg-find small"),dl=leg.querySelector("datalist");
   inp.addEventListener("focus",()=>{if(!dl.children.length)dl.innerHTML=[...new Set([...subs.map(u=>u.n),...P.map(p=>p[2])])].sort((a,b)=>a.localeCompare(b,"fr")).map(n=>`<option value="${esc(n)}">`).join("")},{once:true});
   const find=()=>{const q=norm(inp.value.trim());if(q.length<2){msg.textContent="";return}
@@ -2095,10 +2160,11 @@ $$(".rsvg").forEach(svg=>{const id=svg.dataset.r,v=padView(GEO.regions[id].b,.05
     svg._hl={x,y,n};animView(svg,clampV(svg,[x-w/2,y-w*.755/2,w,w*.755]),900);clearTimeout(svg._hlt);svg._hlt=setTimeout(()=>{svg._hl=null;drawPlaces(svg)},6000)};
   inp.addEventListener("change",find);inp.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();find()}});
   leg.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
-    if(b.dataset.l){const on=!b.classList.contains("on");b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);if(b.dataset.l in svg._layers){svg._layers[b.dataset.l]=on;drawPlaces(svg)}else can.classList.toggle("no-"+b.dataset.l,!on);return}
+    if(b.dataset.l){const on=!b.classList.contains("on");b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);if(b.dataset.l in svg._layers){svg._layers[b.dataset.l]=on;drawPlaces(svg)}else if(/^(no|on)-/.test(b.dataset.l))toggleLayer(can,b.dataset.l,on);else can.classList.toggle("no-"+b.dataset.l,!on);return}
     if(b.dataset.i)openSite(+b.dataset.i);else if(b.dataset.p){const card=[...$$(".pref")].find(c=>c.querySelector("h4").firstChild.textContent.trim()===b.dataset.p);if(card){card.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});card.classList.add("flash");setTimeout(()=>card.classList.remove("flash"),2400)}}})});
 let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{[gsvg,...$$(".rsvg")].forEach(s=>s._v&&setView(s,s._v))},150)});
 const refit=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const s=e.target;s._v&&setView(s,s._v);refit.unobserve(s)}}));[gsvg,...$$(".rsvg")].forEach(s=>refit.observe(s));
+/*@@EXTRAS@@*/
 
 /* site sheet */
 const fiche=$("#fiche"),fp=$("#fiche .f-panel");let fcur=-1,fLast=null;
@@ -2118,6 +2184,7 @@ function openSite(i){const x=SITES[i];if(!x)return;fcur=i;const d=x.doc||{};if(!
   const tp=$("#fiche .f-tipbox");tp.style.display=d.c?"":"none";tp.innerHTML=d.c?`<h4>Conseil de visite</h4>${esc(d.c)}`:"";
   $("#fiche .f-loc").innerHTML=`${locator(x)}<div><h4>Situer</h4><p><b>Préfecture de ${x.pref}</b>${x.regName}${PIN.some(p=>p.site.i===x.i)?" · lieu localisé (point rouge)":" · emplacement précis non cartographié"}</p></div>`;
   const src=[...new Set([...(d.src||[]),...(LG?LG.s:[])])].filter(u=>/^https?:\/\//.test(u)).slice(0,8);$("#fiche .f-src").innerHTML=src.length?`<h4>Pour en savoir plus</h4>${src.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join("")}`:"";
+  if(window.__report)window.__report(x);
   const sameReg=SITES.filter(y=>y.reg===x.reg),j=sameReg.indexOf(x),pv=sameReg[(j-1+sameReg.length)%sameReg.length],nx=sameReg[(j+1)%sameReg.length];
   $("#fiche .f-nav").innerHTML=`<button class="pv" data-i="${pv.i}"><small>← Précédent</small><span>${pv.s}</span></button><button class="nx" data-i="${nx.i}"><small>Suivant →</small><span>${nx.s}</span></button>`;
   fiche.classList.add("on");document.body.style.overflow="hidden";fp.scrollTop=0;fp.focus({preventScroll:true});history.replaceState(null,"","#lieu-"+i)}
@@ -2133,7 +2200,7 @@ const mh=location.hash.match(/^#lieu-(\d+)$/);if(mh)setTimeout(()=>openSite(+mh[
 /* ===== City street maps (canvas): Grand Conakry and the regional capitals ===== */
 (function(){const host=$("#cky");if(!host||!PK.city)return;
 const cv=host.querySelector("canvas"),tip=host.querySelector(".map-tip"),leg=$("#cky-leg"),ld=host.querySelector(".cky-load"),tabs=$("#cky-city");
-let CKY=null,KEY=null,ready=false,V=null,V0=null,need=false;const CACHE={};
+let CKY=null,KEY=null,ready=false,V=null,V0=null,need=false,XD=0,ME=null;const CACHE={};
 const dec=a=>{const o=new Array(a.length);let x=0,y=0;for(let i=0;i<a.length;i+=2){x+=a[i];y+=a[i+1];o[i]=x;o[i+1]=y}return o};
 const addLine=(P,c)=>{P.moveTo(c[0],c[1]);for(let i=2;i<c.length;i+=2)P.lineTo(c[i],c[i+1])};
 const addRing=(P,c)=>{addLine(P,c);P.closePath()};
@@ -2174,7 +2241,7 @@ async function loadBld(){if(BC||bLoading||!PK.city[KEY].b)return;bLoading=true;c
   BC=C;bLoading=false;req()}
 function fit(v,asp){let [x,y,w,h]=v;const m=w*.04;x-=m;y-=m;w+=2*m;h+=2*m;if(h/w<asp){const nh=w*asp;y-=(nh-h)/2;h=nh}else{const nw=h/asp;x-=(nw-w)/2;w=nw}return[x,y,w,h]}
 const req=()=>{if(!need){need=true;requestAnimationFrame(()=>{need=false;draw()})}};
-function draw(){if(!ready)return;const r=host.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2),Wd=Math.round(r.width*dpr),Hd=Math.round(r.height*dpr);
+function draw(){if(!ready)return;const r=host.getBoundingClientRect(),dpr=XD||Math.min(devicePixelRatio||1,2),Wd=Math.round(r.width*dpr),Hd=Math.round(r.height*dpr);
   if(cv.width!==Wd||cv.height!==Hd){cv.width=Wd;cv.height=Hd;V[3]=V[2]*r.height/r.width}
   const c=cv.getContext("2d"),s=r.width/V[2],z=zf(),k=dpr*s,px=p=>p/s;
   c.setTransform(dpr,0,0,dpr,0,0);c.fillStyle="#0a1d26";c.fillRect(0,0,r.width,r.height);
@@ -2224,7 +2291,8 @@ function labels(c,r,s,z,dpr){c.setTransform(dpr,0,0,dpr,0,0);const X=x=>(x-V[0])
     const x=X(l.x),y=Y(l.y);if(!inV(x,y,-10))continue;const fs="TPS".includes(l.c)?11.5:10.5;c.font=`${"TPS".includes(l.c)?700:500} ${fs}px ${F}`;
     const w=c.measureText(l.n).width;if(w>l.seg*s*1.1)continue;const ca=Math.abs(Math.cos(l.a)),sa=Math.abs(Math.sin(l.a)),bw=w*ca+fs*sa,bh=w*sa+fs*ca;
     if(hit(x-bw/2,y-bh/2,bw,bh))continue;add(x-bw/2,y-bh/2,bw,bh);c.save();c.translate(x,y);c.rotate(l.a);c.lineWidth=4;c.strokeStyle=HALO;c.strokeText(l.n,0,3.5);c.fillStyle="#ffffff";c.fillText(l.n,0,3.5);c.restore()}}
-  if(hl){const x=X(hl.x),y=Y(hl.y);c.beginPath();c.arc(x,y,13,0,7);c.strokeStyle="#ce1126";c.lineWidth=2.5;c.stroke()}}
+  if(hl){const x=X(hl.x),y=Y(hl.y);c.beginPath();c.arc(x,y,13,0,7);c.strokeStyle="#ce1126";c.lineWidth=2.5;c.stroke()}
+  if(ME){const x=X(ME.x),y=Y(ME.y),ra=Math.max(9,ME.r*s);c.beginPath();c.arc(x,y,ra,0,7);c.fillStyle="rgba(76,155,232,.16)";c.fill();c.strokeStyle="rgba(76,155,232,.6)";c.lineWidth=1;c.stroke();c.beginPath();c.arc(x,y,6.5,0,7);c.fillStyle="#4c9be8";c.fill();c.strokeStyle="#fff";c.lineWidth=2.5;c.stroke()}}
 function scale(s){const sc=host.querySelector(".map-scale"),mpp=CKY.unit/s,steps=[20,50,100,200,250,500,1000,2000,5000],m=steps.find(q=>q/mpp>=60)||5000;
   sc.querySelector("i").style.width=(m/mpp).toFixed(1)+"px";sc.querySelector("span").textContent=m>=1000?m/1000+" km":m+" m"}
 let hl=null,anim=null;
@@ -2247,7 +2315,15 @@ host.addEventListener("pointerup",end);host.addEventListener("pointercancel",end
 host.addEventListener("dblclick",e=>{if(!ready||e.target.closest("button"))return;e.preventDefault();zoomAt(2.2,toU(e),true)});
 host.addEventListener("wheel",e=>{if(!ready)return;if(!(e.ctrlKey||e.metaKey)){const h=host.querySelector(".map-hint");h.classList.add("on");clearTimeout(h._t);h._t=setTimeout(()=>h.classList.remove("on"),1400);return}
   e.preventDefault();zoomAt(Math.exp(-e.deltaY*.0025),toU(e))},{passive:false});
-host.querySelector(".map-zoom").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||!ready)return;const a=b.dataset.z;if(a==="in")zoomAt(2,null,true);else if(a==="out")zoomAt(.5,null,true);else{hl=null;goTo(fit(CKY.view,V[3]/V[2]))}});
+host.querySelector(".map-zoom").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||!ready)return;const a=b.dataset.z;if(a==="me"){locateMe();return}if(a==="in")zoomAt(2,null,true);else if(a==="out")zoomAt(.5,null,true);else{hl=null;goTo(fit(CKY.view,V[3]/V[2]))}});
+const ctl=$("#cky-tools");ctl.innerHTML=window.GN?GN.toolsHtml(true):"";const cmsg=ctl.querySelector("small");
+async function locateMe(){const g=PK.city[KEY].geo;if(!g||!window.GN){say2("La localisation n'est pas disponible ici.");return}say2("Recherche de votre position…");
+  try{const c=await GN.locate(),x=(c.longitude-g[0])*g[2]*111320/g[3],y=(g[1]-c.latitude)*110574/g[3];
+    if(x<0||y<0||x>CKY.W||y>CKY.H){ME=null;req();const d=Math.hypot(x-CKY.W/2,y-CKY.H/2)*g[3]/1000;say2(`Vous êtes en dehors de ce plan, à environ ${Math.round(d).toLocaleString("fr-FR")} km de ${PK.city[KEY].l}.`);return}
+    ME={x,y,r:(c.accuracy||30)/g[3]};const w=REFW/8,h=w*V[3]/V[2];goTo([x-w/2,y-h/2,w,h],900);say2(`Vous êtes ici (précision ±${Math.round(c.accuracy)} m).`)}catch(e){say2(GN.geoErr(e))}}
+const say2=t=>{if(cmsg)cmsg.textContent=t};
+const cityCanvas=async()=>{XD=Math.min(3,3200/host.clientWidth);cv.width=0;draw();const c=document.createElement("canvas");c.width=cv.width;c.height=cv.height;c.getContext("2d").drawImage(cv,0,0);const pxPerKm=cv.width/V[2]*1000/CKY.unit;XD=0;cv.width=0;draw();return {canvas:c,pxPerKm,title:"Plan de "+PK.city[KEY].l,sub:PK.city[KEY].s}};
+ctl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||!ready)return;if(b.dataset.x==="me")locateMe();else GN.exportMap(cityCanvas,b.dataset.x,cmsg)});
 let hv=0;function hover(e){if(!ready||e.pointerType==="touch")return;cancelAnimationFrame(hv);hv=requestAnimationFrame(()=>{const r=host.getBoundingClientRect(),s=r.width/V[2],mx=e.clientX-r.left,my=e.clientY-r.top,[ux,uy]=toU(e);
   let best=null,bd=81;CKY.poi.forEach(p=>{const dx=(p.x-V[0])*s-mx,dy=(p.y-V[1])*s-my,d=dx*dx+dy*dy;if(d<bd){bd=d;best=p}});
   let html="";if(best)html=`<b>${esc(best.n)}</b><span>${PLAB[best.t]||""}</span>`;
@@ -2281,11 +2357,12 @@ function legend(){const meta=PK.city[KEY],streets=new Set(LAB.map(l=>l.n)),nq=CK
   leg._find=v=>{inp.value=v;find()};
   inp.addEventListener("change",find);inp.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();find()}});
   leg.querySelector(".lg-layers").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const on=!b.classList.contains("on");b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);LY[b.dataset.l]=on;req()})}
-async function show(key){if(key===KEY&&ready)return;KEY=key;ready=false;ld.style.display="";tip.classList.remove("on");hl=null;
+async function show(key){if(key===KEY&&ready)return;KEY=key;ready=false;ME=null;ld.style.display="";tip.classList.remove("on");hl=null;
   tabs.querySelectorAll("button").forEach(b=>{const on=b.dataset.city===key;b.classList.toggle("on",on);b.setAttribute("aria-selected",on)});
   try{CKY=CACHE[key]||(CACHE[key]=JSON.parse(new TextDecoder().decode(await unz(PK.city[key].d))))}catch(err){ld.textContent="Plan indisponible dans ce navigateur.";return}
   if(KEY!==key)return;build()}
-tabs.innerHTML=Object.entries(PK.city).map(([k,v])=>`<button role="tab" data-city="${k}" aria-selected="false">${esc(v.t)}</button>`).join("");
+const grp=g=>Object.entries(PK.city).filter(([k,v])=>(v.g||"cap")===g).map(([k,v])=>`<button role="tab" data-city="${k}" aria-selected="false">${esc(v.t)}</button>`).join("");
+tabs.innerHTML=`<span class="cky-grp">Capitale et chefs-lieux de région</span>${grp("cap")}<span class="cky-grp">Autres villes</span>${grp("town")}`;
 tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(b.dataset.city)});
 document.addEventListener("click",e=>{const a=e.target.closest("a[data-city]");if(!a)return;e.preventDefault();host.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});show(a.dataset.city)});
 window.cityFind=async(key,name)=>{await show(key);let n=0;const go=()=>{if(ready&&leg._find)leg._find(name);else if(n++<40)setTimeout(go,150)};go()};

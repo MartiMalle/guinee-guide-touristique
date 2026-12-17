@@ -16,6 +16,18 @@ CITIES = {
     "faranah": {"dirs": ["geo/city/faranah"], "frame": (-10.81, 9.98, -10.68, 10.10), "view": (-10.78, 10.01, -10.71, 10.07)},
     "kankan": {"dirs": ["geo/city/kankan"], "frame": (-9.38, 10.32, -9.23, 10.46), "view": (-9.34, 10.35, -9.27, 10.42)},
     "nzerekore": {"dirs": ["geo/city/nzerekore"], "frame": (-8.89, 7.69, -8.75, 7.82), "view": (-8.86, 7.72, -8.78, 7.79)},
+    "dalaba": {"dirs": ["geo/city/dalaba"], "frame": (-12.317, 10.636, -12.187, 10.746), "view": (-12.287, 10.661, -12.217, 10.721), "bld": "geo/bld/dalaba.json"},
+    "pita": {"dirs": ["geo/city/pita"], "frame": (-12.460, 11.002, -12.330, 11.111), "view": (-12.430, 11.027, -12.360, 11.086), "bld": "geo/bld/pita.json"},
+    "siguiri": {"dirs": ["geo/city/siguiri"], "frame": (-9.240, 11.364, -9.110, 11.474), "view": (-9.210, 11.389, -9.140, 11.449), "bld": "geo/bld/siguiri.json"},
+    "macenta": {"dirs": ["geo/city/macenta"], "frame": (-9.533, 8.491, -9.403, 8.601), "view": (-9.503, 8.516, -9.433, 8.576), "bld": "geo/bld/macenta.json"},
+    "beyla": {"dirs": ["geo/city/beyla"], "frame": (-8.713, 8.635, -8.583, 8.745), "view": (-8.683, 8.660, -8.613, 8.720), "bld": "geo/bld/beyla.json"},
+    "kissidougou": {"dirs": ["geo/city/kissidougou"], "frame": (-10.163, 9.137, -10.033, 9.247), "view": (-10.133, 9.162, -10.063, 9.222), "bld": "geo/bld/kissidougou.json"},
+    "gueckedou": {"dirs": ["geo/city/gueckedou"], "frame": (-10.198, 8.507, -10.068, 8.617), "view": (-10.168, 8.532, -10.098, 8.592), "bld": "geo/bld/gueckedou.json"},
+    "dabola": {"dirs": ["geo/city/dabola"], "frame": (-11.171, 10.687, -11.042, 10.797), "view": (-11.142, 10.712, -11.072, 10.772), "bld": "geo/bld/dabola.json"},
+    "kouroussa": {"dirs": ["geo/city/kouroussa"], "frame": (-9.946, 10.596, -9.816, 10.706), "view": (-9.916, 10.621, -9.846, 10.681), "bld": "geo/bld/kouroussa.json"},
+    "kamsar": {"dirs": ["geo/city/kamsar"], "frame": (-14.648, 10.609, -14.518, 10.719), "view": (-14.618, 10.634, -14.548, 10.694), "bld": "geo/bld/kamsar.json"},
+    "fria": {"dirs": ["geo/city/fria"], "frame": (-13.646, 10.308, -13.516, 10.418), "view": (-13.616, 10.333, -13.546, 10.393), "bld": "geo/bld/fria.json"},
+    "telimele": {"dirs": ["geo/city/telimele"], "frame": (-13.098, 10.847, -12.968, 10.957), "view": (-13.068, 10.872, -12.998, 10.932), "bld": "geo/bld/telimele.json"},
 }
 KEY = sys.argv[1]
 CFG = CITIES[KEY]

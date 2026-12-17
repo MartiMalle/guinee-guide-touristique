@@ -1,34 +1,58 @@
 """Assemble guinee.html: inline images (base64) and compressed map data (gzip + base64) into the template."""
-import base64, gzip, json, pathlib, sys
+import ast, base64, gzip, json, math, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "site" / "template.html"
 ASSETS = ROOT / "assets"  # photos recompressed from assets_orig (max 1280 px, JPEG q72)
 OUT = pathlib.Path(sys.argv[1])
-CITIES = [("conakry", "Grand Conakry", "Les cinq communes de Conakry, les îles de Loos, Dubréka et Coyah."),
-          ("kindia", "Kindia", "Chef-lieu de la région de Kindia, au pied du mont Gangan."),
-          ("boke", "Boké", "Chef-lieu de la région de Boké, sur le Rio Nunez."),
-          ("mamou", "Mamou", "Chef-lieu de la région de Mamou, porte du Fouta-Djalon."),
-          ("labe", "Labé", "Chef-lieu de la région de Labé, au cœur du Fouta-Djalon."),
-          ("faranah", "Faranah", "Chef-lieu de la région de Faranah, sur le Niger naissant."),
-          ("kankan", "Kankan", "Chef-lieu de la région de Kankan, sur les rives du Milo."),
-          ("nzerekore", "N'Zérékoré", "Chef-lieu de la région de N'Zérékoré, en Guinée forestière.")]
+CITIES = [("conakry", "Grand Conakry", "Les cinq communes de Conakry, les îles de Loos, Dubréka et Coyah.", "basse", "cap"),
+          ("kindia", "Kindia", "Chef-lieu de la région de Kindia, au pied du mont Gangan.", "basse", "cap"),
+          ("boke", "Boké", "Chef-lieu de la région de Boké, sur le Rio Nunez.", "basse", "cap"),
+          ("mamou", "Mamou", "Chef-lieu de la région de Mamou, porte du Fouta-Djalon.", "moyenne", "cap"),
+          ("labe", "Labé", "Chef-lieu de la région de Labé, au cœur du Fouta-Djalon.", "moyenne", "cap"),
+          ("faranah", "Faranah", "Chef-lieu de la région de Faranah, sur le Niger naissant.", "haute", "cap"),
+          ("kankan", "Kankan", "Chef-lieu de la région de Kankan, sur les rives du Milo.", "haute", "cap"),
+          ("nzerekore", "N'Zérékoré", "Chef-lieu de la région de N'Zérékoré, en Guinée forestière.", "forestiere", "cap"),
+          ("siguiri", "Siguiri", "Chef-lieu de la région de Siguiri créée en 2026, sur le Niger, en Haute-Guinée.", "haute", "cap"),
+          ("beyla", "Beyla", "Chef-lieu de la région de Beyla créée en 2026, entre forêt et savane.", "forestiere", "cap"),
+          ("kamsar", "Kamsar", "Chef-lieu de la nouvelle préfecture de Kamsar (2026), port minéralier de Basse-Guinée.", "basse", "town"),
+          ("fria", "Fria", "Chef-lieu de préfecture de Basse-Guinée, cité de l'alumine.", "basse", "town"),
+          ("telimele", "Télimélé", "Chef-lieu de préfecture de Basse-Guinée, sur les contreforts du Fouta-Djalon.", "basse", "town"),
+          ("dalaba", "Dalaba", "Chef-lieu de préfecture du Fouta-Djalon, station climatique d'altitude.", "moyenne", "town"),
+          ("pita", "Pita", "Chef-lieu de préfecture du Fouta-Djalon, près des chutes de Kinkon et de Kambadaga.", "moyenne", "town"),
+          ("dabola", "Dabola", "Chef-lieu de préfecture de Haute-Guinée, au pied du Fouta-Djalon.", "haute", "town"),
+          ("kouroussa", "Kouroussa", "Chef-lieu de préfecture de Haute-Guinée, sur le Niger, ville natale de Camara Laye.", "haute", "town"),
+          ("kissidougou", "Kissidougou", "Chef-lieu de préfecture de Haute-Guinée, carrefour vers la Guinée forestière.", "haute", "town"),
+          ("gueckedou", "Guéckédou", "Chef-lieu de préfecture de Guinée forestière, près des frontières sierra-léonaise et libérienne.", "forestiere", "town"),
+          ("macenta", "Macenta", "Chef-lieu de préfecture de Guinée forestière, en pays toma.", "forestiere", "town")]
 
 
 def gzb64(data: bytes) -> str:
     return base64.b64encode(gzip.compress(data, 9, mtime=0)).decode()
 
 
+def city_frames():
+    """Frame of each city plan from mkcity.py: [west, north, cos(lat), metres per unit], for the 'you are here' marker."""
+    src = (ROOT / "mkcity.py").read_text(encoding="utf-8")
+    start = src.index("CITIES = {") + len("CITIES = ")
+    end = src.index("\n}\n", start) + 2
+    out = {}
+    for key, cfg in ast.literal_eval(src[start:end]).items():
+        w, s_, e, n = cfg["frame"]
+        out[key] = [w, n, round(math.cos(math.radians((s_ + n) / 2)), 6), 2.0]
+    return out
+
+
 def pack_cities():
-    city, idx = {}, []
-    for key, label, sub in CITIES:
+    city, idx, frames = {}, [], city_frames()
+    for key, label, sub, region, group in CITIES:
         j = ROOT / "city" / f"{key}.json"
         if not j.exists():
             print("missing city", key)
             continue
         b = ROOT / "city" / f"{key}.bld"
         bld = b.read_bytes() if b.exists() else b""
-        city[key] = {"t": label, "l": label, "s": sub, "d": gzb64(j.read_bytes()), "b": gzb64(bld) if bld else ""}
+        city[key] = {"t": label, "l": label, "s": sub, "r": region, "g": group, "geo": frames.get(key), "d": gzb64(j.read_bytes()), "b": gzb64(bld) if bld else ""}
         d = json.loads(j.read_text(encoding="utf-8"))
         where = f"plan de {label}"
         idx += [[c["n"], f"Commune · {where}", key] for c in d["communes"]]
@@ -50,9 +74,11 @@ def main():
     credits = {k: v for k, v in json.loads((ROOT / "credits.json").read_text()).items() if k in images}
     city, idx = pack_cities()
     pk = {"geo": gzb64((ROOT / "geo.json").read_bytes()), "doc": gzb64((ROOT / "sitedoc.json").read_bytes()),
-          "info": gzb64((ROOT / "site" / "info.json").read_bytes()), "city": city, "idx": idx}
+          "info": gzb64((ROOT / "site" / "info.json").read_bytes()), "city": city, "idx": idx,
+          "relief": base64.b64encode((ROOT / "relief.jpg").read_bytes()).decode(), "route": gzb64((ROOT / "route.bin").read_bytes())}
     parts = {"@@IMAGES@@": json.dumps(images), "@@CREDITS@@": json.dumps(credits, ensure_ascii=False),
-             "@@PK@@": json.dumps(pk, ensure_ascii=False, separators=(",", ":"))}
+             "@@PK@@": json.dumps(pk, ensure_ascii=False, separators=(",", ":")),
+             "/*@@EXTRAS@@*/": (ROOT / "site" / "extras.js").read_text(encoding="utf-8")}
     for marker, value in parts.items():
         if html.count(marker) != 1:
             raise SystemExit(f"marker {marker} missing or duplicated")

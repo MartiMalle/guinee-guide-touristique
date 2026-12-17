@@ -1,14 +1,16 @@
 # 40 pistes pour améliorer le site
 
 **Cartes et orientation**
-1. Itinéraires calculés entre deux lieux (distance, durée, état de la route), hors ligne.
-2. Mode « je suis ici » : géolocalisation du visiteur sur les plans des villes.
-3. Plans détaillés des autres chefs-lieux de préfecture (Dalaba, Pita, Siguiri, Macenta…).
-4. Relief ombré du Fouta-Djalon et du Nimba sur les cartes régionales.
-5. Couche « saison des pluies » : pistes impraticables de juillet à septembre.
-6. Couche des réseaux mobiles et des zones sans couverture (données publiques de l'ARPT).
-7. Export d'une carte ou d'un plan en PDF imprimable, au format A4 ou A3.
-8. Correction collaborative : bouton « signaler une erreur » sur chaque lieu.
+1. Itinéraires calculés entre deux lieux (distance, durée, état de la route), hors ligne. *(réalisé : itinéraire hors ligne sur la carte nationale, 17/12/2026.)*
+2. Mode « je suis ici » : géolocalisation du visiteur sur les plans des villes. *(réalisé : bouton « Me situer » sur les plans et la carte nationale, 17/12/2026.)*
+3. Plans détaillés des autres chefs-lieux de préfecture (Dalaba, Pita, Siguiri, Macenta…). *(réalisé : 12 villes de plus, 17/12/2026.)*
+4. Relief ombré du Fouta-Djalon et du Nimba sur les cartes régionales. *(réalisé : relief ombré sur toutes les cartes, 17/12/2026.)*
+5. Couche « saison des pluies » : pistes impraticables de juillet à septembre. *(réalisé : calque et option d'itinéraire, estimation d'après le revêtement, 17/12/2026.)*
+6. Couche des réseaux mobiles et des zones sans couverture (données publiques de l'ARPT). *(réalisé en partie : pylônes OpenStreetMap et rayon indicatif, faute de données ARPT ouvertes, 17/12/2026.)*
+7. Export d'une carte ou d'un plan en PDF imprimable, au format A4 ou A3. *(réalisé : PDF A4 ou A3 et image PNG, 17/12/2026.)*
+8. Correction collaborative : bouton « signaler une erreur » sur chaque lieu. *(réalisé : signalement enregistré dans la base de l'artefact et lien de note OpenStreetMap, 17/12/2026.)*
+
+- Tracés des 44 préfectures : les 11 nouvelles sont esquissées par leur sous-préfecture homonyme ; à remplacer dès la publication des limites officielles. *(réalisé en partie, 17/12/2026.)*
 
 **Contenu et récits**
 9. Légendes pour les 41 lieux encore sans récit, collectées auprès des conteurs locaux.

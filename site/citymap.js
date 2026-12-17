@@ -1,7 +1,7 @@
 /* ===== City street maps (canvas): Grand Conakry and the regional capitals ===== */
 (function(){const host=$("#cky");if(!host||!PK.city)return;
 const cv=host.querySelector("canvas"),tip=host.querySelector(".map-tip"),leg=$("#cky-leg"),ld=host.querySelector(".cky-load"),tabs=$("#cky-city");
-let CKY=null,KEY=null,ready=false,V=null,V0=null,need=false;const CACHE={};
+let CKY=null,KEY=null,ready=false,V=null,V0=null,need=false,XD=0,ME=null;const CACHE={};
 const dec=a=>{const o=new Array(a.length);let x=0,y=0;for(let i=0;i<a.length;i+=2){x+=a[i];y+=a[i+1];o[i]=x;o[i+1]=y}return o};
 const addLine=(P,c)=>{P.moveTo(c[0],c[1]);for(let i=2;i<c.length;i+=2)P.lineTo(c[i],c[i+1])};
 const addRing=(P,c)=>{addLine(P,c);P.closePath()};
@@ -42,7 +42,7 @@ async function loadBld(){if(BC||bLoading||!PK.city[KEY].b)return;bLoading=true;c
   BC=C;bLoading=false;req()}
 function fit(v,asp){let [x,y,w,h]=v;const m=w*.04;x-=m;y-=m;w+=2*m;h+=2*m;if(h/w<asp){const nh=w*asp;y-=(nh-h)/2;h=nh}else{const nw=h/asp;x-=(nw-w)/2;w=nw}return[x,y,w,h]}
 const req=()=>{if(!need){need=true;requestAnimationFrame(()=>{need=false;draw()})}};
-function draw(){if(!ready)return;const r=host.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2),Wd=Math.round(r.width*dpr),Hd=Math.round(r.height*dpr);
+function draw(){if(!ready)return;const r=host.getBoundingClientRect(),dpr=XD||Math.min(devicePixelRatio||1,2),Wd=Math.round(r.width*dpr),Hd=Math.round(r.height*dpr);
   if(cv.width!==Wd||cv.height!==Hd){cv.width=Wd;cv.height=Hd;V[3]=V[2]*r.height/r.width}
   const c=cv.getContext("2d"),s=r.width/V[2],z=zf(),k=dpr*s,px=p=>p/s;
   c.setTransform(dpr,0,0,dpr,0,0);c.fillStyle="#0a1d26";c.fillRect(0,0,r.width,r.height);
@@ -92,7 +92,8 @@ function labels(c,r,s,z,dpr){c.setTransform(dpr,0,0,dpr,0,0);const X=x=>(x-V[0])
     const x=X(l.x),y=Y(l.y);if(!inV(x,y,-10))continue;const fs="TPS".includes(l.c)?11.5:10.5;c.font=`${"TPS".includes(l.c)?700:500} ${fs}px ${F}`;
     const w=c.measureText(l.n).width;if(w>l.seg*s*1.1)continue;const ca=Math.abs(Math.cos(l.a)),sa=Math.abs(Math.sin(l.a)),bw=w*ca+fs*sa,bh=w*sa+fs*ca;
     if(hit(x-bw/2,y-bh/2,bw,bh))continue;add(x-bw/2,y-bh/2,bw,bh);c.save();c.translate(x,y);c.rotate(l.a);c.lineWidth=4;c.strokeStyle=HALO;c.strokeText(l.n,0,3.5);c.fillStyle="#ffffff";c.fillText(l.n,0,3.5);c.restore()}}
-  if(hl){const x=X(hl.x),y=Y(hl.y);c.beginPath();c.arc(x,y,13,0,7);c.strokeStyle="#ce1126";c.lineWidth=2.5;c.stroke()}}
+  if(hl){const x=X(hl.x),y=Y(hl.y);c.beginPath();c.arc(x,y,13,0,7);c.strokeStyle="#ce1126";c.lineWidth=2.5;c.stroke()}
+  if(ME){const x=X(ME.x),y=Y(ME.y),ra=Math.max(9,ME.r*s);c.beginPath();c.arc(x,y,ra,0,7);c.fillStyle="rgba(76,155,232,.16)";c.fill();c.strokeStyle="rgba(76,155,232,.6)";c.lineWidth=1;c.stroke();c.beginPath();c.arc(x,y,6.5,0,7);c.fillStyle="#4c9be8";c.fill();c.strokeStyle="#fff";c.lineWidth=2.5;c.stroke()}}
 function scale(s){const sc=host.querySelector(".map-scale"),mpp=CKY.unit/s,steps=[20,50,100,200,250,500,1000,2000,5000],m=steps.find(q=>q/mpp>=60)||5000;
   sc.querySelector("i").style.width=(m/mpp).toFixed(1)+"px";sc.querySelector("span").textContent=m>=1000?m/1000+" km":m+" m"}
 let hl=null,anim=null;
@@ -115,7 +116,15 @@ host.addEventListener("pointerup",end);host.addEventListener("pointercancel",end
 host.addEventListener("dblclick",e=>{if(!ready||e.target.closest("button"))return;e.preventDefault();zoomAt(2.2,toU(e),true)});
 host.addEventListener("wheel",e=>{if(!ready)return;if(!(e.ctrlKey||e.metaKey)){const h=host.querySelector(".map-hint");h.classList.add("on");clearTimeout(h._t);h._t=setTimeout(()=>h.classList.remove("on"),1400);return}
   e.preventDefault();zoomAt(Math.exp(-e.deltaY*.0025),toU(e))},{passive:false});
-host.querySelector(".map-zoom").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||!ready)return;const a=b.dataset.z;if(a==="in")zoomAt(2,null,true);else if(a==="out")zoomAt(.5,null,true);else{hl=null;goTo(fit(CKY.view,V[3]/V[2]))}});
+host.querySelector(".map-zoom").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||!ready)return;const a=b.dataset.z;if(a==="me"){locateMe();return}if(a==="in")zoomAt(2,null,true);else if(a==="out")zoomAt(.5,null,true);else{hl=null;goTo(fit(CKY.view,V[3]/V[2]))}});
+const ctl=$("#cky-tools");ctl.innerHTML=window.GN?GN.toolsHtml(true):"";const cmsg=ctl.querySelector("small");
+async function locateMe(){const g=PK.city[KEY].geo;if(!g||!window.GN){say2("La localisation n'est pas disponible ici.");return}say2("Recherche de votre position…");
+  try{const c=await GN.locate(),x=(c.longitude-g[0])*g[2]*111320/g[3],y=(g[1]-c.latitude)*110574/g[3];
+    if(x<0||y<0||x>CKY.W||y>CKY.H){ME=null;req();const d=Math.hypot(x-CKY.W/2,y-CKY.H/2)*g[3]/1000;say2(`Vous êtes en dehors de ce plan, à environ ${Math.round(d).toLocaleString("fr-FR")} km de ${PK.city[KEY].l}.`);return}
+    ME={x,y,r:(c.accuracy||30)/g[3]};const w=REFW/8,h=w*V[3]/V[2];goTo([x-w/2,y-h/2,w,h],900);say2(`Vous êtes ici (précision ±${Math.round(c.accuracy)} m).`)}catch(e){say2(GN.geoErr(e))}}
+const say2=t=>{if(cmsg)cmsg.textContent=t};
+const cityCanvas=async()=>{XD=Math.min(3,3200/host.clientWidth);cv.width=0;draw();const c=document.createElement("canvas");c.width=cv.width;c.height=cv.height;c.getContext("2d").drawImage(cv,0,0);const pxPerKm=cv.width/V[2]*1000/CKY.unit;XD=0;cv.width=0;draw();return {canvas:c,pxPerKm,title:"Plan de "+PK.city[KEY].l,sub:PK.city[KEY].s}};
+ctl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||!ready)return;if(b.dataset.x==="me")locateMe();else GN.exportMap(cityCanvas,b.dataset.x,cmsg)});
 let hv=0;function hover(e){if(!ready||e.pointerType==="touch")return;cancelAnimationFrame(hv);hv=requestAnimationFrame(()=>{const r=host.getBoundingClientRect(),s=r.width/V[2],mx=e.clientX-r.left,my=e.clientY-r.top,[ux,uy]=toU(e);
   let best=null,bd=81;CKY.poi.forEach(p=>{const dx=(p.x-V[0])*s-mx,dy=(p.y-V[1])*s-my,d=dx*dx+dy*dy;if(d<bd){bd=d;best=p}});
   let html="";if(best)html=`<b>${esc(best.n)}</b><span>${PLAB[best.t]||""}</span>`;
@@ -149,14 +158,16 @@ function legend(){const meta=PK.city[KEY],streets=new Set(LAB.map(l=>l.n)),nq=CK
   leg._find=v=>{inp.value=v;find()};
   inp.addEventListener("change",find);inp.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();find()}});
   leg.querySelector(".lg-layers").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const on=!b.classList.contains("on");b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);LY[b.dataset.l]=on;req()})}
-async function show(key){if(key===KEY&&ready)return;KEY=key;ready=false;ld.style.display="";tip.classList.remove("on");hl=null;
+async function show(key){if(key===KEY&&ready)return;KEY=key;ready=false;ME=null;ld.style.display="";tip.classList.remove("on");hl=null;
   tabs.querySelectorAll("button").forEach(b=>{const on=b.dataset.city===key;b.classList.toggle("on",on);b.setAttribute("aria-selected",on)});
   try{CKY=CACHE[key]||(CACHE[key]=JSON.parse(new TextDecoder().decode(await unz(PK.city[key].d))))}catch(err){ld.textContent="Plan indisponible dans ce navigateur.";return}
   if(KEY!==key)return;build()}
-tabs.innerHTML=Object.entries(PK.city).map(([k,v])=>`<button role="tab" data-city="${k}" aria-selected="false">${esc(v.t)}</button>`).join("");
+const grp=g=>Object.entries(PK.city).filter(([k,v])=>(v.g||"cap")===g).map(([k,v])=>`<button role="tab" data-city="${k}" aria-selected="false">${esc(v.t)}</button>`).join("");
+tabs.innerHTML=`<span class="cky-grp">Capitale et chefs-lieux de région</span>${grp("cap")}<span class="cky-grp">Autres villes</span>${grp("town")}`;
 tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(b.dataset.city)});
 document.addEventListener("click",e=>{const a=e.target.closest("a[data-city]");if(!a)return;e.preventDefault();host.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});show(a.dataset.city)});
 window.cityFind=async(key,name)=>{await show(key);let n=0;const go=()=>{if(ready&&leg._find)leg._find(name);else if(n++<40)setTimeout(go,150)};go()};
 new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){o.disconnect();if(!KEY)setTimeout(()=>show("conakry"),30)}},{rootMargin:"600px"}).observe(host);
 let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>{if(ready){cv.width=0;draw()}},150)});
 })();
+
