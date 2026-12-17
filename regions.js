@@ -1,0 +1,61 @@
+const REGIONS=[
+ {id:"basse",no:"I",name:"Basse Guinée",alias:"Guinée Maritime",img:"coast",gal:["island","kilissi","kindiafall"],
+  short:"300 km de côte, plages de sable fin, îles verdoyantes et estuaires.",
+  text:["Bordée par 300 km de côte, la Basse Guinée s'étend de l'Atlantique aux premiers contreforts du Fouta-Djalon : forêts mixtes et savanes striées de rivières tumultueuses et d'estuaires très évasés. Malgré sa faible altitude, elle compte quelques sommets : le mont Gangan (1 115 m) à Kindia, le mont Benna (1 100 m) à Forécariah et le mont Kakoulima, dont les 1 007 m dominent Conakry.",
+        "Région de basses plaines peuplée majoritairement de Bagas, Landoumas, Nalous et Mikhiforés, réunis autour du groupe linguistique soussou, elle a Kindia pour capitale. C'est la région de prédilection du tourisme balnéaire, avec des kilomètres de plages et de belles îles au large. On y vit de la pêche, de l'agriculture, de l'artisanat, notamment la teinture, et des mines."],
+  stats:[["300 km","Littoral"],["17 000 km²","Superficie (guide 2023)"],["1 115 m","Mont Gangan"],["Soussou","Groupe linguistique"]],
+  prefs:[
+   ["Dubréka",67,["Chutes de Bondabon","Mont Dixinn, dit « le Chien qui fume »","La vallée profonde entre le mont Kakoulima et le mont Dixinn","Cascades de la Soumba","Baie de Sangaréah"]],
+   ["Forécariah",110,["Ancien port fruitier et esclaveries de Benty","Plages de Kakossa et de Kaback","Centres écotouristiques de la zone","Sentier de randonnée de Malassi"]],
+   ["Kindia",140,["Chute du Voile de la Mariée","Eaux de Kilissi et leurs piscines naturelles","Dalles de pierre de Mambia","Source Kolinté à Doukounda","Mont Souti à Souguéta","Périmètre de reboisement de Kounadi","Le fromager à forme humaine","Pierre magique de Maléah","Mont Alkhaly","Montagne Kankou Gueyah à l'allure de femme","Étang de Sikyima Kabéléya","Sculptures monolithiques Gué-mètidé au mont Kibili","Rangée de pierres en voile de Maléah","Immense chute de Tamisso","Chute de « Quinze » près du camp Kémé Bourama et du mont Gangan","Grottes de Kombitidé (Séguéya) et de Tanéné Khéla (Tanéné)","Grotte préhistorique de Pastoria Koba","Chute de Tabouna","Lac de Samaya","Forêt des grandes cascades de Mambia","Grotte des chauves-souris à Séguéya"]],
+   ["Fria",165,["Plage de Konkouré","Grotte de Tormélin","Grande chute de Bogoro à Baguiné"]],
+   ["Boffa",168,["Sites négriers de Dominya, Farinya et Sama Paulya","Église Saint-Joseph de Boffa","L'intrigant fromager centenaire Khata","Baccoro, ancien siège de la SCOA","Plages de Bel Air, Sobané, Siboti, Bongôlon, Foulayah et Kitikata","Grotte de Sanama"]],
+   ["Boké",315,["Fortin de Boké","Port négrier et commercial du Rio Nunez","Plages de Tristao et d'Alcatraz","Tunnel de Dinah Salifou à Sogoboly","Abeilles blanches Dabanco à Dabricon","Wharf de Bel Air à Katougouma","La mare aux eaux sonnantes","Île Wondima à Kountia"]]
+  ]},
+ {id:"moyenne",no:"II",name:"Moyenne Guinée",alias:"Fouta-Djalon, château d'eau de l'Afrique de l'Ouest",img:"kambapano",gal:["ditinn","foutabridge","foutafalls"],
+  short:"Chutes, plateaux, forêts et trekking : le château d'eau de l'Afrique de l'Ouest.",
+  text:["Le Fouta-Djalon abrite les sources de la plupart des fleuves d'Afrique de l'Ouest, dont le Sénégal et la Gambie. Chutes d'eau, forêts verdoyantes, plateaux montagneux et sites incontournables vous y attendent : la Dame de Mali à Yimbéring, la coupe et le champignon taillés dans la roche à Lélouma. Des circuits testés, évalués et balisés par des guides locaux permettent de découvrir sa faune sauvage et sa flore si diversifiée.",
+        "C'est la région du trekking et de la randonnée par excellence. Les Peuls y sont majoritaires ; leurs cases sont de véritables chefs-d'œuvre, avec des toits de chaume tressé descendant parfois jusqu'au sol et des murs ornés d'arabesques et de lignes géométriques. Fondée sur l'élevage, la culture peule est riche de poésie, de liturgies, de tissage traditionnel et d'art de la teinture."],
+  stats:[["1 500 m +","Dame de Mali"],["1 330 m","Mont Kawadou"],["Sénégal · Gambie","Sources de fleuves"],["Peuls","Population majoritaire"]],
+  prefs:[
+   ["Mamou",261,["Chutes de Konkouré","Zone de chasse de Ourékaba","Village historique de Timbo","Forêt classée de Pinselly"]],
+   ["Télimélé",270,["Mont Danteké","Chutes de Samankou","Plage de Kaaba à Gougoudjè","Col de Loubha à Gougoudjè","Grotte historique de Guème Sangan à Sènta","Chutes et falaise de Souapity","Falaise de Wonkou à Santou","Col de Maninko à Bourouwal"]],
+   ["Dalaba",350,["Case à palabres des chefs de canton","Résidence du gouverneur Blancher","Villa Jeanine","Chute de Ditinn","Pont de Dieu","Stèle de René Caillé","Village et mosquée de Fougoumba","Jardin Chevalier","Villa de Miriam Makeba","Mont Tangama","Mont Kawadou (1 330 m)","Mont Maci (1 264 m)","Village d'Aynguel"]],
+   ["Pita",452,["Chutes de Kinkon sur la rivière Kokoulo","Chutes de Kambadaga","Falaises de Doucki","Villages de Tossôkèrè"]],
+   ["Labé",460,["Chutes de la Saala","Cascades de Sarekali","Source de la Gambie","Source du fleuve Sénégal"]],
+   ["Lélouma",485,["Échelles de Djinkan","La coupe et le champignon taillés dans la roche","Chutes de Lélouma","Forêt classée de Nyalama"]],
+   ["Gaoual",509,["Case d'Alpha Yaya Diallo à Foulamory","Sources thermales de Koffara à Foulamory","Mosquée sous grotte de Malanta","Polissoir de Kambala"]],
+   ["Mali",601,["La Dame de Mali (mont Loura)","Mare de Djénakali à Komba","Source de Namboura à Lébékéré","Grotte de Djindjimma à Yèmbèrin","Grotte de Kansaya à Yidayatou","Grotte-mosquée de Madina Kouta à Lébékéré","Haut fourneau de Gaya, vieux de plus de huit siècles","Chute de Tantou, à l'entrée de Mali"]],
+   ["Koundara",730,["Mont Badiar","Parc national du Badiar (Niokolo-Badiar)","Mont Sow"]]
+  ]},
+ {id:"haute",no:"III",name:"Haute Guinée",alias:"Région des savanes, terre des empires",img:"niger",gal:["villagemali","balafon","musicians"],
+  short:"Savanes, fleuve Niger et capitales des grands empires mandingues.",
+  text:["La Haute Guinée couvre 96 667 km², un tiers du territoire : hautes herbes de deux à quatre mètres, arbustes, acacias, baobabs et îlots de forêt. Le Niger et ses nombreux affluents y ont creusé des plaines fertiles. Cette terre d'histoire et de mythes abrite les capitales des grands empires : Niani, capitale de l'Empire mandingue aux XIIIe et XIVe siècles, aujourd'hui village de la préfecture de Mandiana, et Bissandougou, capitale de l'Empire du Wassoulou, dans la préfecture de Kérouané.",
+        "Paysages de hauts plateaux, savanes herbeuses et giboyeuses : la région est surtout peuplée de Malinkés, qui vivent dans des cases rondes coiffées d'un toit de paille conique. Très attachés à leur culture, ils organisent de célèbres réjouissances comme la Mamaya, les fêtes des moissons ou les fêtes des mares."],
+  stats:[["96 667 km²","Superficie"],["1/3","Du territoire"],["Niger","Fleuve nourricier"],["Malinkés","Population majoritaire"]],
+  prefs:[
+   ["Dabola",430,["Chutes de Kindoye","Chutes du barrage hydroélectrique de Tinkisso","Chutes de Kankama","Jardin naturel de Diguilin","La Dame du mont Foulah"]],
+   ["Faranah",470,["Source du fleuve Niger à Kobikoro","La merveilleuse mare Torro","Source sacrée Faragbé","Mare sacrée de Tindo","Parc national du Haut-Niger","Restes du tata de Sidakoro"]],
+   ["Dinguiraye",545,["Grande mosquée d'El Hadj Oumar Tall"]],
+   ["Kouroussa",614,["Mare de Baro","Plage de Djoliba"]],
+   ["Kankan",690,["Plages du Milo","Cimetière des Blancs à Bissandougou","Tombe de Cheick Fantamady Chérif","Parc de Diwasi, espace naturel protégé"]],
+   ["Siguiri",771,["Vestiges du premier fort colonial","Le Sosso Bala","Fort de Gallieni","Plages du Tinkisso et du Niger","Plage sacrée de Magassouba","Grotte des chauves-souris"]],
+   ["Mandiana",875,["Niani, ancienne capitale du prestigieux Empire du Mali","Baobab de Sogolon Diata","Plage du Sankarani"]],
+   ["Kérouané",950,["Vestibule du tata de Samory Touré","Sarankèn Kolon","Chutes de Djiabé","Chute de Kamarato","La cité des diamants"]]
+  ]},
+ {id:"forestiere",no:"IV",name:"Guinée Forestière",alias:"Forêts sacrées et faune rare",img:"forestfall",gal:["elephant","forestwoman","nimbahill"],
+  short:"Forêt primaire, mont Nimba, chimpanzés et éléphants, forêts sacrées.",
+  text:["Située dans la zone subéquatoriale, la plus éloignée de Conakry, la Guinée Forestière présente un intérêt animalier certain : les chimpanzés de Bossou aux comportements presque humains, les éléphants de la forêt classée de Ziama, la forêt de Kouyô placée sous la protection des génies.",
+        "De cette forêt dense émerge le plus haut sommet d'Afrique de l'Ouest, le mont Nimba (1 752 m), inscrit au patrimoine mondial de l'UNESCO : forêt primaire, prairies d'altitude et une multitude d'espèces, dont le crapaud vivipare. Kissi, Toma, Guerzé, Manon, Konon… ses peuples ont chacun leur culture, mais partagent la danse à pas lent « Gnamou » et la forêt sacrée, lieu d'initiation des jeunes gens par les génies."],
+  stats:[["1 752 m","Mont Nimba"],["UNESCO","Patrimoine mondial"],["Bossou","Chimpanzés"],["Ziama","Éléphants"]],
+  prefs:[
+   ["Kissidougou",651,["Musée préfectoral","Poissons sacrés de Beindou","Grottes et chutes de Yombirô","Chute de Kèlèdou Pômbo","Mont Kononsou","Palmiers de Tomandou"]],
+   ["Guéckédou",724,["Chute de Kènoh","Chute de Dogbonga","Tombes de soldats anglais","Forêt classée de Kouyô","Statuettes de Dakongo","Forêt classée de Kèlèma","Plage de Somodou","Poissons de la mare sacrée de Damba"]],
+   ["Macenta",851,["Village de Sérédou","Célèbre pont de lianes sur le fleuve Diani","Mines des premiers coups de canon de Koliya","Tombe du héros Zégbéla Togba"]],
+   ["N'Zérékoré",1004,["Musée préfectoral et sa collection de masques et d'objets de la région","Centre artisanal","Grotte Blandé","Plage de Koulé","Pont de liane de Koulé","Forêt du Premier-Mai et village artisanal"]],
+   ["Beyla",1020,["Vestiges de la plantation de tabac","Chute de Hougbèla","Grotte de Sidikidougou","Mare sacrée de Gnanfourano","Eaux souterraines du Niger au village de Nialya Kongbé Kôrô","Arbre sacré de Sandénia au bord de la Gninguilimba","Pierre Môô Kourou à forme humaine"]],
+   ["Lola",1050,["Réserve du mont Nimba (crapauds vivipares, chimpanzés de Bossou), patrimoine mondial de l'UNESCO","Centre artisanal de Lola","Pont naturel sur la rivière Cavali","Aquarium naturel des poissons sacrés de Gogota","Grotte blindée de Kéoulenta"]],
+   ["Bossou",1062,["Jardin primatologique des chimpanzés","Réserve d'éléphants de Guiassou","Léopards et buffles de Foumbandou"]],
+   ["Yomou",1079,["Sites de Gaoula, du massif d'Ouéta, du pont rocheux et du fleuve Oulé","Site de Tinzou","Plage naturelle de sable fin de Niyaba","Pont de lianes de Yalanta"]]
+  ]}
+];

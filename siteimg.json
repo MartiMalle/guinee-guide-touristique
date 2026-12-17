@@ -1,0 +1,772 @@
+{
+"0": {
+"img": "kindiafall",
+"real": false,
+"cap": "chute en Basse Guinée"
+},
+"1": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"2": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"3": {
+"img": "kilissi",
+"real": false,
+"cap": "bassins naturels de Kilissi"
+},
+"4": {
+"img": "islandaerial",
+"real": false,
+"cap": "île du littoral guinéen"
+},
+"6": {
+"img": "coast",
+"real": false,
+"cap": "littoral guinéen"
+},
+"7": {
+"img": "habitat",
+"real": false,
+"cap": "habitat traditionnel, Kindia"
+},
+"9": {
+"img": "voile",
+"real": true,
+"credit": "Fatoumata D · CC BY-SA 4.0 · Wikimedia Commons"
+},
+"10": {
+"img": "kilissi",
+"real": true,
+"credit": "M keita1321 · CC BY-SA 4.0 · Wikimedia Commons"
+},
+"11": {
+"img": "rocher",
+"real": false,
+"cap": "affleurement rocheux en Guinée"
+},
+"12": {
+"img": "marigot",
+"real": false,
+"cap": "cours d'eau à Kindia"
+},
+"13": {
+"img": "gangan",
+"real": false,
+"cap": "relief de la préfecture de Kindia"
+},
+"14": {
+"img": "coast",
+"real": false,
+"cap": "littoral guinéen"
+},
+"15": {
+"img": "coast",
+"real": false,
+"cap": "littoral guinéen"
+},
+"16": {
+"img": "rocher",
+"real": false,
+"cap": "affleurement rocheux en Guinée"
+},
+"17": {
+"img": "gangan",
+"real": false,
+"cap": "relief de la préfecture de Kindia"
+},
+"18": {
+"img": "gangan",
+"real": false,
+"cap": "relief de la préfecture de Kindia"
+},
+"19": {
+"img": "marigot",
+"real": false,
+"cap": "cours d'eau à Kindia"
+},
+"20": {
+"img": "rocher",
+"real": false,
+"cap": "affleurement rocheux en Guinée"
+},
+"21": {
+"img": "rocher",
+"real": false,
+"cap": "affleurement rocheux en Guinée"
+},
+"22": {
+"img": "kindiafall",
+"real": false,
+"cap": "chute en Basse Guinée"
+},
+"23": {
+"img": "gangan",
+"real": false,
+"cap": "sentier du mont Gangan, Kindia"
+},
+"24": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"25": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"26": {
+"img": "kindiafall",
+"real": false,
+"cap": "chute en Basse Guinée"
+},
+"27": {
+"img": "marigot",
+"real": false,
+"cap": "cours d'eau à Kindia"
+},
+"28": {
+"img": "kindiafall",
+"real": false,
+"cap": "chute en Basse Guinée"
+},
+"29": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"30": {
+"img": "coast",
+"real": false,
+"cap": "littoral guinéen"
+},
+"31": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"32": {
+"img": "kindiafall",
+"real": false,
+"cap": "chute en Basse Guinée"
+},
+"33": {
+"img": "farenya",
+"real": true,
+"credit": "Office national du tourisme de Guinée, guide 2023"
+},
+"35": {
+"img": "coast",
+"real": false,
+"cap": "littoral guinéen"
+},
+"37": {
+"img": "belair",
+"real": true,
+"credit": "Office national du tourisme de Guinée, guide 2023"
+},
+"38": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"40": {
+"img": "rionunez",
+"real": true,
+"credit": "Auteur inconnu · Public domain · Wikimedia Commons"
+},
+"41": {
+"img": "beachumbrella",
+"real": false,
+"cap": "plage de Basse Guinée"
+},
+"44": {
+"img": "beachumbrella",
+"real": false,
+"cap": "plage de Basse Guinée"
+},
+"45": {
+"img": "kilissi",
+"real": false,
+"cap": "bassins naturels de Kilissi"
+},
+"46": {
+"img": "islandaerial",
+"real": false,
+"cap": "île du littoral guinéen"
+},
+"47": {
+"img": "ditinn",
+"real": false,
+"cap": ""
+},
+"48": {
+"img": "nimbahill",
+"real": false,
+"cap": "colline de Guinée Forestière"
+},
+"49": {
+"img": "villagemali",
+"real": false,
+"cap": "village du Fouta Djallon"
+},
+"50": {
+"img": "nimbahill",
+"real": false,
+"cap": "colline de Guinée Forestière"
+},
+"51": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"52": {
+"img": "kambarainbow",
+"real": false,
+"cap": "chute du Fouta Djallon"
+},
+"53": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"54": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"55": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"56": {
+"img": "ditinn",
+"real": false,
+"cap": ""
+},
+"57": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"58": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"59": {
+"img": "villagemali",
+"real": false,
+"cap": "village du Fouta Djallon"
+},
+"60": {
+"img": "villagemali",
+"real": false,
+"cap": "village du Fouta Djallon"
+},
+"61": {
+"img": "villagemali",
+"real": false,
+"cap": "village du Fouta Djallon"
+},
+"62": {
+"img": "ditinn",
+"real": true,
+"credit": "Maarten van der Bent · CC BY-SA 2.0 · Wikimedia Commons"
+},
+"63": {
+"img": "foutabridge",
+"real": false,
+"cap": "arche rocheuse du Fouta Djallon"
+},
+"65": {
+"img": "fougoumbamosque",
+"real": true,
+"credit": "Office national du tourisme de Guinée, guide 2023"
+},
+"66": {
+"img": "nimbahill",
+"real": false,
+"cap": "colline de Guinée Forestière"
+},
+"67": {
+"img": "villagemali",
+"real": false,
+"cap": "village du Fouta Djallon"
+},
+"68": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"69": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"70": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"71": {
+"img": "villagemali",
+"real": false,
+"cap": "village du Fouta Djallon"
+},
+"72": {
+"img": "foutafalls",
+"real": false,
+"cap": "cascade du Fouta Djallon"
+},
+"73": {
+"img": "kambadaga",
+"real": true,
+"credit": "Flucco · CC BY-SA 4.0 · Wikimedia Commons"
+},
+"74": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"75": {
+"img": "villagemali",
+"real": false,
+"cap": "village du Fouta Djallon"
+},
+"76": {
+"img": "kambarainbow",
+"real": false,
+"cap": "chute du Fouta Djallon"
+},
+"77": {
+"img": "ditinn",
+"real": false,
+"cap": ""
+},
+"78": {
+"img": "kilissi",
+"real": false,
+"cap": "bassins naturels de Kilissi"
+},
+"79": {
+"img": "kilissi",
+"real": false,
+"cap": "bassins naturels de Kilissi"
+},
+"80": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"81": {
+"img": "rocher",
+"real": false,
+"cap": "affleurement rocheux en Guinée"
+},
+"82": {
+"img": "kambarainbow",
+"real": false,
+"cap": "chute du Fouta Djallon"
+},
+"83": {
+"img": "nimbahill",
+"real": false,
+"cap": "colline de Guinée Forestière"
+},
+"84": {
+"img": "villagemali",
+"real": false,
+"cap": "village du Fouta Djallon"
+},
+"85": {
+"img": "kilissi",
+"real": false,
+"cap": "bassins naturels de Kilissi"
+},
+"86": {
+"img": "fougoumbamosque",
+"real": false,
+"cap": "mosquée du Fouta Djallon"
+},
+"87": {
+"img": "rocher",
+"real": false,
+"cap": "affleurement rocheux en Guinée"
+},
+"88": {
+"img": "damemali",
+"real": true,
+"credit": "Hcaudill (Wikipédia en anglais) · CC BY 2.5 · Wikimedia Commons"
+},
+"89": {
+"img": "kilissi",
+"real": false,
+"cap": "bassins naturels de Kilissi"
+},
+"90": {
+"img": "kilissi",
+"real": false,
+"cap": "bassins naturels de Kilissi"
+},
+"91": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"92": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"93": {
+"img": "fougoumbamosque",
+"real": false,
+"cap": "mosquée du Fouta Djallon"
+},
+"95": {
+"img": "ditinn",
+"real": false,
+"cap": ""
+},
+"96": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"97": {
+"img": "nimbahill",
+"real": false,
+"cap": "colline de Guinée Forestière"
+},
+"98": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"99": {
+"img": "kindiafall",
+"real": false,
+"cap": "chute en Basse Guinée"
+},
+"100": {
+"img": "waterfallmist",
+"real": false,
+"cap": "chute dans la forêt"
+},
+"101": {
+"img": "kindiafall",
+"real": false,
+"cap": "chute en Basse Guinée"
+},
+"102": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"103": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"104": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"105": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"106": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"107": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"108": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"110": {
+"img": "mosqueechaume",
+"real": false,
+"cap": "mosquée au toit de chaume, préfecture de Dabola"
+},
+"111": {
+"img": "nigerkou",
+"real": false,
+"cap": "le Niger à Kouroussa"
+},
+"112": {
+"img": "nigerkou1900",
+"real": false,
+"cap": "le Niger à Kouroussa, vers 1900"
+},
+"113": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"116": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"117": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"118": {
+"img": "balafon",
+"real": false,
+"cap": "balafon mandingue"
+},
+"120": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"121": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"122": {
+"img": "cliff",
+"real": false,
+"cap": "relief rocheux guinéen"
+},
+"124": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"125": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"126": {
+"img": "samory",
+"real": false,
+"cap": "l'almamy Samory Touré"
+},
+"128": {
+"img": "waterfallmist",
+"real": false,
+"cap": "chute dans la forêt"
+},
+"129": {
+"img": "kindiafall",
+"real": false,
+"cap": "chute en Basse Guinée"
+},
+"130": {
+"img": "fougoumbahut",
+"real": false,
+"cap": "case traditionnelle du Fouta"
+},
+"131": {
+"img": "nimbamask",
+"real": false,
+"cap": "masque de Guinée Forestière"
+},
+"132": {
+"img": "kilissi",
+"real": false,
+"cap": "bassins naturels de Kilissi"
+},
+"133": {
+"img": "waterfallmist",
+"real": false,
+"cap": "chute dans la forêt"
+},
+"134": {
+"img": "forestfall",
+"real": false,
+"cap": "chute en forêt guinéenne"
+},
+"135": {
+"img": "nimbahill",
+"real": false,
+"cap": "colline de Guinée Forestière"
+},
+"136": {
+"img": "forestfall",
+"real": false,
+"cap": "chute en forêt guinéenne"
+},
+"137": {
+"img": "waterfallmist",
+"real": false,
+"cap": "chute dans la forêt"
+},
+"138": {
+"img": "forestfall",
+"real": false,
+"cap": "chute en forêt guinéenne"
+},
+"140": {
+"img": "forestfall",
+"real": false,
+"cap": "chute en forêt guinéenne"
+},
+"141": {
+"img": "nimbamask",
+"real": false,
+"cap": "masque de Guinée Forestière"
+},
+"142": {
+"img": "forestfall",
+"real": false,
+"cap": "chute en forêt guinéenne"
+},
+"143": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"144": {
+"img": "kilissi",
+"real": false,
+"cap": "bassins naturels de Kilissi"
+},
+"145": {
+"img": "street",
+"real": false,
+"cap": "rue d'une ville guinéenne"
+},
+"146": {
+"img": "liana",
+"real": false,
+"cap": "pont de lianes en Guinée Forestière"
+},
+"149": {
+"img": "nimbamask",
+"real": false,
+"cap": "masque de Guinée Forestière"
+},
+"150": {
+"img": "nimbamask",
+"real": false,
+"cap": "masque de Guinée Forestière"
+},
+"151": {
+"img": "nimbahill",
+"real": false,
+"cap": "colline de Guinée Forestière"
+},
+"152": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"153": {
+"img": "liana",
+"real": false,
+"cap": "pont de lianes en Guinée Forestière"
+},
+"154": {
+"img": "nimbamask",
+"real": false,
+"cap": "masque de Guinée Forestière"
+},
+"156": {
+"img": "forestfall",
+"real": false,
+"cap": "chute en forêt guinéenne"
+},
+"157": {
+"img": "nimbahill",
+"real": false,
+"cap": "colline de Guinée Forestière"
+},
+"158": {
+"img": "kilissi",
+"real": false,
+"cap": "bassins naturels de Kilissi"
+},
+"159": {
+"img": "kilissi",
+"real": false,
+"cap": "bassins naturels de Kilissi"
+},
+"160": {
+"img": "forestfall",
+"real": false,
+"cap": "chute en forêt guinéenne"
+},
+"161": {
+"img": "rocher",
+"real": false,
+"cap": "affleurement rocheux en Guinée"
+},
+"162": {
+"img": "nimba",
+"real": true,
+"credit": "Aboubacarkhoraa · CC BY-SA 4.0 · Wikimedia Commons"
+},
+"163": {
+"img": "nimbamask",
+"real": false,
+"cap": "masque de Guinée Forestière"
+},
+"164": {
+"img": "foutabridge",
+"real": false,
+"cap": "arche rocheuse du Fouta Djallon"
+},
+"165": {
+"img": "kilissi",
+"real": false,
+"cap": "bassins naturels de Kilissi"
+},
+"166": {
+"img": "nimbahill",
+"real": false,
+"cap": "colline de Guinée Forestière"
+},
+"167": {
+"img": "chimp",
+"real": true,
+"credit": "Aboubacarkhoraa · CC BY-SA 4.0 · Wikimedia Commons"
+},
+"168": {
+"img": "elephant",
+"real": false,
+"cap": "faune sauvage"
+},
+"169": {
+"img": "elephant",
+"real": false,
+"cap": "faune sauvage"
+},
+"170": {
+"img": "foutabridge",
+"real": false,
+"cap": "arche rocheuse du Fouta Djallon"
+},
+"172": {
+"img": "niger",
+"real": false,
+"cap": "le Niger à Kankan"
+},
+"173": {
+"img": "liana",
+"real": false,
+"cap": "pont de lianes en Guinée Forestière"
+}
+}

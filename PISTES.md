@@ -1,0 +1,53 @@
+# 40 pistes pour améliorer le site
+
+**Cartes et orientation**
+1. Itinéraires calculés entre deux lieux (distance, durée, état de la route), hors ligne.
+2. Mode « je suis ici » : géolocalisation du visiteur sur les plans des villes.
+3. Plans détaillés des autres chefs-lieux de préfecture (Dalaba, Pita, Siguiri, Macenta…).
+4. Relief ombré du Fouta-Djalon et du Nimba sur les cartes régionales.
+5. Couche « saison des pluies » : pistes impraticables de juillet à septembre.
+6. Couche des réseaux mobiles et des zones sans couverture (données publiques de l'ARPT).
+7. Export d'une carte ou d'un plan en PDF imprimable, au format A4 ou A3.
+8. Correction collaborative : bouton « signaler une erreur » sur chaque lieu.
+
+**Contenu et récits**
+9. Légendes pour les 41 lieux encore sans récit, collectées auprès des conteurs locaux.
+10. Histoires racontées en audio, avec la voix d'un griot ou d'un guide.
+11. Frise chronologique interactive de l'histoire de la Guinée.
+12. Portraits des grandes figures (Samory Touré, Alfa Yaya, Hadja Mafory Bangoura…).
+13. Fiches faune et flore (chimpanzés de Bossou, crapaud vivipare du Nimba, hippopotames).
+14. Calendrier des fêtes et festivals, région par région.
+15. Recettes guinéennes (fouti, kansiyé, sauce feuille), avec carte des spécialités.
+16. Section musique : instruments, ballets nationaux, Bembeya Jazz, playlists.
+
+**Langues**
+17. Lexique kissi complet, à recueillir auprès de locuteurs ou de l'Université de Conakry.
+18. Prononciation audio de chaque mot et expression.
+19. Mini-quiz et cartes mémoire pour apprendre les salutations.
+20. Écriture N'ko pour le malinké, et pular en adlam.
+
+**Voyage pratique**
+21. Simulateur de budget de séjour (transport, logement, repas) en GNF et en euros.
+22. Convertisseur de devises intégré au taux officiel de la BCRG.
+23. Itinéraires types : 3, 7 et 14 jours, avec carte et étapes.
+24. Liste de contrôle avant le départ : visa, vaccins, assurance, documents.
+25. Numéros d'urgence accessibles en un geste depuis chaque page.
+26. Horaires des liaisons maritimes vers les îles de Loos.
+27. Guide des taxis-brousse : gares routières, tarifs indicatifs, durées.
+28. Rubrique accessibilité pour les voyageurs à mobilité réduite.
+
+**Expérience et design**
+29. Mode hors ligne complet (PWA installable sur téléphone).
+30. Version anglaise, puis arabe et chinoise.
+31. Mode clair pour la lecture en plein soleil.
+32. Visite immersive en photos 360° des grands sites.
+33. Recherche vocale en français.
+34. Favoris et carnet de voyage enregistrés sur l'appareil.
+35. Partage d'une fiche-lieu avec un lien direct et un aperçu illustré.
+36. Galerie photo par région, avec crédits et licences visibles.
+
+**Qualité et diffusion**
+37. Mise à jour annuelle des données (ambassades, formalités, hébergement).
+38. Validation par l'Office national du tourisme et les directions régionales.
+39. Hébergement sur un nom de domaine officiel avec suivi d'audience respectueux de la vie privée.
+40. Version imprimable du guide complet, régénérée depuis le site.

@@ -1,0 +1,174 @@
+0|Chutes de Bondabon|Dubréka|Basse Guinée
+1|Mont Dixinn, dit « le Chien qui fume »|Dubréka|Basse Guinée
+2|La vallée profonde entre le mont Kakoulima et le mont Dixinn|Dubréka|Basse Guinée
+3|Cascades de la Soumba|Dubréka|Basse Guinée
+4|Baie de Sangaréah|Dubréka|Basse Guinée
+5|Ancien port fruitier et esclaveries de Benty|Forécariah|Basse Guinée
+6|Plages de Kakossa et de Kaback|Forécariah|Basse Guinée
+7|Centres écotouristiques de la zone|Forécariah|Basse Guinée
+8|Sentier de randonnée de Malassi|Forécariah|Basse Guinée
+9|Chute du Voile de la Mariée|Kindia|Basse Guinée
+10|Eaux de Kilissi et leurs piscines naturelles|Kindia|Basse Guinée
+11|Dalles de pierre de Mambia|Kindia|Basse Guinée
+12|Source Kolinté à Doukounda|Kindia|Basse Guinée
+13|Mont Souti à Souguéta|Kindia|Basse Guinée
+14|Périmètre de reboisement de Kounadi|Kindia|Basse Guinée
+15|Le fromager à forme humaine|Kindia|Basse Guinée
+16|Pierre magique de Maléah|Kindia|Basse Guinée
+17|Mont Alkhaly|Kindia|Basse Guinée
+18|Montagne Kankou Gueyah à l'allure de femme|Kindia|Basse Guinée
+19|Étang de Sikyima Kabéléya|Kindia|Basse Guinée
+20|Sculptures monolithiques Gué-mètidé au mont Kibili|Kindia|Basse Guinée
+21|Rangée de pierres en voile de Maléah|Kindia|Basse Guinée
+22|Immense chute de Tamisso|Kindia|Basse Guinée
+23|Chute de « Quinze » près du camp Kémé Bourama et du mont Gangan|Kindia|Basse Guinée
+24|Grottes de Kombitidé (Séguéya) et de Tanéné Khéla (Tanéné)|Kindia|Basse Guinée
+25|Grotte préhistorique de Pastoria Koba|Kindia|Basse Guinée
+26|Chute de Tabouna|Kindia|Basse Guinée
+27|Lac de Samaya|Kindia|Basse Guinée
+28|Forêt des grandes cascades de Mambia|Kindia|Basse Guinée
+29|Grotte des chauves-souris à Séguéya|Kindia|Basse Guinée
+30|Plage de Konkouré|Fria|Basse Guinée
+31|Grotte de Tormélin|Fria|Basse Guinée
+32|Grande chute de Bogoro à Baguiné|Fria|Basse Guinée
+33|Sites négriers de Dominya, Farinya et Sama Paulya|Boffa|Basse Guinée
+34|Église Saint-Joseph de Boffa|Boffa|Basse Guinée
+35|L'intrigant fromager centenaire Khata|Boffa|Basse Guinée
+36|Baccoro, ancien siège de la SCOA|Boffa|Basse Guinée
+37|Plages de Bel Air, Sobané, Siboti, Bongôlon, Foulayah et Kitikata|Boffa|Basse Guinée
+38|Grotte de Sanama|Boffa|Basse Guinée
+39|Fortin de Boké|Boké|Basse Guinée
+40|Port négrier et commercial du Rio Nunez|Boké|Basse Guinée
+41|Plages de Tristao et d'Alcatraz|Boké|Basse Guinée
+42|Tunnel de Dinah Salifou à Sogoboly|Boké|Basse Guinée
+43|Abeilles blanches Dabanco à Dabricon|Boké|Basse Guinée
+44|Wharf de Bel Air à Katougouma|Boké|Basse Guinée
+45|La mare aux eaux sonnantes|Boké|Basse Guinée
+46|Île Wondima à Kountia|Boké|Basse Guinée
+47|Chutes de Konkouré|Mamou|Moyenne Guinée
+48|Zone de chasse de Ourékaba|Mamou|Moyenne Guinée
+49|Village historique de Timbo|Mamou|Moyenne Guinée
+50|Forêt classée de Pinselly|Mamou|Moyenne Guinée
+51|Mont Danteké|Télimélé|Moyenne Guinée
+52|Chutes de Samankou|Télimélé|Moyenne Guinée
+53|Plage de Kaaba à Gougoudjè|Télimélé|Moyenne Guinée
+54|Col de Loubha à Gougoudjè|Télimélé|Moyenne Guinée
+55|Grotte historique de Guème Sangan à Sènta|Télimélé|Moyenne Guinée
+56|Chutes et falaise de Souapity|Télimélé|Moyenne Guinée
+57|Falaise de Wonkou à Santou|Télimélé|Moyenne Guinée
+58|Col de Maninko à Bourouwal|Télimélé|Moyenne Guinée
+59|Case à palabres des chefs de canton|Dalaba|Moyenne Guinée
+60|Résidence du gouverneur Blancher|Dalaba|Moyenne Guinée
+61|Villa Jeanine|Dalaba|Moyenne Guinée
+62|Chute de Ditinn|Dalaba|Moyenne Guinée
+63|Pont de Dieu|Dalaba|Moyenne Guinée
+64|Stèle de René Caillé|Dalaba|Moyenne Guinée
+65|Village et mosquée de Fougoumba|Dalaba|Moyenne Guinée
+66|Jardin Chevalier|Dalaba|Moyenne Guinée
+67|Villa de Miriam Makeba|Dalaba|Moyenne Guinée
+68|Mont Tangama|Dalaba|Moyenne Guinée
+69|Mont Kawadou (1 330 m)|Dalaba|Moyenne Guinée
+70|Mont Maci (1 264 m)|Dalaba|Moyenne Guinée
+71|Village d'Aynguel|Dalaba|Moyenne Guinée
+72|Chutes de Kinkon sur la rivière Kokoulo|Pita|Moyenne Guinée
+73|Chutes de Kambadaga|Pita|Moyenne Guinée
+74|Falaises de Doucki|Pita|Moyenne Guinée
+75|Villages de Tossôkèrè|Pita|Moyenne Guinée
+76|Chutes de la Saala|Labé|Moyenne Guinée
+77|Cascades de Sarekali|Labé|Moyenne Guinée
+78|Source de la Gambie|Labé|Moyenne Guinée
+79|Source du fleuve Sénégal|Labé|Moyenne Guinée
+80|Échelles de Djinkan|Lélouma|Moyenne Guinée
+81|La coupe et le champignon taillés dans la roche|Lélouma|Moyenne Guinée
+82|Chutes de Lélouma|Lélouma|Moyenne Guinée
+83|Forêt classée de Nyalama|Lélouma|Moyenne Guinée
+84|Case d'Alpha Yaya Diallo à Foulamory|Gaoual|Moyenne Guinée
+85|Sources thermales de Koffara à Foulamory|Gaoual|Moyenne Guinée
+86|Mosquée sous grotte de Malanta|Gaoual|Moyenne Guinée
+87|Polissoir de Kambala|Gaoual|Moyenne Guinée
+88|La Dame de Mali (mont Loura)|Mali|Moyenne Guinée
+89|Mare de Djénakali à Komba|Mali|Moyenne Guinée
+90|Source de Namboura à Lébékéré|Mali|Moyenne Guinée
+91|Grotte de Djindjimma à Yèmbèrin|Mali|Moyenne Guinée
+92|Grotte de Kansaya à Yidayatou|Mali|Moyenne Guinée
+93|Grotte-mosquée de Madina Kouta à Lébékéré|Mali|Moyenne Guinée
+94|Haut fourneau de Gaya, vieux de plus de huit siècles|Mali|Moyenne Guinée
+95|Chute de Tantou, à l'entrée de Mali|Mali|Moyenne Guinée
+96|Mont Badiar|Koundara|Moyenne Guinée
+97|Parc national du Badiar (Niokolo-Badiar)|Koundara|Moyenne Guinée
+98|Mont Sow|Koundara|Moyenne Guinée
+99|Chutes de Kindoye|Dabola|Haute Guinée
+100|Chutes du barrage hydroélectrique de Tinkisso|Dabola|Haute Guinée
+101|Chutes de Kankama|Dabola|Haute Guinée
+102|Jardin naturel de Diguilin|Dabola|Haute Guinée
+103|La Dame du mont Foulah|Dabola|Haute Guinée
+104|Source du fleuve Niger à Kobikoro|Faranah|Haute Guinée
+105|La merveilleuse mare Torro|Faranah|Haute Guinée
+106|Source sacrée Faragbé|Faranah|Haute Guinée
+107|Mare sacrée de Tindo|Faranah|Haute Guinée
+108|Parc national du Haut-Niger|Faranah|Haute Guinée
+109|Restes du tata de Sidakoro|Faranah|Haute Guinée
+110|Grande mosquée d'El Hadj Oumar Tall|Dinguiraye|Haute Guinée
+111|Mare de Baro|Kouroussa|Haute Guinée
+112|Plage de Djoliba|Kouroussa|Haute Guinée
+113|Plages du Milo|Kankan|Haute Guinée
+114|Cimetière des Blancs à Bissandougou|Kankan|Haute Guinée
+115|Tombe de Cheick Fantamady Chérif|Kankan|Haute Guinée
+116|Parc de Diwasi, espace naturel protégé|Kankan|Haute Guinée
+117|Vestiges du premier fort colonial|Siguiri|Haute Guinée
+118|Le Sosso Bala|Siguiri|Haute Guinée
+119|Fort de Gallieni|Siguiri|Haute Guinée
+120|Plages du Tinkisso et du Niger|Siguiri|Haute Guinée
+121|Plage sacrée de Magassouba|Siguiri|Haute Guinée
+122|Grotte des chauves-souris|Siguiri|Haute Guinée
+123|Niani, ancienne capitale du prestigieux Empire du Mali|Mandiana|Haute Guinée
+124|Baobab de Sogolon Diata|Mandiana|Haute Guinée
+125|Plage du Sankarani|Mandiana|Haute Guinée
+126|Vestibule du tata de Samory Touré|Kérouané|Haute Guinée
+127|Sarankèn Kolon|Kérouané|Haute Guinée
+128|Chutes de Djiabé|Kérouané|Haute Guinée
+129|Chute de Kamarato|Kérouané|Haute Guinée
+130|La cité des diamants|Kérouané|Haute Guinée
+131|Musée préfectoral|Kissidougou|Guinée Forestière
+132|Poissons sacrés de Beindou|Kissidougou|Guinée Forestière
+133|Grottes et chutes de Yombirô|Kissidougou|Guinée Forestière
+134|Chute de Kèlèdou Pômbo|Kissidougou|Guinée Forestière
+135|Mont Kononsou|Kissidougou|Guinée Forestière
+136|Palmiers de Tomandou|Kissidougou|Guinée Forestière
+137|Chute de Kènoh|Guéckédou|Guinée Forestière
+138|Chute de Dogbonga|Guéckédou|Guinée Forestière
+139|Tombes de soldats anglais|Guéckédou|Guinée Forestière
+140|Forêt classée de Kouyô|Guéckédou|Guinée Forestière
+141|Statuettes de Dakongo|Guéckédou|Guinée Forestière
+142|Forêt classée de Kèlèma|Guéckédou|Guinée Forestière
+143|Plage de Somodou|Guéckédou|Guinée Forestière
+144|Poissons de la mare sacrée de Damba|Guéckédou|Guinée Forestière
+145|Village de Sérédou|Macenta|Guinée Forestière
+146|Célèbre pont de lianes sur le fleuve Diani|Macenta|Guinée Forestière
+147|Mines des premiers coups de canon de Koliya|Macenta|Guinée Forestière
+148|Tombe du héros Zégbéla Togba|Macenta|Guinée Forestière
+149|Musée préfectoral et sa collection de masques et d'objets de la région|N'Zérékoré|Guinée Forestière
+150|Centre artisanal|N'Zérékoré|Guinée Forestière
+151|Grotte Blandé|N'Zérékoré|Guinée Forestière
+152|Plage de Koulé|N'Zérékoré|Guinée Forestière
+153|Pont de liane de Koulé|N'Zérékoré|Guinée Forestière
+154|Forêt du Premier-Mai et village artisanal|N'Zérékoré|Guinée Forestière
+155|Vestiges de la plantation de tabac|Beyla|Guinée Forestière
+156|Chute de Hougbèla|Beyla|Guinée Forestière
+157|Grotte de Sidikidougou|Beyla|Guinée Forestière
+158|Mare sacrée de Gnanfourano|Beyla|Guinée Forestière
+159|Eaux souterraines du Niger au village de Nialya Kongbé Kôrô|Beyla|Guinée Forestière
+160|Arbre sacré de Sandénia au bord de la Gninguilimba|Beyla|Guinée Forestière
+161|Pierre Môô Kourou à forme humaine|Beyla|Guinée Forestière
+162|Réserve du mont Nimba (crapauds vivipares, chimpanzés de Bossou), patrimoine mondial de l'UNESCO|Lola|Guinée Forestière
+163|Centre artisanal de Lola|Lola|Guinée Forestière
+164|Pont naturel sur la rivière Cavali|Lola|Guinée Forestière
+165|Aquarium naturel des poissons sacrés de Gogota|Lola|Guinée Forestière
+166|Grotte blindée de Kéoulenta|Lola|Guinée Forestière
+167|Jardin primatologique des chimpanzés|Bossou|Guinée Forestière
+168|Réserve d'éléphants de Guiassou|Bossou|Guinée Forestière
+169|Léopards et buffles de Foumbandou|Bossou|Guinée Forestière
+170|Sites de Gaoula, du massif d'Ouéta, du pont rocheux et du fleuve Oulé|Yomou|Guinée Forestière
+171|Site de Tinzou|Yomou|Guinée Forestière
+172|Plage naturelle de sable fin de Niyaba|Yomou|Guinée Forestière
+173|Pont de lianes de Yalanta|Yomou|Guinée Forestière
