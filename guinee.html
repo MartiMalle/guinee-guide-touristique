@@ -957,6 +957,19 @@ footer .huge{font-family:var(--serif);font-weight:700;font-size:clamp(90px,19vw,
 .cm-where{color:#d77fb0}
 .f-cul{margin-top:34px}.f-cul h4{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;font-weight:500}
 .f-cul .chip{text-align:left}.f-cul .chip small{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#d77fb0;margin-bottom:2px}
+
+/* map legends fold into a drop-down tab */
+.leg-tab{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-weight:500;border:1px solid var(--line);padding:13px 16px;margin:20px 0 6px;background:rgba(201,165,92,.06);transition:background .25s}
+.leg-tab:hover,.leg-tab:focus-visible{background:rgba(201,165,92,.14)}
+.leg-tab i{font-style:normal;font-size:12px;transition:transform .35s var(--ease)}.legend.open>.leg-tab i{transform:rotate(180deg)}
+.legend:not(.open)>.leg-tab~*{display:none!important}
+.rmap .legend.rleg>.leg-tab{column-span:all;max-width:900px}
+#gmap-legend{padding:0}
+#gmap-legend>.leg-tab{margin:0;border:0;border-bottom:1px solid transparent}
+#gmap-legend.open>.leg-tab{border-bottom-color:var(--line);position:sticky;top:0;z-index:1;background:rgba(14,22,24,.98)}
+#gmap-legend>:not(.leg-tab){margin-left:22px;margin-right:22px}#gmap-legend.open>:last-child{margin-bottom:22px}#gmap-legend>h5:nth-child(2),#gmap-legend>.sel-box{margin-top:20px}
+@media(min-width:900px){.map-grid{grid-template-columns:1fr!important;position:relative}
+  #gmap-legend{position:absolute;top:14px;right:14px;width:340px;max-height:calc(100% - 28px);overflow:auto;border:1px solid var(--line);z-index:4;background:rgba(8,14,16,.95);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 18px 40px rgba(0,0,0,.35)}}
 </style>
 </head>
 <body class="loading">
@@ -2634,6 +2647,16 @@ fiche.addEventListener("keydown",e=>{if(e.key==="Escape"){e.stopPropagation();cl
 document.addEventListener("click",e=>{const b=e.target.closest(".sb");if(b)openSite(+b.dataset.i)});
 PIN.forEach((p,i)=>{const b=$(`.sb[data-i="${p.site.i}"]`);if(b)b.insertAdjacentHTML("beforeend",`<span class="pin-no" title="Localisé sur la carte">◉</span>`)});
 const mh=location.hash.match(/^#lieu-(\d+)$/);if(mh)setTimeout(()=>openSite(+mh[1]),1200);
+
+/* map legends fold into a drop-down tab; the tab survives each redraw of the legend */
+(()=>{const LEGS=[$("#gmap-legend"),$("#cky-leg"),...$$(".rleg")].filter(Boolean);
+  const setOpen=(leg,on)=>{leg.classList.toggle("open",on);leg.querySelector(":scope>.leg-tab")?.setAttribute("aria-expanded",String(on))};
+  const addTab=leg=>{if(leg.querySelector(":scope>.leg-tab"))return;const b=document.createElement("button");b.type="button";b.className="leg-tab";
+    b.setAttribute("aria-expanded",String(leg.classList.contains("open")));b.innerHTML=`<span>${leg.id==="gmap-legend"?"Légende de la carte":"Légende"}</span><i aria-hidden="true">▾</i>`;
+    const after=leg.querySelector(":scope>.lg-layers");if(after)after.after(b);else leg.prepend(b)};
+  LEGS.forEach(leg=>{let sel=false;addTab(leg);
+    new MutationObserver(()=>{addTab(leg);if(leg.id==="gmap-legend"){const s=!!leg.querySelector(".sel-box");if(s&&!sel)setOpen(leg,true);sel=s}}).observe(leg,{childList:true});
+    leg.addEventListener("click",e=>{const b=e.target.closest(".leg-tab");if(b&&b.parentElement===leg)setOpen(leg,!leg.classList.contains("open"))})})})();
 
 /* ===== Récits et culture: timeline, portraits, recipes, read-aloud, and every story anchored to the maps and place sheets =====
    Inlined by build.py at the end of the app script; uses the app's helpers ($, $$, esc, nrm, img, INFO, SITES, openSite, host, unz, PK, GEO, RCOL). */
